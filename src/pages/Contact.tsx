@@ -1,0 +1,157 @@
+import { useState } from 'react';
+import { contactData } from '@/data/contactData';
+import { HeroSection } from '@/components/HeroSection';
+import { SectionTitle } from '@/components/SectionTitle';
+import { QRCodeSection } from '@/components/QRCodeSection';
+import { ContactForm } from '@/components/ContactForm';
+import { MapPin, ChevronDown, ChevronUp, Bus, Train, Car, TrainFront } from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
+
+const iconMap: Record<string, LucideIcon> = {
+  Bus,
+  Train,
+  Car,
+  Subway: TrainFront,
+};
+
+export function Contact() {
+  const [openFaq, setOpenFaq] = useState<number | null>(null);
+
+  return (
+    <main>
+      {/* Hero */}
+      <HeroSection
+        title={contactData.hero.title}
+        subtitle={contactData.hero.subtitle}
+        description={contactData.hero.description}
+        backgroundImage={contactData.hero.image}
+        minHeight="60vh"
+      />
+
+      {/* Contact Info */}
+      <section className="py-20 lg:py-28 bg-white">
+        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 max-w-5xl mx-auto">
+            <QRCodeSection />
+            <ContactForm />
+          </div>
+        </div>
+      </section>
+
+      {/* Address & Transportation */}
+      <section className="py-20 lg:py-28 bg-[#FAF9F6]">
+        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+            {/* Address */}
+            <div>
+              <SectionTitle
+                title={contactData.contact.address.title}
+                align="left"
+                className="mb-6"
+              />
+              <div className="bg-white p-6 rounded-xl shadow-sm">
+                <div className="flex items-start space-x-3">
+                  <MapPin className="w-6 h-6 text-[#2D5A45] flex-shrink-0 mt-1" />
+                  <div>
+                    <p className="text-[#1A1A1A] text-lg">{contactData.contact.address.full}</p>
+                    <p className="text-[#6B6B6B] mt-1">{contactData.contact.address.note}</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Transportation */}
+            <div>
+              <SectionTitle
+                title={contactData.transportation.title}
+                align="left"
+                className="mb-6"
+              />
+              <div className="space-y-4">
+                {contactData.transportation.methods.map((method, index) => {
+                  const IconComponent = iconMap[method.icon] || Car;
+                  return (
+                    <div key={index} className="bg-white p-4 rounded-xl shadow-sm flex items-start space-x-4">
+                      <div className="w-10 h-10 bg-[#E8F0E9] rounded-lg flex items-center justify-center flex-shrink-0">
+                        <IconComponent className="w-5 h-5 text-[#2D5A45]" />
+                      </div>
+                      <div>
+                        <h4 className="font-medium text-[#1A1A1A]">{method.title}</h4>
+                        <p className="text-sm text-[#6B6B6B]">{method.description}</p>
+                        <p className="text-sm text-[#6B6B6B]">{method.detail}</p>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Visit Experience */}
+      <section className="py-20 lg:py-28 bg-[#2D5A45]">
+        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+          <div className="max-w-4xl mx-auto text-center">
+            <h2 className="text-3xl lg:text-4xl font-semibold text-white mb-4">
+              {contactData.visit.title}
+            </h2>
+            <p className="text-white/80 mb-8">{contactData.visit.description}</p>
+            
+            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 mb-8">
+              <div className="text-5xl font-bold text-white mb-2">
+                {contactData.visit.price}
+                <span className="text-2xl">{contactData.visit.unit}</span>
+              </div>
+              <p className="text-white/80">{contactData.visit.note}</p>
+              
+              <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-4">
+                {contactData.visit.features.map((feature) => (
+                  <div key={feature} className="bg-white/10 rounded-lg p-3">
+                    <span className="text-white text-sm">{feature}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-20 lg:py-28 bg-white">
+        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+          <SectionTitle
+            title={contactData.faq.title}
+            description="常见问题解答"
+          />
+
+          <div className="mt-12 max-w-3xl mx-auto space-y-4">
+            {contactData.faq.items.map((item, index) => (
+              <div
+                key={index}
+                className="border border-gray-200 rounded-xl overflow-hidden"
+              >
+                <button
+                  onClick={() => setOpenFaq(openFaq === index ? null : index)}
+                  className="w-full flex items-center justify-between p-4 text-left hover:bg-[#FAF9F6] transition-colors"
+                >
+                  <span className="font-medium text-[#1A1A1A]">{item.question}</span>
+                  {openFaq === index ? (
+                    <ChevronUp className="w-5 h-5 text-[#6B6B6B]" />
+                  ) : (
+                    <ChevronDown className="w-5 h-5 text-[#6B6B6B]" />
+                  )}
+                </button>
+                {openFaq === index && (
+                  <div className="px-4 pb-4">
+                    <p className="text-[#6B6B6B]">{item.answer}</p>
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
