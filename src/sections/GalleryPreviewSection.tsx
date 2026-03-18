@@ -13,8 +13,8 @@ export function GalleryPreviewSection() {
       <div className="page-shell">
         <SectionTitle
           title={homeData.gallery.title}
-          subtitle="Gallery"
-          description="用真实园区、客房、园林与配套照片，提前感受茅山颐园的空间气质。"
+          subtitle="园区实拍"
+          description="通过实景照片，您会更容易形成对园区环境、居住氛围与家属陪伴场景的直观印象。"
         />
 
         <div
@@ -47,7 +47,7 @@ export function GalleryPreviewSection() {
         <div className="mt-8 text-center">
           <Button asChild className="h-12 rounded-full bg-[#244634] px-6 text-white hover:bg-[#1c3729]">
             <Link to="/gallery">
-              查看全部实景
+              去看更多实景
               <ArrowRight className="ml-2 h-4 w-4" />
             </Link>
           </Button>

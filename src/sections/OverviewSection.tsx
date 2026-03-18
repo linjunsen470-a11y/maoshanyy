@@ -22,7 +22,7 @@ export function OverviewSection() {
               <div className="image-shell aspect-[4/3]">
                 <img
                   src={homeData.overview.image}
-                  alt="项目概览"
+                  alt="茅山颐园康养小镇整体鸟瞰，展示院落布局与山居环境"
                   className="h-full w-full object-cover"
                 />
               </div>
@@ -46,7 +46,7 @@ export function OverviewSection() {
             <div className="surface-card rounded-[2rem] p-7 lg:p-8">
               <SectionTitle
                 title={homeData.overview.title}
-                subtitle="Project Overview"
+                subtitle="园区整体情况"
                 align="left"
                 className="mb-6"
               />
@@ -65,7 +65,7 @@ export function OverviewSection() {
               </div>
 
               <div className="rounded-[1.5rem] border border-[#d8cfbf] bg-[rgba(247,241,230,0.92)] p-5 text-sm leading-7 text-[#5f6257]">
-                园区兼具自然环境、文化底蕴与生活配套，让短住体验、长期居住与医养生活可以在同一处空间连续发生。
+                在这里，山水环境、日常起居、医疗照护和休闲活动都离得不远，住起来会更省心一些。
               </div>
 
               <Button
@@ -73,7 +73,7 @@ export function OverviewSection() {
                 className="mt-8 h-12 rounded-full bg-[#244634] px-6 text-white hover:bg-[#1d382b]"
               >
                 <Link to="/about">
-                  了解详情
+                  查看详情
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>

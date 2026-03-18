@@ -1,6 +1,8 @@
 import { medicalData } from '@/data/medicalData';
+import { pageSEO, buildStructuredData } from '@/data/seoData';
 import { HeroSection } from '@/components/HeroSection';
 import { SectionTitle } from '@/components/SectionTitle';
+import { SEO } from '@/components/SEO';
 import { Check, FileText, Stethoscope, ClipboardCheck, Shield, UserCheck, Heart, HandHelping, Activity, Home, Clock, ArrowRight, CreditCard } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 
@@ -20,8 +22,26 @@ const iconMap: Record<string, LucideIcon> = {
 };
 
 export function MedicalCare() {
+  const seo = pageSEO.medicalCare;
+  const structuredData = buildStructuredData({
+    breadcrumbItems: [
+      { name: '首页', url: '/' },
+      { name: '医疗照护', url: '/medical-care' },
+    ],
+  });
+
   return (
-    <main>
+    <>
+      <SEO
+        title={seo.title}
+        description={seo.description}
+        keywords={seo.keywords}
+        ogImage={seo.ogImage}
+        canonical="/medical-care"
+        structuredData={structuredData}
+      />
+
+      <main>
       {/* Hero */}
       <HeroSection
         title={medicalData.hero.title}
@@ -70,8 +90,8 @@ export function MedicalCare() {
               {medicalData.jiangnanHospital.images.map((image, index) => (
                 <div key={index} className="aspect-[16/9] rounded-xl overflow-hidden">
                   <img
-                    src={image}
-                    alt={`${medicalData.jiangnanHospital.title} ${index + 1}`}
+                    src={image.src}
+                    alt={image.alt}
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -124,7 +144,7 @@ export function MedicalCare() {
             <div className="aspect-[4/3] rounded-2xl overflow-hidden">
               <img
                 src={medicalData.sangyutang.image}
-                alt={medicalData.sangyutang.title}
+                alt={medicalData.sangyutang.imageAlt}
                 className="w-full h-full object-cover"
               />
             </div>
@@ -222,6 +242,7 @@ export function MedicalCare() {
           </div>
         </div>
       </section>
-    </main>
+      </main>
+    </>
   );
 }

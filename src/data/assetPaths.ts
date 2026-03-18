@@ -1,5 +1,6 @@
 const maoshan = '/images/maoshan';
 const pdf = '/images/pdf';
+const project = '/images/project';
 
 export const assetPaths = {
   brandLogo: '/images/brand-logo.png',
@@ -43,4 +44,28 @@ export const assetPaths = {
   winterLiving: `${pdf}/obj_115_1080x809.jpg`,
   yixinGate: `${pdf}/obj_35_1096x822.jpg`,
   yixinyuanExterior: `${pdf}/obj_30_1018x763.jpg`,
+  mainEntranceAerial: `${project}/aerial_view_main_entrance.jpg`,
+  maoshanSceneryAerial: `${project}/aerial_view_maoshan_scenery.jpg`,
+  townshipPanorama: `${project}/aerial_view_township_panorama.jpg`,
+  calligraphyRoom1: `${project}/calligraphy_room_crop1.jpg`,
+  calligraphyRoom3: `${project}/calligraphy_room_crop3.jpg`,
+  calligraphyRoom4: `${project}/calligraphy_room_crop4.jpg`,
+  canalWalkBridge1: `${project}/canal_walkway_bridge_crop1.jpg`,
+  canalWalkBridge2: `${project}/canal_walkway_bridge_crop2.jpg`,
+  canalWalkBridge3: `${project}/canal_walkway_bridge_crop3.jpg`,
+  waterStreetDay: `${project}/commercial_water_street_day.jpg`,
+  courtyardAerial1: `${project}/courtyard_aerial_view_crop1.jpg`,
+  courtyardAerial2: `${project}/courtyard_aerial_view_crop2.jpg`,
+  courtyardAerial3: `${project}/courtyard_aerial_view_crop3.jpg`,
+  courtyardAerial4: `${project}/courtyard_aerial_view_crop4.jpg`,
+  courtyardSuStyle: `${project}/courtyard_su_style_crop2.jpg`,
+  gardenCourtyardEvening: `${project}/garden_courtyard_evening.jpg`,
+  gardenPavilionLake: `${project}/garden_pavilion_lake.jpg`,
+  grandGateEntrance: `${project}/grand_gate_entrance_crop4.jpg`,
+  hospitalAerial: `${project}/jiangnan_hospital_aerial.jpg`,
+  hospitalEntrance: `${project}/jiangnan_hospital_entrance.jpg`,
+  hospitalGardenPond: `${project}/jiangnan_hospital_garden_pond.jpg`,
+  residentialVillaExterior: `${project}/residential_villa_exterior.jpg`,
+  scenicLandscapeAerial3: `${project}/scenic_landscape_aerial_crop3.jpg`,
+  scenicLandscapeAerial4: `${project}/scenic_landscape_aerial_crop4.jpg`,
 } as const;

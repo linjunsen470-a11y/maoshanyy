@@ -6,3 +6,4 @@ export { MedicalCare } from './MedicalCare';
 export { Amenities } from './Amenities';
 export { Gallery } from './Gallery';
 export { Contact } from './Contact';
+export { FAQ } from './FAQ';

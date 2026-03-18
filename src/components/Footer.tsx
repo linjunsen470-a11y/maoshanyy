@@ -20,7 +20,7 @@ export function Footer() {
                 <div className="flex h-20 w-20 items-center justify-center rounded-[1.5rem] border border-white/10 bg-[rgba(255,255,255,0.08)]">
                   <img
                     src={assetPaths.brandLogo}
-                    alt={`${siteConfig.name} logo`}
+                    alt="茅山颐园康养小镇品牌标识"
                     className="h-16 w-16 object-contain"
                   />
                 </div>
@@ -46,7 +46,7 @@ export function Footer() {
             </div>
 
             <div>
-              <h4 className="mb-4 text-lg font-medium">快速链接</h4>
+              <h4 className="mb-4 text-lg font-medium">站内导航</h4>
               <ul className="space-y-3">
                 {siteConfig.nav.map((item) => (
                   <li key={item.href}>
@@ -62,7 +62,7 @@ export function Footer() {
             </div>
 
             <div>
-              <h4 className="mb-4 text-lg font-medium">联系方式</h4>
+              <h4 className="mb-4 text-lg font-medium">电话和地址</h4>
               <ul className="space-y-4">
                 <li>
                   <a
@@ -81,11 +81,11 @@ export function Footer() {
             </div>
 
             <div>
-              <h4 className="mb-4 text-lg font-medium">微信咨询</h4>
+              <h4 className="mb-4 text-lg font-medium">微信联系</h4>
               <div className="inline-flex rounded-[1.4rem] bg-white p-3">
                 <img
                   src="/images/qrcode/wechat-qr.png"
-                  alt="微信二维码"
+                  alt="茅山颐园康养小镇微信咨询二维码"
                   className="h-24 w-24 object-contain"
                 />
               </div>

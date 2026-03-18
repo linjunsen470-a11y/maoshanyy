@@ -1,6 +1,8 @@
 import { amenitiesData } from '@/data/amenitiesData';
+import { pageSEO, buildStructuredData } from '@/data/seoData';
 import { HeroSection } from '@/components/HeroSection';
 import { SectionTitle } from '@/components/SectionTitle';
+import { SEO } from '@/components/SEO';
 import { 
   Coffee, 
   Waves, 
@@ -43,8 +45,26 @@ const iconMap: Record<string, LucideIcon> = {
 };
 
 export function Amenities() {
+  const seo = pageSEO.amenities;
+  const structuredData = buildStructuredData({
+    breadcrumbItems: [
+      { name: '首页', url: '/' },
+      { name: '生活配套', url: '/amenities' },
+    ],
+  });
+
   return (
-    <main>
+    <>
+      <SEO
+        title={seo.title}
+        description={seo.description}
+        keywords={seo.keywords}
+        ogImage={seo.ogImage}
+        canonical="/amenities"
+        structuredData={structuredData}
+      />
+
+      <main>
       {/* Hero */}
       <HeroSection
         title={amenitiesData.hero.title}
@@ -102,8 +122,8 @@ export function Amenities() {
                   }`}
                 >
                   <img
-                    src={image}
-                    alt={`${amenitiesData.qinggeAcademy.title} ${index + 1}`}
+                    src={image.src}
+                    alt={image.alt}
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -126,8 +146,8 @@ export function Amenities() {
                   }`}
                 >
                   <img
-                    src={image}
-                    alt={`${amenitiesData.yushanRestaurant.title} ${index + 1}`}
+                    src={image.src}
+                    alt={image.alt}
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -194,7 +214,7 @@ export function Amenities() {
                   <div className="aspect-[4/3] overflow-hidden">
                     <img
                       src={facility.image}
-                      alt={facility.name}
+                      alt={facility.alt}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                   </div>
@@ -258,7 +278,7 @@ export function Amenities() {
               >
                 <img
                   src={scene.image}
-                  alt={scene.title}
+                  alt={scene.alt}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
@@ -278,6 +298,7 @@ export function Amenities() {
           </div>
         </div>
       </section>
-    </main>
+      </main>
+    </>
   );
 }

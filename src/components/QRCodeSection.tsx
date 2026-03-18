@@ -17,7 +17,7 @@ export function QRCodeSection() {
           <div className="rounded-[1.25rem] bg-[#f7f1e6] p-4">
             <img
               src="/images/qrcode/wechat-qr.png"
-              alt="微信二维码"
+              alt="茅山颐园康养小镇微信咨询二维码"
               className="h-32 w-32 object-contain lg:h-40 lg:w-40"
             />
           </div>
@@ -26,12 +26,12 @@ export function QRCodeSection() {
 
         <div className="flex-1 text-center md:text-left">
           <div className="mb-3 inline-flex rounded-full bg-[#eef2ea] px-4 py-2 text-xs uppercase tracking-[0.28em] text-[#5f6257]">
-            专属咨询
+            电话和微信都可以
           </div>
           <div className="mb-3 flex items-center justify-center gap-2 md:justify-start">
             <User className="h-5 w-5 text-[#2D5A45]" />
             <span className="text-lg font-medium text-[#1A1A1A]">
-              康养规划师：{siteConfig.contact.name}
+              接待联系人：{siteConfig.contact.name}
             </span>
           </div>
           <a
@@ -42,7 +42,7 @@ export function QRCodeSection() {
             <span>{siteConfig.contact.phone}</span>
           </a>
           <p className="mt-4 leading-7 text-[#6B6B6B]">
-            欢迎致电咨询，我们将为您提供专业的康养规划服务。
+            如您希望进一步了解园区情况，可通过电话或微信与我们联系，我们将协助您安排参观时间并解答相关问题。
           </p>
         </div>
       </div>

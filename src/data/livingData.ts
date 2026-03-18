@@ -3,18 +3,18 @@ import { assetPaths } from './assetPaths';
 // 品质居住页数据
 export const livingData = {
   hero: {
-    title: '品质居住',
-    subtitle: 'Quality Living',
-    description: '从景观庭院到室内陈设，把山居的安静感落实到真正可居、可停留、可慢慢适应的生活空间里。',
-    image: assetPaths.room3,
-    highlights: ['花园洋房环境', '全屋臻装配置', '适老化起居细节'],
+    title: '居住环境',
+    subtitle: '房型与起居空间',
+    description: '从院落到房间，整体强调安静、舒适与适老化细节，让长者住得安心，也让家属更加放心。',
+    image: assetPaths.residentialVillaExterior,
+    highlights: ['花园洋房环境', '房间整洁好住', '起居细节更顺手'],
   },
   
   // 健宾楼
   jianbin: {
     title: '健宾楼',
-    subtitle: 'Jianbin Building',
-    description: '依山傍水的健宾楼，将山林景观、适老客房与日常服务动线整合在同一套居住体验中。',
+    subtitle: '依山而居',
+    description: '健宾楼依山傍水，房间和日常服务离得不远，住着省力，也能常常看见山景。',
     features: [
       '依山傍水',
       '森林氧吧',
@@ -33,60 +33,63 @@ export const livingData = {
       { name: '棋牌室', icon: 'LayoutGrid' },
     ],
     images: [
-      assetPaths.environmentFacility,
-      assetPaths.room1,
-      assetPaths.room2,
+      { src: assetPaths.environmentFacility, alt: '茅山颐园康养小镇健宾楼公共环境，展示适合长者起居的室内空间' },
+      { src: assetPaths.room1, alt: '茅山颐园康养小镇健宾楼标准间，展示老年人之家式整洁舒适客房' },
+      { src: assetPaths.room2, alt: '茅山颐园康养小镇健宾楼卧室实景，展示适合长者休息的安静居住空间' },
     ],
   },
   
   // 逸心园
   yixinyuan: {
     title: '逸心园',
-    subtitle: 'Yixin Garden',
-    description: '逸心园以花园洋房与院落式归家体验为特色，在独立性与社区归属感之间找到平衡。',
+    subtitle: '院落生活',
+    description: '逸心园更像安静的院落生活，既有自己的空间，也不会离邻里和服务太远。',
     features: [
       '花园洋房',
-      '全屋臻装',
-      '拎包入住',
+      '房间整洁好住',
+      '住起来省心',
       '适老设计',
     ],
     images: [
-      assetPaths.yixinGate,
-      assetPaths.courtyard,
-      assetPaths.yixinyuanExterior,
+      { src: assetPaths.grandGateEntrance, alt: '茅山颐园康养小镇逸心园归家入口，展示安静整洁的院落居住氛围' },
+      { src: assetPaths.courtyardSuStyle, alt: '茅山颐园康养小镇苏式庭院细节，展示适合长者慢生活的院落环境' },
+      { src: assetPaths.residentialVillaExterior, alt: '茅山颐园康养小镇逸心园住宅外景，展示花园洋房式养老居所' },
     ],
   },
   
   // 房间类型
   roomTypes: {
     title: '居住样式',
-    description: '以真实客房空间展示不同起居方式，帮助你理解山居生活的尺度、采光、动线与日常停留感受。',
+    description: '不同房型住起来的感觉不太一样，您可以先看看空间大小、采光和起居动线，再想象自己或家人住进来后的日常。',
     types: [
       {
         name: '标准间',
-        description: '尺度简洁明快，适合重视居住效率与日常舒适度的停留方式。',
+        description: '空间清爽利落，适合喜欢简单、省心、住着顺手的长者。',
         features: ['独立卫生间', '空调', '液晶电视', '紧急呼叫按钮'],
         image: assetPaths.room1,
+        alt: '茅山颐园康养小镇标准间实景，展示适合长者安心入住的房间布局',
+      },
+      {
+        name: '大床房',
+        description: '房间以大床起居为主，也留出了休息和会客的小空间，住起来会更宽松一些。',
+        features: ['大床', '会客区', '独立卫生间', '电视'],
+        image: assetPaths.room4,
+        alt: '茅山颐园康养小镇大床房实景，展示适合长者安心入住的宽敞房间',
       },
       {
         name: '套房',
-        description: '起居与休息空间适度分开，更适合希望拥有完整日常节奏的人群。',
-        features: ['独立客厅', '卧室', '卫生间', '小厨房'],
-        image: assetPaths.room4,
-      },
-      {
-        name: '家庭套房',
-        description: '更强调陪伴与共享，适合家人一起到访时理解园区的居住氛围。',
+        description: '套房空间更完整，平时住着更从容，家人来访时也有更宽敞的地方可以一起坐坐说话。',
         features: ['多卧室', '大客厅', '独立厨房', '观景阳台'],
         image: assetPaths.room3,
+        alt: '茅山颐园康养小镇套房客厅实景，展示适合家属陪伴来访的宽敞起居空间',
       },
     ],
   },
   
   // 适老设施
   facilities: {
-    title: '适老设施',
-    description: '每个房间按品质标准打造，配备完善的适老化设施',
+    title: '房间里的方便细节',
+    description: '每个房间都配有更适合长者日常起居的设施，住起来更方便，也更安心。',
     items: [
       { name: '独立卫生间', description: '无障碍设计，安全扶手' },
       { name: '空调', description: '恒温舒适' },
@@ -103,8 +106,8 @@ export const livingData = {
   
   // 居住体验
   experience: {
-    title: '居住体验',
-    description: '在茅山颐园，居住不是被安排得满满当当，而是让空间、光线、动线与节奏慢慢配合人的日常。',
+    title: '住起来是什么感觉',
+    description: '在这里，住得舒服往往不是因为多热闹，而是房间、光线、动线和服务都顺着日常来。',
     highlights: [
       {
         title: '安静舒适',
@@ -122,7 +125,7 @@ export const livingData = {
         icon: 'Mountain',
       },
       {
-        title: '服务贴心',
+        title: '有人照应',
         description: '比起过度打扰，我们更看重恰到好处的回应，让居住感受保持松弛与体面。',
         icon: 'Heart',
       },
@@ -143,7 +146,7 @@ export const livingData = {
       },
       {
         title: '好感来自住着不累',
-        description: '我们不把居住体验理解成华丽的展示，而更重视步行是否舒服、休息是否安静、日常是否顺手。',
+        description: '我们不把“住得好”理解成看起来多气派，而更重视步行是否舒服、休息是否安静、日常是否顺手。',
       },
     ],
   },

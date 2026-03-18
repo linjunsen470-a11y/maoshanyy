@@ -22,6 +22,7 @@ interface FeatureCardProps {
   description: string;
   icon: string;
   image?: string;
+  imageAlt?: string;
   delay?: number;
 }
 
@@ -30,6 +31,7 @@ export function FeatureCard({
   description,
   icon,
   image,
+  imageAlt,
   delay = 0,
 }: FeatureCardProps) {
   const { ref, isVisible } = useScrollAnimation();
@@ -48,7 +50,7 @@ export function FeatureCard({
         <div className="relative aspect-[4/5] overflow-hidden">
           <img
             src={image}
-            alt={title}
+            alt={imageAlt ?? `茅山颐园康养小镇${title}相关实景`}
             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#162217]/65 via-transparent to-transparent" />

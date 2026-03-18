@@ -10,7 +10,7 @@ export function ContactSection() {
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(201,169,98,0.22),transparent_28%),radial-gradient(circle_at_bottom_left,rgba(255,255,255,0.08),transparent_30%)]" />
         <SectionTitle
           title={homeData.contact.title}
-          subtitle="Visit & Contact"
+          subtitle="预约参观"
           description={homeData.contact.subtitle}
           light
         />

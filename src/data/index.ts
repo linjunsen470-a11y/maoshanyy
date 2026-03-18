@@ -8,3 +8,5 @@ export { medicalData } from './medicalData';
 export { amenitiesData } from './amenitiesData';
 export { galleryData } from './galleryData';
 export { contactData } from './contactData';
+export { faqData } from './faqData';
+export { defaultSEO, pageSEO, structuredDataTemplates, buildStructuredData } from './seoData';

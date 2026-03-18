@@ -1,11 +1,31 @@
 import { livingData } from '@/data/livingData';
+import { pageSEO, buildStructuredData } from '@/data/seoData';
 import { HeroSection } from '@/components/HeroSection';
 import { SectionTitle } from '@/components/SectionTitle';
+import { SEO } from '@/components/SEO';
 import { Check, VolumeX, Wind, Mountain, Heart } from 'lucide-react';
 
 export function Living() {
+  const seo = pageSEO.living;
+  const structuredData = buildStructuredData({
+    breadcrumbItems: [
+      { name: '首页', url: '/' },
+      { name: '居住环境', url: '/living' },
+    ],
+  });
+
   return (
-    <main>
+    <>
+      <SEO
+        title={seo.title}
+        description={seo.description}
+        keywords={seo.keywords}
+        ogImage={seo.ogImage}
+        canonical="/living"
+        structuredData={structuredData}
+      />
+
+      <main>
       {/* Hero */}
       <HeroSection
         title={livingData.hero.title}
@@ -58,8 +78,8 @@ export function Living() {
                   }`}
                 >
                   <img
-                    src={image}
-                    alt={`${livingData.jianbin.title} ${index + 1}`}
+                    src={image.src}
+                    alt={image.alt}
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -82,8 +102,8 @@ export function Living() {
                   }`}
                 >
                   <img
-                    src={image}
-                    alt={`${livingData.yixinyuan.title} ${index + 1}`}
+                    src={image.src}
+                    alt={image.alt}
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -129,11 +149,11 @@ export function Living() {
                 className="bg-[#FAF9F6] rounded-xl overflow-hidden hover:shadow-lg transition-shadow"
               >
                 <div className="aspect-[4/3] overflow-hidden">
-                  <img
-                    src={room.image}
-                    alt={room.name}
-                    className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
-                  />
+                    <img
+                      src={room.image}
+                      alt={room.alt}
+                      className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                    />
                 </div>
                 <div className="p-6">
                   <h3 className="mb-2 text-xl font-semibold text-[#1A1A1A]">
@@ -230,6 +250,7 @@ export function Living() {
           </div>
         </div>
       </section>
-    </main>
+      </main>
+    </>
   );
 }

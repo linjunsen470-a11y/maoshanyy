@@ -11,6 +11,7 @@ import {
   Amenities,
   Gallery,
   Contact,
+  FAQ,
 } from '@/pages';
 import ImageTools from '@/pages/ImageTools';
 
@@ -38,6 +39,7 @@ function App() {
           <Route path="/medical-care" element={<MedicalCare />} />
           <Route path="/amenities" element={<Amenities />} />
           <Route path="/gallery" element={<Gallery />} />
+          <Route path="/faq" element={<FAQ />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/image-tools" element={<ImageTools />} />
         </Routes>

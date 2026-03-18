@@ -12,6 +12,7 @@ interface PreviewSectionProps {
   features: string[];
   link: string;
   image: string;
+  imageAlt?: string;
   reverse?: boolean;
 }
 
@@ -22,6 +23,7 @@ export function PreviewSection({
   features,
   link,
   image,
+  imageAlt,
   reverse = false,
 }: PreviewSectionProps) {
   const { ref, isVisible } = useScrollAnimation();
@@ -58,7 +60,7 @@ export function PreviewSection({
 
             <Button asChild className="h-12 rounded-full bg-[#244634] px-6 text-white hover:bg-[#1c3729]">
               <Link to={link}>
-                了解更多
+                了解详情
                 <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
@@ -74,7 +76,7 @@ export function PreviewSection({
             <div className="image-shell aspect-[4/3]">
               <img
                 src={image}
-                alt={title}
+                alt={imageAlt ?? `茅山颐园康养小镇${title}展示图片`}
                 className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
               />
             </div>

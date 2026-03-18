@@ -38,7 +38,7 @@ export function ContactForm() {
           <Send className="h-8 w-8 text-[#2D5A45]" />
         </div>
         <h3 className="text-xl font-semibold text-[#1A1A1A]">提交成功</h3>
-        <p className="mt-2 text-[#6B6B6B]">我们会尽快与您联系，感谢您的咨询！</p>
+        <p className="mt-2 text-[#6B6B6B]">我们会尽快和您联系，也欢迎您继续来电了解。</p>
       </div>
     );
   }
@@ -52,9 +52,9 @@ export function ContactForm() {
       }`}
     >
       <div className="mb-3 inline-flex rounded-full bg-[#f0ebe2] px-4 py-2 text-xs uppercase tracking-[0.28em] text-[#6b6b60]">
-        留资预约
+        留下联系方式
       </div>
-      <h3 className="mb-6 text-xl font-semibold text-[#1A1A1A]">填写咨询信息</h3>
+      <h3 className="mb-6 text-xl font-semibold text-[#1A1A1A]">我们怎么联系您</h3>
 
       <div className="space-y-4">
         <div>
@@ -106,11 +106,11 @@ export function ContactForm() {
           disabled={isSubmitting}
           className="h-12 w-full rounded-full bg-[#244634] text-white hover:bg-[#1c3729]"
         >
-          {isSubmitting ? '提交中...' : '提交咨询'}
+          {isSubmitting ? '提交中...' : '提交信息'}
           <Send className="ml-2 h-4 w-4" />
         </Button>
 
-        <p className="text-center text-xs text-[#6B6B6B]">提交后我们会尽快与您联系</p>
+        <p className="text-center text-xs text-[#6B6B6B]">提交后我们会尽快和您联系</p>
       </div>
     </form>
   );

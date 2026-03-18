@@ -21,6 +21,7 @@ interface HeroSectionProps {
   };
   backgroundImage: string;
   panelImage?: string;
+  panelImageAlt?: string;
   minHeight?: string;
 }
 
@@ -34,6 +35,7 @@ export function HeroSection({
   ctaSecondary,
   backgroundImage,
   panelImage,
+  panelImageAlt,
   minHeight = '100vh',
 }: HeroSectionProps) {
   const panelItems =
@@ -130,16 +132,14 @@ export function HeroSection({
                 <div className="relative aspect-[4/5] overflow-hidden">
                   <img
                     src={panelImage ?? backgroundImage}
-                    alt={title}
+                    alt={panelImageAlt ?? `茅山颐园康养小镇${title}页面主视觉`}
                     className="h-full w-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#102016]/90 via-transparent to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 p-6">
-                    <p className="text-xs uppercase tracking-[0.28em] text-white/70">
-                      Maoshan Yiyuan
-                    </p>
+                    <p className="text-xs uppercase tracking-[0.28em] text-white/70">茅山颐园</p>
                     <p className="mt-2 text-lg text-white/95">
-                      山居、疗愈与日常生活，在同一处园区里自然发生。
+                      山居环境、日常起居与休闲活动，于同一园区内有序展开。
                     </p>
                   </div>
                 </div>
@@ -164,7 +164,7 @@ export function HeroSection({
 
         <div className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 items-center gap-3 text-white/50 lg:flex">
           <div className="h-px w-14 bg-white/30" />
-          <span className="text-xs uppercase tracking-[0.35em]">Scroll</span>
+          <span className="text-xs uppercase tracking-[0.35em]">继续下滑</span>
           <div className="h-px w-14 bg-white/30" />
         </div>
       </div>
