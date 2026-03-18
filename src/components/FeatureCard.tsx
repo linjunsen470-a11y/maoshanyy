@@ -39,7 +39,7 @@ export function FeatureCard({
     <div
       ref={ref}
       className={cn(
-        'group relative overflow-hidden rounded-[1.75rem] border border-[#ddd4c6] bg-white/80 shadow-[0_20px_60px_rgba(49,46,36,0.12)] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_30px_80px_rgba(49,46,36,0.16)] backdrop-blur-sm',
+        'group relative overflow-hidden rounded-[1.75rem] border border-[#ddd4c6] bg-[rgba(255,251,245,0.82)] shadow-[0_20px_60px_rgba(49,46,36,0.12)] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_30px_80px_rgba(49,46,36,0.16)] backdrop-blur-sm',
         isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
       )}
       style={{ transitionDelay: `${delay}ms` }}
@@ -56,7 +56,7 @@ export function FeatureCard({
       )}
 
       <div className={cn('relative p-6', image && '-mt-10')}>
-        <div className="rounded-[1.4rem] bg-white/92 p-6 shadow-[0_16px_50px_rgba(42,42,36,0.14)]">
+        <div className="rounded-[1.4rem] bg-[rgba(255,252,247,0.94)] p-6 shadow-[0_16px_50px_rgba(42,42,36,0.14)]">
           <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#244634]">
             <IconComponent className="h-6 w-6 text-white" />
           </div>

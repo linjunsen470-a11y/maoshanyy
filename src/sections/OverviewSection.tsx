@@ -11,7 +11,7 @@ export function OverviewSection() {
   return (
     <section className="py-20 lg:py-28">
       <div className="page-shell">
-        <div className="section-wash rounded-[2rem] p-6 lg:p-10">
+        <div className="section-wash rounded-[2rem] border border-[rgba(216,205,187,0.68)] p-6 shadow-[0_28px_80px_rgba(47,43,34,0.08)] lg:p-10">
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16">
             <div
               ref={ref}
@@ -31,7 +31,7 @@ export function OverviewSection() {
                 {homeData.overview.stats.map((stat) => (
                   <div
                     key={stat.label}
-                    className="rounded-2xl border border-white/40 bg-white/78 p-4 text-center shadow-lg backdrop-blur"
+                    className="rounded-2xl border border-white/50 bg-[rgba(255,251,245,0.84)] p-4 text-center shadow-lg backdrop-blur"
                   >
                     <div className="text-xl font-semibold text-[#21402f]">
                       {stat.value}
@@ -64,7 +64,7 @@ export function OverviewSection() {
                 ))}
               </div>
 
-              <div className="rounded-[1.5rem] border border-[#d8cfbf] bg-[#f7f1e6] p-5 text-sm leading-7 text-[#5f6257]">
+              <div className="rounded-[1.5rem] border border-[#d8cfbf] bg-[rgba(247,241,230,0.92)] p-5 text-sm leading-7 text-[#5f6257]">
                 园区兼具自然环境、文化底蕴与生活配套，让短住体验、长期居住与医养生活可以在同一处空间连续发生。
               </div>
 

@@ -51,19 +51,19 @@ export function HeroSection({
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(201,169,98,0.28),transparent_26%),radial-gradient(circle_at_bottom_left,rgba(255,255,255,0.14),transparent_30%)]" />
       </div>
 
-      <div className="page-shell relative z-10 py-28 lg:py-36">
-        <div className="grid items-end gap-10 lg:grid-cols-[minmax(0,1.15fr)_minmax(320px,420px)]">
+      <div className="page-shell relative z-10 py-28 pt-32 lg:py-36 lg:pt-40">
+        <div className="grid items-end gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(320px,430px)] xl:gap-16">
           <div className="max-w-3xl">
             {subtitle && (
-              <span className="mb-5 inline-flex items-center rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-medium tracking-[0.34em] text-white/86 backdrop-blur">
+              <span className="mb-5 inline-flex items-center rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-medium tracking-[0.34em] text-white/90 backdrop-blur">
                 {subtitle}
               </span>
             )}
-            <h1 className="serif-title text-4xl leading-tight text-white sm:text-5xl lg:text-6xl xl:text-7xl">
+            <h1 className="serif-title text-4xl leading-tight text-white sm:text-5xl lg:text-6xl xl:text-7xl [text-shadow:0_14px_34px_rgba(0,0,0,0.18)]">
               {title}
             </h1>
             {description && (
-              <p className="mt-6 max-w-2xl text-base leading-8 text-white/82 sm:text-lg">
+              <p className="mt-6 max-w-2xl text-base leading-8 text-white/80 sm:text-lg">
                 {description}
               </p>
             )}
@@ -73,7 +73,7 @@ export function HeroSection({
                 {highlights.map((highlight) => (
                   <span
                     key={highlight}
-                    className="rounded-full border border-white/16 bg-white/10 px-4 py-2 text-sm text-white/88 backdrop-blur-md"
+                    className="rounded-full border border-white/15 bg-white/10 px-4 py-2 text-sm text-white/90 backdrop-blur-md"
                   >
                     {highlight}
                   </span>
@@ -100,7 +100,7 @@ export function HeroSection({
                     asChild
                     size="lg"
                     variant="outline"
-                    className="h-12 rounded-full border-white/28 bg-white/5 px-8 text-white hover:bg-white hover:text-[#1A1A1A]"
+                    className="h-12 rounded-full border-white/30 bg-white/5 px-8 text-white hover:bg-white hover:text-[#1A1A1A]"
                   >
                     <Link to={ctaSecondary.href}>{ctaSecondary.label}</Link>
                   </Button>
@@ -113,10 +113,10 @@ export function HeroSection({
                 {stats.map((stat) => (
                   <div
                     key={stat.label}
-                    className="rounded-2xl border border-white/14 bg-white/10 px-5 py-4 backdrop-blur-md"
+                    className="rounded-2xl border border-white/15 bg-[rgba(255,255,255,0.12)] px-5 py-4 backdrop-blur-md"
                   >
                     <div className="text-2xl font-semibold text-white">{stat.value}</div>
-                    <div className="mt-1 text-sm text-white/72">{stat.label}</div>
+                    <div className="mt-1 text-sm text-white/70">{stat.label}</div>
                   </div>
                 ))}
               </div>
@@ -126,19 +126,19 @@ export function HeroSection({
           <div className="hidden lg:block">
             <div className="relative mx-auto max-w-md">
               <div className="absolute -inset-4 rounded-[2rem] bg-white/10 blur-2xl" />
-              <div className="relative overflow-hidden rounded-[2rem] border border-white/14 bg-white/10 shadow-[0_30px_90px_rgba(0,0,0,0.28)] backdrop-blur-md">
+              <div className="relative overflow-hidden rounded-[2rem] border border-white/15 bg-[rgba(255,252,247,0.12)] shadow-[0_30px_90px_rgba(0,0,0,0.28)] backdrop-blur-md">
                 <div className="relative aspect-[4/5] overflow-hidden">
                   <img
                     src={panelImage ?? backgroundImage}
                     alt={title}
                     className="h-full w-full object-cover"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#102016]/88 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#102016]/90 via-transparent to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 p-6">
-                    <p className="text-xs uppercase tracking-[0.28em] text-white/62">
-                      Maoshan Wellness Living
+                    <p className="text-xs uppercase tracking-[0.28em] text-white/70">
+                      Maoshan Yiyuan
                     </p>
-                    <p className="mt-2 text-lg text-white/92">
+                    <p className="mt-2 text-lg text-white/95">
                       山居、疗愈与日常生活，在同一处园区里自然发生。
                     </p>
                   </div>
@@ -149,10 +149,10 @@ export function HeroSection({
                     {panelItems.slice(0, 4).map((item) => (
                       <div
                         key={`${item.value}-${item.label}`}
-                        className="rounded-2xl border border-white/12 bg-[#183126]/58 p-4"
+                        className="rounded-2xl border border-white/10 bg-[rgba(24,49,38,0.58)] p-4"
                       >
                         <div className="text-xl font-semibold text-white">{item.value}</div>
-                        <div className="mt-1 text-sm leading-6 text-white/72">{item.label}</div>
+                        <div className="mt-1 text-sm leading-6 text-white/70">{item.label}</div>
                       </div>
                     ))}
                   </div>

@@ -109,7 +109,7 @@ export function Contact() {
             </h2>
             <p className="text-white/80 mb-8">{contactData.visit.description}</p>
             
-            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 mb-8">
+            <div className="mb-8 rounded-2xl bg-[rgba(255,255,255,0.12)] p-8 backdrop-blur-sm">
               <div className="text-5xl font-bold text-white mb-2">
                 {contactData.visit.price}
                 <span className="text-2xl">{contactData.visit.unit}</span>
@@ -118,7 +118,7 @@ export function Contact() {
               
               <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-4">
                 {contactData.visit.features.map((feature) => (
-                  <div key={feature} className="bg-white/10 rounded-lg p-3">
+                  <div key={feature} className="rounded-lg bg-[rgba(255,255,255,0.12)] p-3">
                     <span className="text-white text-sm">{feature}</span>
                   </div>
                 ))}

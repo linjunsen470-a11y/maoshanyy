@@ -2,6 +2,7 @@ const maoshan = '/images/maoshan';
 const pdf = '/images/pdf';
 
 export const assetPaths = {
+  brandLogo: '/images/brand-logo.png',
   aerialForestNight: `${maoshan}/aerial_view_forest.jpg`,
   aerialPark: `${maoshan}/aerial_view_park.jpg`,
   cinema: `${maoshan}/cinema.jpg`,

@@ -2,6 +2,8 @@
 export const siteConfig = {
   name: '茅山颐园',
   tagline: '茅山深处，颐养天年',
+  brandEn: 'MAOSHAN YIYUAN',
+  brandSubline: 'FOREST WELLNESS LIVING',
   description: '国家5A级景区 · 1700亩森林康养社区 · 生态养生 自主享老',
   keywords: '茅山颐园,康养社区,森林康养,医养结合,养老社区,茅山,金坛,江苏',
   author: '江苏默元养老服务管理有限公司',

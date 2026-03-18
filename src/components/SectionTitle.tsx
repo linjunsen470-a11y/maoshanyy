@@ -40,10 +40,10 @@ export function SectionTitle({
         <span
           className={cn(
             'mb-4 inline-flex items-center gap-3 text-xs font-medium uppercase tracking-[0.34em]',
-            light ? 'text-white/68' : 'text-[#7a6442]'
+            light ? 'text-white/70' : 'text-[#7a6442]'
           )}
         >
-          <span className={cn('h-px w-10', light ? 'bg-white/28' : 'bg-[#c9a962]')} />
+          <span className={cn('h-px w-10', light ? 'bg-white/30' : 'bg-[#c9a962]')} />
           {subtitle}
         </span>
       ) : (

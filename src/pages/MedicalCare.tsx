@@ -213,7 +213,7 @@ export function MedicalCare() {
             {medicalData.promise.promises.map((promise, index) => (
               <div
                 key={index}
-                className="bg-white/10 backdrop-blur-sm p-4 rounded-lg text-center"
+                className="rounded-lg bg-[rgba(255,255,255,0.12)] p-4 text-center backdrop-blur-sm"
               >
                 <Check className="w-6 h-6 text-white mx-auto mb-2" />
                 <span className="text-white text-sm">{promise}</span>

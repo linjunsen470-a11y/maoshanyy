@@ -30,7 +30,7 @@ export function ContactForm() {
     return (
       <div
         ref={ref}
-        className={`rounded-[1.75rem] border border-white/15 bg-white/92 p-6 text-center shadow-[0_18px_50px_rgba(0,0,0,0.14)] transition-all duration-700 lg:p-8 ${
+        className={`rounded-[1.75rem] border border-[rgba(255,255,255,0.16)] bg-[rgba(255,252,247,0.96)] p-6 text-center shadow-[0_18px_50px_rgba(0,0,0,0.14)] transition-all duration-700 lg:p-8 ${
           isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
         }`}
       >
@@ -47,7 +47,7 @@ export function ContactForm() {
     <form
       ref={formRef}
       onSubmit={handleSubmit}
-      className={`rounded-[1.75rem] border border-white/15 bg-white/92 p-6 shadow-[0_18px_50px_rgba(0,0,0,0.14)] transition-all duration-700 lg:p-8 ${
+      className={`rounded-[1.75rem] border border-[rgba(255,255,255,0.16)] bg-[rgba(255,252,247,0.96)] p-6 shadow-[0_18px_50px_rgba(0,0,0,0.14)] transition-all duration-700 lg:p-8 ${
         isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
       }`}
     >

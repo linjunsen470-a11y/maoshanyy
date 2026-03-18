@@ -8,7 +8,7 @@ export function QRCodeSection() {
   return (
     <div
       ref={ref}
-      className={`rounded-[1.75rem] border border-white/15 bg-white/92 p-6 shadow-[0_18px_50px_rgba(0,0,0,0.14)] transition-all duration-700 lg:p-8 ${
+      className={`rounded-[1.75rem] border border-[rgba(255,255,255,0.16)] bg-[rgba(255,252,247,0.96)] p-6 shadow-[0_18px_50px_rgba(0,0,0,0.14)] transition-all duration-700 lg:p-8 ${
         isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
       }`}
     >
@@ -21,7 +21,7 @@ export function QRCodeSection() {
               className="h-32 w-32 object-contain lg:h-40 lg:w-40"
             />
           </div>
-          <p className="mt-3 text-center text-sm text-[#6B6B6B]">扫码添加微信</p>
+          <p className="mt-3 text-center text-sm text-[#6b6f65]">扫码添加微信</p>
         </div>
 
         <div className="flex-1 text-center md:text-left">

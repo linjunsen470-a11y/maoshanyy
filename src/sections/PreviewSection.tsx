@@ -29,7 +29,7 @@ export function PreviewSection({
   return (
     <section ref={ref} className="py-20 lg:py-28">
       <div className="page-shell">
-        <div className="grid grid-cols-1 items-center gap-10 rounded-[2rem] border border-[#ddd4c6] bg-white/70 p-6 shadow-[0_20px_70px_rgba(40,40,32,0.1)] backdrop-blur-sm lg:grid-cols-2 lg:gap-16 lg:p-10">
+        <div className="grid grid-cols-1 items-center gap-10 rounded-[2rem] border border-[#ddd4c6] bg-[rgba(255,251,245,0.78)] p-6 shadow-[0_20px_70px_rgba(40,40,32,0.1)] backdrop-blur-sm lg:grid-cols-2 lg:gap-16 lg:p-10">
           <div
             className={cn(
               'transition-all duration-700',
@@ -48,7 +48,7 @@ export function PreviewSection({
               {features.map((feature) => (
                 <li
                   key={feature}
-                  className="flex items-center gap-3 rounded-2xl border border-[#e6ddcf] bg-[#fbf8f2] px-4 py-3"
+                  className="flex items-center gap-3 rounded-2xl border border-[#e6ddcf] bg-[rgba(251,248,242,0.92)] px-4 py-3"
                 >
                   <Check className="h-5 w-5 flex-shrink-0 text-[#2D5A45]" />
                   <span className="text-[#1A1A1A]">{feature}</span>

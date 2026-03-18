@@ -16,16 +16,30 @@ export function Footer() {
         <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8 shadow-[0_20px_70px_rgba(0,0,0,0.2)] backdrop-blur-md lg:p-10">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1.3fr_0.7fr_0.8fr_0.7fr] lg:gap-10">
             <div>
-              <h3 className="text-3xl">{siteConfig.name}</h3>
-              <p className="mt-4 text-sm leading-7 text-white/70">{siteConfig.description}</p>
+              <div className="flex items-center gap-4">
+                <div className="flex h-20 w-20 items-center justify-center rounded-[1.5rem] border border-white/10 bg-[rgba(255,255,255,0.08)]">
+                  <img
+                    src={assetPaths.brandLogo}
+                    alt={`${siteConfig.name} logo`}
+                    className="h-16 w-16 object-contain"
+                  />
+                </div>
+                <div>
+                  <h3 className="text-3xl">{siteConfig.name}</h3>
+                  <p className="mt-2 text-xs uppercase tracking-[0.32em] text-white/60">
+                    {siteConfig.brandSubline}
+                  </p>
+                </div>
+              </div>
+              <p className="mt-5 text-sm leading-7 text-white/70">{siteConfig.description}</p>
               <div className="mt-6 flex flex-wrap gap-3">
-                <span className="rounded-full border border-white/12 bg-white/8 px-4 py-2 text-sm text-white/78">
+                <span className="rounded-full border border-white/15 bg-[rgba(255,255,255,0.08)] px-4 py-2 text-sm text-white/80">
                   {siteConfig.project.area}
                 </span>
-                <span className="rounded-full border border-white/12 bg-white/8 px-4 py-2 text-sm text-white/78">
+                <span className="rounded-full border border-white/15 bg-[rgba(255,255,255,0.08)] px-4 py-2 text-sm text-white/80">
                   {siteConfig.project.beds} 床位
                 </span>
-                <span className="rounded-full border border-white/12 bg-white/8 px-4 py-2 text-sm text-white/78">
+                <span className="rounded-full border border-white/15 bg-[rgba(255,255,255,0.08)] px-4 py-2 text-sm text-white/80">
                   {siteConfig.project.forestCoverage} 森林覆盖
                 </span>
               </div>
@@ -38,7 +52,7 @@ export function Footer() {
                   <li key={item.href}>
                     <Link
                       to={item.href}
-                      className="text-sm text-white/64 transition-colors hover:text-white"
+                      className="text-sm text-white/70 transition-colors hover:text-white"
                     >
                       {item.label}
                     </Link>
@@ -75,11 +89,11 @@ export function Footer() {
                   className="h-24 w-24 object-contain"
                 />
               </div>
-              <p className="mt-3 text-sm text-white/64">扫码添加 {siteConfig.contact.name}</p>
+              <p className="mt-3 text-sm text-white/70">扫码添加 {siteConfig.contact.name}</p>
             </div>
           </div>
 
-          <div className="mt-10 border-t border-white/10 pt-6 text-sm text-white/44 lg:flex lg:items-center lg:justify-between">
+          <div className="mt-10 border-t border-white/10 pt-6 text-sm text-white/50 lg:flex lg:items-center lg:justify-between">
             <p>
               © {new Date().getFullYear()} {siteConfig.name} 版权所有
             </p>
