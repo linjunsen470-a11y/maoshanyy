@@ -5,7 +5,7 @@ export const forestData = {
   hero: {
     title: '森林康养',
     subtitle: 'Forest Wellness',
-    description: '在茅山晨雾、山林步道与湖畔园林之间，让呼吸和节奏慢下来。',
+    description: '在茅山晨雾、山林步道与湖畔园林之间，让呼吸和节奏慢下来，也让人与自然重新建立更柔和的距离。',
     image: assetPaths.forestMist,
     highlights: ['91.6%森林覆盖率', '5000-28000个/cm³负氧离子', '四季山居疗愈场景'],
   },
@@ -13,7 +13,7 @@ export const forestData = {
   // 山林环境
   environment: {
     title: '山林环境',
-    description: '茅山颐园坐落于国家5A级茅山旅游风景度假区内，1700亩园区与山林、湖景、园林相互渗透，形成宜居宜养的自然基底。',
+    description: '茅山颐园坐落于国家5A级茅山旅游风景度假区内，1700亩园区与山林、湖景、园林相互渗透，构成了适合步行、停驻、观景与慢慢生活的自然基底。',
     features: [
       { label: '项目占地', value: '1700', unit: '亩' },
       { label: '森林覆盖', value: '91.6', unit: '%' },
@@ -26,7 +26,7 @@ export const forestData = {
   airQuality: {
     title: '空气品质',
     subtitle: '江苏绿肺',
-    description: '茅山曾是金陵的后山，也称作金陵地肺山，负氧离子尤为丰富，达到每立方厘米5000-28000个，是南京市区的30倍。',
+    description: '茅山曾是金陵的后山，也称作金陵地肺山。园区所处区域森林资源丰沛、空气通透，许多人来到这里时，最先注意到的往往不是某个单独景点，而是呼吸节奏和步行状态的变化。',
     stats: [
       { label: '负氧离子含量', value: '5000-28000', unit: '个/cm³' },
       { label: 'vs 南京市区', value: '30', unit: '倍' },
@@ -38,26 +38,26 @@ export const forestData = {
   // 疗愈价值
   healing: {
     title: '疗愈价值',
-    description: '森林康养是一种在森林环境中进行的身心疗愈方式，通过呼吸新鲜空气、接触自然、放松身心，达到促进健康的效果。',
+    description: '森林康养并不神秘，它更像是一种把步行、停驻、呼吸与自然接触放回日常的方法。好的山水环境不会替人做决定，但会给身心更多慢下来的空间。',
     benefits: [
       {
         title: '身心放松',
-        description: '远离城市喧嚣，在森林的宁静中释放压力，让身心得到彻底放松。',
+        description: '远离城市喧嚣之后，森林的安静会让人更容易把注意力从忙乱里抽离出来。',
         icon: 'Wind',
       },
       {
         title: '呼吸净化',
-        description: '高浓度负氧离子有助于净化呼吸系统，改善肺功能。',
+        description: '空气的清透感不只是一个数字，它会体现在清晨深呼吸、步行和停留时更舒服的身体感受里。',
         icon: 'Air',
       },
       {
         title: '自然疗愈',
-        description: '森林中的植物精气具有天然疗愈作用，有助于提升免疫力。',
+        description: '树影、水面、山风与步道共同构成的自然场景，本身就带着安定情绪、舒展身心的力量。',
         icon: 'Sprout',
       },
       {
         title: '慢生活',
-        description: '在森林中放慢生活节奏，享受当下的宁静与美好。',
+        description: '在森林中放慢生活节奏，不急着赶路，也不急着给每一段停留设定结果。',
         icon: 'Clock',
       },
     ],

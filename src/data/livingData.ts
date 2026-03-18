@@ -5,7 +5,7 @@ export const livingData = {
   hero: {
     title: '品质居住',
     subtitle: 'Quality Living',
-    description: '从景观庭院到室内陈设，把山居的安静感落实到真正可住的空间里。',
+    description: '从景观庭院到室内陈设，把山居的安静感落实到真正可居、可停留、可慢慢适应的生活空间里。',
     image: assetPaths.room3,
     highlights: ['花园洋房环境', '全屋臻装配置', '适老化起居细节'],
   },
@@ -59,30 +59,24 @@ export const livingData = {
   
   // 房间类型
   roomTypes: {
-    title: '房间类型',
-    description: '以真实客房空间展示不同起居方式，满足短住体验与长期康养两类需求。',
+    title: '居住样式',
+    description: '以真实客房空间展示不同起居方式，帮助你理解山居生活的尺度、采光、动线与日常停留感受。',
     types: [
       {
         name: '标准间',
-        price: '516',
-        unit: '元/套/天',
-        description: '舒适标准间，适合单人或双人入住',
+        description: '尺度简洁明快，适合重视居住效率与日常舒适度的停留方式。',
         features: ['独立卫生间', '空调', '液晶电视', '紧急呼叫按钮'],
         image: assetPaths.room1,
       },
       {
         name: '套房',
-        price: '716',
-        unit: '元/套/天',
-        description: '宽敞套房，独立客厅与卧室',
+        description: '起居与休息空间适度分开，更适合希望拥有完整日常节奏的人群。',
         features: ['独立客厅', '卧室', '卫生间', '小厨房'],
         image: assetPaths.room4,
       },
       {
         name: '家庭套房',
-        price: '1280',
-        unit: '元/套/天',
-        description: '大家庭套房，适合家人同住',
+        description: '更强调陪伴与共享，适合家人一起到访时理解园区的居住氛围。',
         features: ['多卧室', '大客厅', '独立厨房', '观景阳台'],
         image: assetPaths.room3,
       },
@@ -110,27 +104,46 @@ export const livingData = {
   // 居住体验
   experience: {
     title: '居住体验',
-    description: '在茅山颐园，享受安静舒适的居住体验，适合长期停留和康养生活。',
+    description: '在茅山颐园，居住不是被安排得满满当当，而是让空间、光线、动线与节奏慢慢配合人的日常。',
     highlights: [
       {
         title: '安静舒适',
-        description: '远离城市喧嚣，享受山间的宁静与安详',
+        description: '远离城市喧闹之后，首先感受到的是声音变得更轻，人的注意力也更容易慢下来。',
         icon: 'VolumeX',
       },
       {
         title: '空气清新',
-        description: '高浓度负氧离子，呼吸每一口都是健康',
+        description: '山林环境带来的清透感，会在清晨开窗、步行回房与院中停留时变得更具体。',
         icon: 'Wind',
       },
       {
         title: '景色宜人',
-        description: '推窗见山，四季风景如画',
+        description: '推窗、转角、步行途中都能遇见山景与园景，让居住更像与环境相处，而非只在室内停留。',
         icon: 'Mountain',
       },
       {
         title: '服务贴心',
-        description: '专业团队24小时贴心服务',
+        description: '比起过度打扰，我们更看重恰到好处的回应，让居住感受保持松弛与体面。',
         icon: 'Heart',
+      },
+    ],
+  },
+
+  impressions: {
+    title: '住在这里，会先感受到什么',
+    description: '许多人向往山居，不只是因为环境好看，更因为人在这样的空间里更容易把生活过得慢一点、稳一点。',
+    items: [
+      {
+        title: '归家路径更柔和',
+        description: '从公共区域走回房间，不必穿过喧闹动线，院落与步道本身就带着一种缓冲情绪的作用。',
+      },
+      {
+        title: '房间尺度更容易安顿日常',
+        description: '无论短暂停留还是长期居住，真正舒服的空间，往往来自采光、收纳、起居转换这些不张扬的细节。',
+      },
+      {
+        title: '好感来自住着不累',
+        description: '我们不把居住体验理解成华丽的展示，而更重视步行是否舒服、休息是否安静、日常是否顺手。',
       },
     ],
   },

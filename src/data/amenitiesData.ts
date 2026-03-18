@@ -164,9 +164,9 @@ export const amenitiesData = {
         image: assetPaths.communityStreet,
       },
       {
-        time: '傍晚',
-        title: '傍晚漫步',
-        description: '沿湖景园林慢行，天色与水面一起把节奏拉得更慢。',
+        time: '下午',
+        title: '午后漫步',
+        description: '沿湖景园林慢行，天光与水面一起把节奏放得更缓、更松弛。',
         image: assetPaths.lake2,
       },
       {

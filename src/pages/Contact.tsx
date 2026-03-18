@@ -128,6 +128,27 @@ export function Contact() {
         </div>
       </section>
 
+      <section className="py-20 lg:py-28">
+        <div className="page-shell">
+          <SectionTitle
+            title={contactData.visitGuide.title}
+            description={contactData.visitGuide.description}
+          />
+
+          <div className="mt-12 grid gap-6 lg:mt-16 lg:grid-cols-3">
+            {contactData.visitGuide.items.map((item) => (
+              <div
+                key={item.title}
+                className="rounded-[1.5rem] border border-[#e4d9ca] bg-white p-6 shadow-[0_16px_42px_rgba(42,40,31,0.06)]"
+              >
+                <h3 className="serif-title text-2xl text-[#1c261f]">{item.title}</h3>
+                <p className="mt-4 text-sm leading-7 text-[#5f6257]">{item.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* FAQ */}
       <section className="py-20 lg:py-28 bg-white">
         <div className="page-shell">

@@ -136,17 +136,9 @@ export function Living() {
                   />
                 </div>
                 <div className="p-6">
-                  <div className="flex items-center justify-between mb-2">
-                    <h3 className="text-xl font-semibold text-[#1A1A1A]">
-                      {room.name}
-                    </h3>
-                    <div className="text-right">
-                      <span className="text-2xl font-bold text-[#2D5A45]">
-                        {room.price}
-                      </span>
-                      <span className="text-sm text-[#6B6B6B]">{room.unit}</span>
-                    </div>
-                  </div>
+                  <h3 className="mb-2 text-xl font-semibold text-[#1A1A1A]">
+                    {room.name}
+                  </h3>
                   <p className="text-[#6B6B6B] text-sm mb-4">{room.description}</p>
                   <div className="flex flex-wrap gap-2">
                     {room.features.map((feature) => (
@@ -165,8 +157,29 @@ export function Living() {
         </div>
       </section>
 
-      {/* Facilities */}
       <section className="py-20 lg:py-28 bg-[#FAF9F6]">
+        <div className="page-shell">
+          <SectionTitle
+            title={livingData.impressions.title}
+            description={livingData.impressions.description}
+          />
+
+          <div className="mt-12 grid gap-6 lg:mt-16 lg:grid-cols-3">
+            {livingData.impressions.items.map((item) => (
+              <div
+                key={item.title}
+                className="rounded-[1.5rem] border border-[#e3d9cc] bg-white p-6 shadow-[0_16px_44px_rgba(43,40,31,0.06)]"
+              >
+                <h3 className="serif-title text-2xl text-[#1c261f]">{item.title}</h3>
+                <p className="mt-4 text-sm leading-7 text-[#5f6257]">{item.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Facilities */}
+      <section className="py-20 lg:py-28 bg-white">
         <div className="page-shell">
           <SectionTitle
             title={livingData.facilities.title}
@@ -188,7 +201,7 @@ export function Living() {
       </section>
 
       {/* Experience */}
-      <section className="py-20 lg:py-28 bg-white">
+      <section className="py-20 lg:py-28 bg-[#FAF9F6]">
         <div className="page-shell">
           <SectionTitle
             title={livingData.experience.title}
