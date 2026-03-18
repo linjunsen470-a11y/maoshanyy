@@ -19,15 +19,17 @@ export function Gallery() {
         title={galleryData.hero.title}
         subtitle={galleryData.hero.subtitle}
         description={galleryData.hero.description}
+        highlights={galleryData.hero.highlights}
         backgroundImage={galleryData.hero.image}
         minHeight="60vh"
       />
 
       {/* Gallery */}
-      <section className="py-20 lg:py-28 bg-white">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+      <section className="py-20 lg:py-28">
+        <div className="page-shell">
           <SectionTitle
             title="精选实景"
+            subtitle="Real Photos"
             description="用镜头记录茅山颐园的每一处美好"
           />
 
@@ -38,10 +40,10 @@ export function Gallery() {
                 key={category.id}
                 onClick={() => setActiveCategory(category.id)}
                 className={cn(
-                  'px-4 py-2 rounded-full text-sm font-medium transition-colors',
+                  'rounded-full px-4 py-2 text-sm font-medium transition-all',
                   activeCategory === category.id
-                    ? 'bg-[#2D5A45] text-white'
-                    : 'bg-[#FAF9F6] text-[#6B6B6B] hover:bg-[#E8F0E9]'
+                    ? 'bg-[#244634] text-white shadow-lg'
+                    : 'bg-[#f5efe5] text-[#6B6B6B] hover:bg-[#ebe4d8]'
                 )}
               >
                 {category.name}
@@ -49,13 +51,12 @@ export function Gallery() {
             ))}
           </div>
 
-          {/* Image Grid */}
-          <div className="mt-12 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+          <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
             {filteredImages.map((image, index) => (
               <div
                 key={index}
                 className={cn(
-                  'group relative aspect-square rounded-xl overflow-hidden cursor-pointer',
+                  'group relative aspect-square cursor-pointer overflow-hidden rounded-[1.5rem] border border-[#e3d9cb] shadow-[0_18px_50px_rgba(40,40,32,0.12)]',
                   index % 5 === 0 && 'md:col-span-2 md:row-span-2'
                 )}
               >

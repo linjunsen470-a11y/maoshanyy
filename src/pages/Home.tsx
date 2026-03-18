@@ -16,9 +16,12 @@ export function Home() {
         title={homeData.hero.title}
         subtitle={homeData.hero.subtitle}
         description={homeData.hero.description}
+        highlights={homeData.hero.highlights}
+        stats={homeData.hero.stats}
         ctaPrimary={{ label: homeData.hero.ctaPrimary, href: '/about' }}
         ctaSecondary={{ label: homeData.hero.ctaSecondary, href: '/contact' }}
         backgroundImage={homeData.hero.backgroundImage}
+        panelImage={homeData.hero.panelImage}
       />
 
       {/* Values */}

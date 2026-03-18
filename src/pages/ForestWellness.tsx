@@ -19,13 +19,14 @@ export function ForestWellness() {
         title={forestData.hero.title}
         subtitle={forestData.hero.subtitle}
         description={forestData.hero.description}
+        highlights={forestData.hero.highlights}
         backgroundImage={forestData.hero.image}
         minHeight="70vh"
       />
 
       {/* Environment */}
       <section className="py-20 lg:py-28 bg-white">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div>
               <SectionTitle
@@ -61,7 +62,7 @@ export function ForestWellness() {
 
       {/* Air Quality */}
       <section className="py-20 lg:py-28 bg-[#FAF9F6]">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div className="aspect-[4/3] rounded-2xl overflow-hidden lg:order-1">
               <img
@@ -98,7 +99,7 @@ export function ForestWellness() {
 
       {/* Healing Benefits */}
       <section className="py-20 lg:py-28 bg-white">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <SectionTitle
             title={forestData.healing.title}
             description={forestData.healing.description}
@@ -128,7 +129,7 @@ export function ForestWellness() {
 
       {/* Activities */}
       <section className="py-20 lg:py-28 bg-[#FAF9F6]">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <SectionTitle
             title={forestData.activities.title}
             description={forestData.activities.description}
@@ -161,7 +162,7 @@ export function ForestWellness() {
 
       {/* Seasons */}
       <section className="py-20 lg:py-28 bg-white">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <SectionTitle
             title={forestData.seasons.title}
             description={forestData.seasons.description}

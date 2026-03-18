@@ -24,13 +24,14 @@ export function Contact() {
         title={contactData.hero.title}
         subtitle={contactData.hero.subtitle}
         description={contactData.hero.description}
+        highlights={contactData.hero.highlights}
         backgroundImage={contactData.hero.image}
         minHeight="60vh"
       />
 
       {/* Contact Info */}
-      <section className="py-20 lg:py-28 bg-white">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+      <section className="py-20 lg:py-28">
+        <div className="page-shell">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 max-w-5xl mx-auto">
             <QRCodeSection />
             <ContactForm />
@@ -39,8 +40,8 @@ export function Contact() {
       </section>
 
       {/* Address & Transportation */}
-      <section className="py-20 lg:py-28 bg-[#FAF9F6]">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+      <section className="py-20 lg:py-28">
+        <div className="page-shell">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
             {/* Address */}
             <div>
@@ -49,12 +50,19 @@ export function Contact() {
                 align="left"
                 className="mb-6"
               />
-              <div className="bg-white p-6 rounded-xl shadow-sm">
-                <div className="flex items-start space-x-3">
-                  <MapPin className="w-6 h-6 text-[#2D5A45] flex-shrink-0 mt-1" />
-                  <div>
-                    <p className="text-[#1A1A1A] text-lg">{contactData.contact.address.full}</p>
-                    <p className="text-[#6B6B6B] mt-1">{contactData.contact.address.note}</p>
+              <div className="overflow-hidden rounded-[1.75rem] border border-[#e0d7ca] bg-white shadow-sm">
+                <img
+                  src={contactData.contact.address.mapImage}
+                  alt={contactData.contact.address.title}
+                  className="aspect-[16/10] w-full object-cover"
+                />
+                <div className="p-6">
+                  <div className="flex items-start space-x-3">
+                    <MapPin className="w-6 h-6 text-[#2D5A45] flex-shrink-0 mt-1" />
+                    <div>
+                      <p className="text-[#1A1A1A] text-lg">{contactData.contact.address.full}</p>
+                      <p className="text-[#6B6B6B] mt-1">{contactData.contact.address.note}</p>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -71,7 +79,10 @@ export function Contact() {
                 {contactData.transportation.methods.map((method, index) => {
                   const IconComponent = iconMap[method.icon] || Car;
                   return (
-                    <div key={index} className="bg-white p-4 rounded-xl shadow-sm flex items-start space-x-4">
+                    <div
+                      key={index}
+                      className="surface-card rounded-[1.5rem] p-4 flex items-start space-x-4"
+                    >
                       <div className="w-10 h-10 bg-[#E8F0E9] rounded-lg flex items-center justify-center flex-shrink-0">
                         <IconComponent className="w-5 h-5 text-[#2D5A45]" />
                       </div>
@@ -91,7 +102,7 @@ export function Contact() {
 
       {/* Visit Experience */}
       <section className="py-20 lg:py-28 bg-[#2D5A45]">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-3xl lg:text-4xl font-semibold text-white mb-4">
               {contactData.visit.title}
@@ -119,9 +130,10 @@ export function Contact() {
 
       {/* FAQ */}
       <section className="py-20 lg:py-28 bg-white">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <SectionTitle
             title={contactData.faq.title}
+            subtitle="FAQ"
             description="常见问题解答"
           />
 
@@ -129,11 +141,11 @@ export function Contact() {
             {contactData.faq.items.map((item, index) => (
               <div
                 key={index}
-                className="border border-gray-200 rounded-xl overflow-hidden"
+                className="overflow-hidden rounded-[1.5rem] border border-[#e3d9cb] bg-white shadow-sm"
               >
                 <button
                   onClick={() => setOpenFaq(openFaq === index ? null : index)}
-                  className="w-full flex items-center justify-between p-4 text-left hover:bg-[#FAF9F6] transition-colors"
+                  className="w-full flex items-center justify-between p-5 text-left transition-colors hover:bg-[#f7f1e6]"
                 >
                   <span className="font-medium text-[#1A1A1A]">{item.question}</span>
                   {openFaq === index ? (

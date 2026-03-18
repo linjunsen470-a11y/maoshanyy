@@ -1,12 +1,12 @@
 import { useScrollAnimation } from '@/hooks/useScrollAnimation';
 import { cn } from '@/lib/utils';
-import { 
-  Trees, 
-  Home, 
-  HeartPulse, 
-  BookOpen, 
+import {
+  Trees,
+  Home,
+  HeartPulse,
+  BookOpen,
   Leaf,
-  type LucideIcon 
+  type LucideIcon,
 } from 'lucide-react';
 
 const iconMap: Record<string, LucideIcon> = {
@@ -33,33 +33,36 @@ export function FeatureCard({
   delay = 0,
 }: FeatureCardProps) {
   const { ref, isVisible } = useScrollAnimation();
-  
   const IconComponent = iconMap[icon] || Leaf;
 
   return (
     <div
       ref={ref}
       className={cn(
-        'group relative overflow-hidden rounded-xl bg-white shadow-sm hover:shadow-lg transition-all duration-500',
+        'group relative overflow-hidden rounded-[1.75rem] border border-[#ddd4c6] bg-white/80 shadow-[0_20px_60px_rgba(49,46,36,0.12)] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_30px_80px_rgba(49,46,36,0.16)] backdrop-blur-sm',
         isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
       )}
       style={{ transitionDelay: `${delay}ms` }}
     >
       {image && (
-        <div className="aspect-[4/3] overflow-hidden">
+        <div className="relative aspect-[4/5] overflow-hidden">
           <img
             src={image}
             alt={title}
-            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
           />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#162217]/65 via-transparent to-transparent" />
         </div>
       )}
-      <div className="p-6">
-        <div className="w-12 h-12 rounded-lg bg-[#E8F0E9] flex items-center justify-center mb-4">
-          <IconComponent className="w-6 h-6 text-[#2D5A45]" />
+
+      <div className={cn('relative p-6', image && '-mt-10')}>
+        <div className="rounded-[1.4rem] bg-white/92 p-6 shadow-[0_16px_50px_rgba(42,42,36,0.14)]">
+          <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#244634]">
+            <IconComponent className="h-6 w-6 text-white" />
+          </div>
+          <h3 className="serif-title text-2xl text-[#1b231c]">{title}</h3>
+          <p className="mt-3 text-sm leading-7 text-[#5f6257]">{description}</p>
         </div>
-        <h3 className="text-xl font-semibold text-[#1A1A1A] mb-2">{title}</h3>
-        <p className="text-[#6B6B6B] text-sm leading-relaxed">{description}</p>
       </div>
     </div>
   );

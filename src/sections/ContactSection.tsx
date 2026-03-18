@@ -5,10 +5,11 @@ import { ContactForm } from '@/components/ContactForm';
 
 export function ContactSection() {
   return (
-    <section className="py-20 lg:py-28 bg-[#2D5A45]">
-      <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+    <section className="py-20 lg:py-28">
+      <div className="page-shell rounded-[2rem] bg-[linear-gradient(135deg,#1a3326_0%,#244634_60%,#2f593f_100%)] px-6 py-12 shadow-[0_28px_80px_rgba(28,54,41,0.26)] lg:px-10">
         <SectionTitle
           title={homeData.contact.title}
+          subtitle="Visit & Contact"
           description={homeData.contact.subtitle}
           light
         />

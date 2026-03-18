@@ -1,17 +1,20 @@
+import { assetPaths } from './assetPaths';
+
 // 配套生活页数据
 export const amenitiesData = {
   hero: {
     title: '配套生活',
     subtitle: 'Amenities',
-    description: '不仅是居住，更是一种生活方式',
-    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920&q=80',
+    description: '把餐饮、文娱、运动与社交真正做进每天的生活半径里。',
+    image: assetPaths.hall3,
+    highlights: ['约2万㎡卿舸书院', '500餐位玉膳房', '影院泳池健身配套'],
   },
   
   // 卿舸书院
   qinggeAcademy: {
     title: '卿舸书院',
     subtitle: 'Qingge Academy',
-    description: '卿舸书院共约2万平方米，以"乐学为序"为主题，开展丰富多彩的教学和社群活动。',
+    description: '卿舸书院以"乐学为序"为主题，承载学习交流、文娱活动、日常社交等多种生活场景。',
     features: [
       '约2万㎡空间',
       '乐学为序主题',
@@ -33,9 +36,9 @@ export const amenitiesData = {
       { name: '宗教室', icon: 'BookOpen' },
     ],
     images: [
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80',
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80',
-      'https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=800&q=80',
+      assetPaths.hall3,
+      assetPaths.cinema,
+      assetPaths.swimmingPool,
     ],
   },
   
@@ -68,8 +71,8 @@ export const amenitiesData = {
       },
     ],
     images: [
-      'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80',
-      'https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&q=80',
+      assetPaths.restaurant,
+      assetPaths.restaurantExterior,
     ],
   },
   
@@ -82,25 +85,25 @@ export const amenitiesData = {
         name: '电影院',
         description: '定期放映经典影片，享受视听盛宴',
         icon: 'Film',
-        image: 'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=80',
+        image: assetPaths.cinema,
       },
       {
         name: '游泳馆',
         description: '恒温泳池，四季可游',
         icon: 'Waves',
-        image: 'https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=600&q=80',
+        image: assetPaths.swimmingPool,
       },
       {
         name: '健身房',
         description: '专业健身器材，科学锻炼',
         icon: 'Dumbbell',
-        image: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=80',
+        image: assetPaths.fitnessRoom,
       },
       {
-        name: '书画室',
-        description: '挥毫泼墨，修身养性',
-        icon: 'Paintbrush',
-        image: 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600&q=80',
+        name: '多功能厅',
+        description: '承接讲座、演出与社群活动，拓展日常生活内容。',
+        icon: 'Users',
+        image: assetPaths.hall3,
       },
     ],
   },
@@ -151,26 +154,26 @@ export const amenitiesData = {
       {
         time: '清晨',
         title: '晨间时光',
-        description: '在森林氧吧中晨练，呼吸新鲜空气，开启美好一天',
-        image: 'https://images.unsplash.com/photo-1507041957456-9c397ce39c97?w=600&q=80',
+        description: '从山居景观与林间微光开始，让一天有更舒展的起点。',
+        image: assetPaths.view1,
       },
       {
         time: '午后',
         title: '午后闲适',
-        description: '在茶坊品茶，在书画室挥毫，享受悠闲时光',
-        image: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=600&q=80',
+        description: '在社区街巷里散步、交流、喝茶，感受生活感而非机构感。',
+        image: assetPaths.communityStreet,
       },
       {
         time: '傍晚',
         title: '傍晚漫步',
-        description: '在园区漫步，欣赏夕阳，感受山间的宁静',
-        image: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80',
+        description: '沿湖景园林慢行，天色与水面一起把节奏拉得更慢。',
+        image: assetPaths.lake2,
       },
       {
         time: '夜晚',
         title: '夜晚静谧',
-        description: '在影院观影，或与朋友棋牌娱乐，享受夜晚时光',
-        image: 'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=80',
+        description: '在影院观影、活动厅交流或室内休闲，让夜晚同样充实而安静。',
+        image: assetPaths.hall2,
       },
     ],
   },

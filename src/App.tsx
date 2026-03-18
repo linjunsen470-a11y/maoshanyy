@@ -11,11 +11,12 @@ import {
   Gallery,
   Contact,
 } from '@/pages';
+import ImageTools from '@/pages/ImageTools';
 
 function App() {
   return (
     <Router>
-      <div className="min-h-screen bg-[#FAF9F6]">
+      <div className="min-h-screen bg-transparent">
         <Header />
         <Routes>
           <Route path="/" element={<Home />} />
@@ -26,6 +27,7 @@ function App() {
           <Route path="/amenities" element={<Amenities />} />
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/image-tools" element={<ImageTools />} />
         </Routes>
         <Footer />
       </div>

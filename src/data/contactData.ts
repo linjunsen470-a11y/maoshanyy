@@ -1,10 +1,13 @@
+import { assetPaths } from './assetPaths';
+
 // 咨询联系页数据
 export const contactData = {
   hero: {
     title: '咨询联系',
     subtitle: 'Contact Us',
-    description: '期待与您相遇，开启茅山康养之旅',
-    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1920&q=80',
+    description: '欢迎来园参观，亲自感受山居环境、居住空间与医养配套。',
+    image: assetPaths.lake3,
+    highlights: ['电话咨询', '微信预约', '2天1夜体验游'],
   },
   
   // 联系方式
@@ -21,6 +24,7 @@ export const contactData = {
       title: '项目地址',
       full: '江苏省常州市金坛区茅山风景区',
       note: '导航搜索"茅山颐园"',
+      mapImage: assetPaths.locationMap,
     },
   },
   

@@ -1,10 +1,13 @@
+import { assetPaths } from './assetPaths';
+
 // 项目介绍页数据
 export const aboutData = {
   hero: {
     title: '项目介绍',
     subtitle: 'About Us',
-    description: '了解茅山颐园的故事与理念',
-    image: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1920&q=80',
+    description: '看清园区区位、运营理念与茅山山居环境',
+    image: assetPaths.aerialForestNight,
+    highlights: ['长三角康养目的地', '1700亩山居园林', '生态养生 自主享老'],
   },
   
   // 项目概况
@@ -15,13 +18,13 @@ export const aboutData = {
       '是南京都市经济圈中集生态环境、文化旅游、人居生活高品位的重点区域，是由江苏默元养老服务管理有限公司运营的大型综合性医养社区，一期开放床位600余张。',
       '公司倡导"生态养生，自主享老"的理念，致力让每一位入住颐园的长者实现"快乐、自由、健康、长寿"的梦想。',
     ],
-    image: 'https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&q=80',
+    image: assetPaths.aerialPark,
   },
   
   // 区位交通
   location: {
     title: '区位交通',
-    description: '茅山颐园位于长三角核心区域，交通便利，多种出行方式可选。',
+    description: '位于常州市金坛区茅山风景区，连接南京、镇江、扬州、常州等城市，适合短途参观与长期康养停留。',
     methods: [
       {
         icon: 'Bus',
@@ -65,7 +68,7 @@ export const aboutData = {
         description: '每立方厘米5000-28000个，是市区30倍',
       },
     ],
-    image: 'https://images.unsplash.com/photo-1507041957456-9c397ce39c97?w=1200&q=80',
+    image: assetPaths.lake1,
   },
   
   // 项目理念

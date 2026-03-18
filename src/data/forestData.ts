@@ -1,22 +1,25 @@
+import { assetPaths } from './assetPaths';
+
 // 森林康养页数据
 export const forestData = {
   hero: {
     title: '森林康养',
     subtitle: 'Forest Wellness',
-    description: '在负氧离子充盈的森林中，找回身心的平衡',
-    image: 'https://images.unsplash.com/photo-1448375240586-882707db888b?w=1920&q=80',
+    description: '在茅山晨雾、山林步道与湖畔园林之间，让呼吸和节奏慢下来。',
+    image: assetPaths.forestMist,
+    highlights: ['91.6%森林覆盖率', '5000-28000个/cm³负氧离子', '四季山居疗愈场景'],
   },
   
   // 山林环境
   environment: {
     title: '山林环境',
-    description: '茅山颐园占地1700亩，坐落于国家5A级茅山旅游风景度假区内，森林覆盖率高达91.6%。',
+    description: '茅山颐园坐落于国家5A级茅山旅游风景度假区内，1700亩园区与山林、湖景、园林相互渗透，形成宜居宜养的自然基底。',
     features: [
       { label: '项目占地', value: '1700', unit: '亩' },
       { label: '森林覆盖', value: '91.6', unit: '%' },
       { label: '负氧离子', value: '5000-28000', unit: '个/cm³' },
     ],
-    image: 'https://images.unsplash.com/photo-1511497584788-876760111969?w=1200&q=80',
+    image: assetPaths.forestLandscape2,
   },
   
   // 空气品质
@@ -29,7 +32,7 @@ export const forestData = {
       { label: 'vs 南京市区', value: '30', unit: '倍' },
       { label: '空气质量', value: '优', unit: '' },
     ],
-    image: 'https://images.unsplash.com/photo-1507041957456-9c397ce39c97?w=1200&q=80',
+    image: assetPaths.forestOxygenBar,
   },
   
   // 疗愈价值
@@ -63,27 +66,27 @@ export const forestData = {
   // 康养活动
   activities: {
     title: '康养活动',
-    description: '在茅山颐园，我们提供丰富多样的森林康养活动，让长者在自然中享受健康生活。',
+    description: '园区里的康养节奏并不喧闹，而是在可步行、可停留、可观景的空间里，自然完成舒展与放松。',
     items: [
       {
-        title: '森林步道',
-        description: '专业设计的森林步道，适合晨间散步、午后漫步。',
-        image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&q=80',
+        title: '林间漫步',
+        description: '沿森林步道缓行，在树影与微风里完成日常运动。',
+        image: assetPaths.forestWalk1,
       },
       {
-        title: '晨练太极',
-        description: '在森林氧吧中练习太极，吐纳之间感受自然的能量。',
-        image: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&q=80',
+        title: '亭台观景',
+        description: '在亭台与院落之间停驻，远眺山色、感受空间的静气。',
+        image: assetPaths.view1,
       },
       {
-        title: '森林瑜伽',
-        description: '在林间空地练习瑜伽，身心合一，感受大自然的宁静。',
-        image: 'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80',
+        title: '湖畔静心',
+        description: '水景园林与山居建筑相映成趣，是慢下来最自然的方式。',
+        image: assetPaths.lake4,
       },
       {
-        title: '自然观察',
-        description: '观察森林中的植物、鸟类，与自然建立深度连接。',
-        image: 'https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=600&q=80',
+        title: '晨光吸氧',
+        description: '在阳光穿林的清晨呼吸高浓度负氧离子，开启舒展的一天。',
+        image: assetPaths.forestSunlight,
       },
     ],
   },
@@ -95,27 +98,27 @@ export const forestData = {
     items: [
       {
         season: '春',
-        title: '春暖花开',
-        description: '万物复苏，山花烂漫，是踏青养生的好时节。',
-        image: 'https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600&q=80',
+        title: '湖畔新绿',
+        description: '园林与水面一起苏醒，适合舒缓散步与观景停留。',
+        image: assetPaths.lake1,
       },
       {
         season: '夏',
-        title: '夏日清凉',
-        description: '森林遮荫，凉爽宜人，是避暑纳凉的理想之地。',
-        image: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80',
+        title: '林荫清凉',
+        description: '树影覆盖步道与庭院，形成天然避暑的山居日常。',
+        image: assetPaths.forestWalk2,
       },
       {
         season: '秋',
-        title: '秋高气爽',
-        description: '层林尽染，天高气爽，是登高望远的好时光。',
-        image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80',
+        title: '晴空远眺',
+        description: '在高阔天色与山居轮廓之间，感受秋日的通透与宁静。',
+        image: assetPaths.forestLandscape1,
       },
       {
         season: '冬',
-        title: '冬日静谧',
-        description: '银装素裹，静谧安详，是静养身心的好季节。',
-        image: 'https://images.unsplash.com/photo-1483664852095-d6cc6870705d?w=600&q=80',
+        title: '冬日静养',
+        description: '雪后的院落更显安静，是适合沉淀心绪的季节场景。',
+        image: assetPaths.winterLiving,
       },
     ],
   },

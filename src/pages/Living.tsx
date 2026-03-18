@@ -11,13 +11,14 @@ export function Living() {
         title={livingData.hero.title}
         subtitle={livingData.hero.subtitle}
         description={livingData.hero.description}
+        highlights={livingData.hero.highlights}
         backgroundImage={livingData.hero.image}
         minHeight="70vh"
       />
 
       {/* Jianbin Building */}
       <section className="py-20 lg:py-28 bg-white">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div>
               <SectionTitle
@@ -70,7 +71,7 @@ export function Living() {
 
       {/* Yixinyuan */}
       <section className="py-20 lg:py-28 bg-[#FAF9F6]">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div className="grid grid-cols-2 gap-4 lg:order-1">
               {livingData.yixinyuan.images.map((image, index) => (
@@ -115,7 +116,7 @@ export function Living() {
 
       {/* Room Types */}
       <section className="py-20 lg:py-28 bg-white">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <SectionTitle
             title={livingData.roomTypes.title}
             description={livingData.roomTypes.description}
@@ -166,7 +167,7 @@ export function Living() {
 
       {/* Facilities */}
       <section className="py-20 lg:py-28 bg-[#FAF9F6]">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <SectionTitle
             title={livingData.facilities.title}
             description={livingData.facilities.description}
@@ -188,7 +189,7 @@ export function Living() {
 
       {/* Experience */}
       <section className="py-20 lg:py-28 bg-white">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <SectionTitle
             title={livingData.experience.title}
             description={livingData.experience.description}

@@ -23,13 +23,14 @@ export function About() {
         title={aboutData.hero.title}
         subtitle={aboutData.hero.subtitle}
         description={aboutData.hero.description}
+        highlights={aboutData.hero.highlights}
         backgroundImage={aboutData.hero.image}
         minHeight="60vh"
       />
 
       {/* Overview */}
       <section className="py-20 lg:py-28 bg-white">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div>
               <SectionTitle
@@ -58,7 +59,7 @@ export function About() {
 
       {/* Location */}
       <section className="py-20 lg:py-28 bg-[#FAF9F6]">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <SectionTitle
             title={aboutData.location.title}
             description={aboutData.location.description}
@@ -88,7 +89,7 @@ export function About() {
 
       {/* Maoshan Background */}
       <section className="py-20 lg:py-28 bg-white">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div className="aspect-[4/3] rounded-2xl overflow-hidden">
               <img
@@ -125,7 +126,7 @@ export function About() {
 
       {/* Philosophy */}
       <section className="py-20 lg:py-28 bg-[#FAF9F6]">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <SectionTitle
             title={aboutData.philosophy.title}
             subtitle={aboutData.philosophy.subtitle}
@@ -155,7 +156,7 @@ export function About() {
 
       {/* Surroundings */}
       <section className="py-20 lg:py-28 bg-white">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <SectionTitle
             title={aboutData.surroundings.title}
             description={aboutData.surroundings.description}

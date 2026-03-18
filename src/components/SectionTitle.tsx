@@ -36,30 +36,35 @@ export function SectionTitle({
         className
       )}
     >
-      {subtitle && (
+      {subtitle ? (
         <span
           className={cn(
-            'text-sm font-medium tracking-widest uppercase mb-2 block',
-            light ? 'text-white/70' : 'text-[#2D5A45]'
+            'mb-4 inline-flex items-center gap-3 text-xs font-medium uppercase tracking-[0.34em]',
+            light ? 'text-white/68' : 'text-[#7a6442]'
           )}
         >
+          <span className={cn('h-px w-10', light ? 'bg-white/28' : 'bg-[#c9a962]')} />
           {subtitle}
         </span>
+      ) : (
+        <span className={cn('mb-4 inline-flex h-px w-14', light ? 'bg-white/30' : 'bg-[#c9a962]')} />
       )}
+
       <h2
         className={cn(
-          'text-3xl lg:text-4xl font-semibold',
-          light ? 'text-white' : 'text-[#1A1A1A]'
+          'serif-title text-3xl lg:text-5xl',
+          light ? 'text-white' : 'text-[#1b231c]'
         )}
       >
         {title}
       </h2>
+
       {description && (
         <p
           className={cn(
-            'mt-4 text-base lg:text-lg max-w-2xl',
+            'mt-5 max-w-2xl text-base leading-8 lg:text-lg',
             align === 'center' && 'mx-auto',
-            light ? 'text-white/80' : 'text-[#6B6B6B]'
+            light ? 'text-white/80' : 'text-[#5f6257]'
           )}
         >
           {description}

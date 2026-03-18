@@ -27,13 +27,14 @@ export function MedicalCare() {
         title={medicalData.hero.title}
         subtitle={medicalData.hero.subtitle}
         description={medicalData.hero.description}
+        highlights={medicalData.hero.highlights}
         backgroundImage={medicalData.hero.image}
         minHeight="70vh"
       />
 
       {/* Jiangnan Hospital */}
       <section className="py-20 lg:py-28 bg-white">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div>
               <SectionTitle
@@ -82,7 +83,7 @@ export function MedicalCare() {
 
       {/* Health Management */}
       <section className="py-20 lg:py-28 bg-[#FAF9F6]">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <SectionTitle
             title={medicalData.healthManagement.title}
             description={medicalData.healthManagement.description}
@@ -118,7 +119,7 @@ export function MedicalCare() {
 
       {/* Sangyutang */}
       <section className="py-20 lg:py-28 bg-white">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div className="aspect-[4/3] rounded-2xl overflow-hidden">
               <img
@@ -170,7 +171,7 @@ export function MedicalCare() {
 
       {/* Medical Security */}
       <section className="py-20 lg:py-28 bg-[#FAF9F6]">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <SectionTitle
             title={medicalData.medicalSecurity.title}
             description={medicalData.medicalSecurity.description}
@@ -200,7 +201,7 @@ export function MedicalCare() {
 
       {/* Promise */}
       <section className="py-20 lg:py-28 bg-[#2D5A45]">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <div className="text-center mb-12">
             <h2 className="text-3xl lg:text-4xl font-semibold text-white mb-4">
               {medicalData.promise.title}

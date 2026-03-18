@@ -1,17 +1,20 @@
+import { assetPaths } from './assetPaths';
+
 // 品质居住页数据
 export const livingData = {
   hero: {
     title: '品质居住',
     subtitle: 'Quality Living',
-    description: '花园洋房环境，全屋臻装配置，即享拎包入住',
-    image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&q=80',
+    description: '从景观庭院到室内陈设，把山居的安静感落实到真正可住的空间里。',
+    image: assetPaths.room3,
+    highlights: ['花园洋房环境', '全屋臻装配置', '适老化起居细节'],
   },
   
   // 健宾楼
   jianbin: {
     title: '健宾楼',
     subtitle: 'Jianbin Building',
-    description: '自带健康基因，依山傍水，林深泉清。紧邻东进水库，天然湿地、森林氧吧、静谧桃园。',
+    description: '依山傍水的健宾楼，将山林景观、适老客房与日常服务动线整合在同一套居住体验中。',
     features: [
       '依山傍水',
       '森林氧吧',
@@ -30,9 +33,9 @@ export const livingData = {
       { name: '棋牌室', icon: 'LayoutGrid' },
     ],
     images: [
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80',
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80',
-      'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&q=80',
+      assetPaths.environmentFacility,
+      assetPaths.room1,
+      assetPaths.room2,
     ],
   },
   
@@ -40,7 +43,7 @@ export const livingData = {
   yixinyuan: {
     title: '逸心园',
     subtitle: 'Yixin Garden',
-    description: '默元养老运营的高品质医养社区，花园洋房环境，全屋臻装配置，即享拎包入住，高品质洋房为长者提供更多享老生活的选择。',
+    description: '逸心园以花园洋房与院落式归家体验为特色，在独立性与社区归属感之间找到平衡。',
     features: [
       '花园洋房',
       '全屋臻装',
@@ -48,16 +51,16 @@ export const livingData = {
       '适老设计',
     ],
     images: [
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80',
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800&q=80',
-      'https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=800&q=80',
+      assetPaths.yixinGate,
+      assetPaths.courtyard,
+      assetPaths.yixinyuanExterior,
     ],
   },
   
   // 房间类型
   roomTypes: {
     title: '房间类型',
-    description: '多种房型可选，满足不同居住需求',
+    description: '以真实客房空间展示不同起居方式，满足短住体验与长期康养两类需求。',
     types: [
       {
         name: '标准间',
@@ -65,7 +68,7 @@ export const livingData = {
         unit: '元/套/天',
         description: '舒适标准间，适合单人或双人入住',
         features: ['独立卫生间', '空调', '液晶电视', '紧急呼叫按钮'],
-        image: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80',
+        image: assetPaths.room1,
       },
       {
         name: '套房',
@@ -73,7 +76,7 @@ export const livingData = {
         unit: '元/套/天',
         description: '宽敞套房，独立客厅与卧室',
         features: ['独立客厅', '卧室', '卫生间', '小厨房'],
-        image: 'https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=600&q=80',
+        image: assetPaths.room4,
       },
       {
         name: '家庭套房',
@@ -81,7 +84,7 @@ export const livingData = {
         unit: '元/套/天',
         description: '大家庭套房，适合家人同住',
         features: ['多卧室', '大客厅', '独立厨房', '观景阳台'],
-        image: 'https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=600&q=80',
+        image: assetPaths.room3,
       },
     ],
   },

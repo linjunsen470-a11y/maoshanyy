@@ -16,6 +16,9 @@ import {
   BookOpen,
   Users,
   Mountain,
+  Dumbbell,
+  PersonStanding,
+  Heart,
   type LucideIcon 
 } from 'lucide-react';
 
@@ -34,6 +37,9 @@ const iconMap: Record<string, LucideIcon> = {
   BookOpen,
   Users,
   Mountain,
+  Dumbbell,
+  PersonStanding,
+  Heart,
 };
 
 export function Amenities() {
@@ -44,13 +50,14 @@ export function Amenities() {
         title={amenitiesData.hero.title}
         subtitle={amenitiesData.hero.subtitle}
         description={amenitiesData.hero.description}
+        highlights={amenitiesData.hero.highlights}
         backgroundImage={amenitiesData.hero.image}
         minHeight="70vh"
       />
 
       {/* Qingge Academy */}
       <section className="py-20 lg:py-28 bg-white">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div>
               <SectionTitle
@@ -108,7 +115,7 @@ export function Amenities() {
 
       {/* Yushan Restaurant */}
       <section className="py-20 lg:py-28 bg-[#FAF9F6]">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div className="grid grid-cols-2 gap-4 lg:order-1">
               {amenitiesData.yushanRestaurant.images.map((image, index) => (
@@ -170,7 +177,7 @@ export function Amenities() {
 
       {/* Entertainment */}
       <section className="py-20 lg:py-28 bg-white">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <SectionTitle
             title={amenitiesData.entertainment.title}
             description={amenitiesData.entertainment.description}
@@ -209,7 +216,7 @@ export function Amenities() {
 
       {/* Community */}
       <section className="py-20 lg:py-28 bg-[#FAF9F6]">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <SectionTitle
             title={amenitiesData.community.title}
             description={amenitiesData.community.description}
@@ -237,7 +244,7 @@ export function Amenities() {
 
       {/* Daily Life */}
       <section className="py-20 lg:py-28 bg-white">
-        <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="page-shell">
           <SectionTitle
             title={amenitiesData.dailyLife.title}
             description={amenitiesData.dailyLife.description}

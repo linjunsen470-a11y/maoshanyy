@@ -27,15 +27,9 @@ export function PreviewSection({
   const { ref, isVisible } = useScrollAnimation();
 
   return (
-    <section ref={ref} className="py-20 lg:py-28 bg-[#FAF9F6]">
-      <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
-        <div
-          className={cn(
-            'grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center',
-            reverse && 'lg:flex-row-reverse'
-          )}
-        >
-          {/* Content */}
+    <section ref={ref} className="py-20 lg:py-28">
+      <div className="page-shell">
+        <div className="grid grid-cols-1 items-center gap-10 rounded-[2rem] border border-[#ddd4c6] bg-white/70 p-6 shadow-[0_20px_70px_rgba(40,40,32,0.1)] backdrop-blur-sm lg:grid-cols-2 lg:gap-16 lg:p-10">
           <div
             className={cn(
               'transition-all duration-700',
@@ -43,34 +37,33 @@ export function PreviewSection({
               isVisible ? 'opacity-100 translate-x-0' : `opacity-0 ${reverse ? 'translate-x-8' : '-translate-x-8'}`
             )}
           >
-            <span className="text-sm font-medium text-[#2D5A45] tracking-widest uppercase">
+            <span className="inline-flex items-center gap-3 text-xs font-medium uppercase tracking-[0.34em] text-[#7a6442]">
+              <span className="h-px w-10 bg-[#c9a962]" />
               {subtitle}
             </span>
-            <h2 className="text-3xl lg:text-4xl font-semibold text-[#1A1A1A] mt-2 mb-4">
-              {title}
-            </h2>
-            <p className="text-[#6B6B6B] leading-relaxed mb-6">
-              {description}
-            </p>
-            
-            <ul className="space-y-3 mb-8">
+            <h2 className="serif-title mt-4 text-3xl text-[#1a231b] lg:text-5xl">{title}</h2>
+            <p className="mt-5 mb-6 leading-8 text-[#5f6257]">{description}</p>
+
+            <ul className="mb-8 grid gap-3 sm:grid-cols-2">
               {features.map((feature) => (
-                <li key={feature} className="flex items-center space-x-2">
-                  <Check className="w-5 h-5 text-[#2D5A45] flex-shrink-0" />
+                <li
+                  key={feature}
+                  className="flex items-center gap-3 rounded-2xl border border-[#e6ddcf] bg-[#fbf8f2] px-4 py-3"
+                >
+                  <Check className="h-5 w-5 flex-shrink-0 text-[#2D5A45]" />
                   <span className="text-[#1A1A1A]">{feature}</span>
                 </li>
               ))}
             </ul>
-            
-            <Button asChild className="bg-[#2D5A45] hover:bg-[#234a38] text-white">
+
+            <Button asChild className="h-12 rounded-full bg-[#244634] px-6 text-white hover:bg-[#1c3729]">
               <Link to={link}>
                 了解更多
-                <ArrowRight className="ml-2 w-4 h-4" />
+                <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
           </div>
 
-          {/* Image */}
           <div
             className={cn(
               'transition-all duration-700 delay-200',
@@ -78,11 +71,11 @@ export function PreviewSection({
               isVisible ? 'opacity-100 translate-x-0' : `opacity-0 ${reverse ? '-translate-x-8' : 'translate-x-8'}`
             )}
           >
-            <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-lg">
+            <div className="image-shell aspect-[4/3]">
               <img
                 src={image}
                 alt={title}
-                className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
               />
             </div>
           </div>

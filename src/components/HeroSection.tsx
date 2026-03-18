@@ -6,6 +6,11 @@ interface HeroSectionProps {
   title: string;
   subtitle?: string;
   description?: string;
+  highlights?: string[];
+  stats?: Array<{
+    value: string;
+    label: string;
+  }>;
   ctaPrimary?: {
     label: string;
     href: string;
@@ -15,6 +20,7 @@ interface HeroSectionProps {
     href: string;
   };
   backgroundImage: string;
+  panelImage?: string;
   minHeight?: string;
 }
 
@@ -22,73 +28,144 @@ export function HeroSection({
   title,
   subtitle,
   description,
+  highlights = [],
+  stats = [],
   ctaPrimary,
   ctaSecondary,
   backgroundImage,
+  panelImage,
   minHeight = '100vh',
 }: HeroSectionProps) {
+  const panelItems =
+    stats.length > 0
+      ? stats
+      : highlights.slice(0, 4).map((item) => ({ value: '•', label: item }));
+
   return (
-    <section
-      className="relative flex items-center justify-center overflow-hidden"
-      style={{ minHeight }}
-    >
-      {/* Background Image */}
+    <section className="relative flex items-center overflow-hidden" style={{ minHeight }}>
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: `url(${backgroundImage})` }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/50" />
+        <div className="absolute inset-0 bg-[linear-gradient(115deg,rgba(18,28,21,0.84)_0%,rgba(18,28,21,0.68)_45%,rgba(18,28,21,0.36)_100%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(201,169,98,0.28),transparent_26%),radial-gradient(circle_at_bottom_left,rgba(255,255,255,0.14),transparent_30%)]" />
       </div>
 
-      {/* Content */}
-      <div className="relative z-10 w-full px-4 sm:px-6 lg:px-8 xl:px-12 py-32 lg:py-40">
-        <div className="max-w-4xl mx-auto text-center">
-          {subtitle && (
-            <span className="inline-block text-white/80 text-sm lg:text-base font-medium tracking-widest uppercase mb-4">
-              {subtitle}
-            </span>
-          )}
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-semibold text-white mb-6 leading-tight">
-            {title}
-          </h1>
-          {description && (
-            <p className="text-lg lg:text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-              {description}
-            </p>
-          )}
-          {(ctaPrimary || ctaSecondary) && (
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              {ctaPrimary && (
-                <Button
-                  asChild
-                  size="lg"
-                  className="bg-[#2D5A45] hover:bg-[#234a38] text-white px-8"
-                >
-                  <Link to={ctaPrimary.href}>
-                    {ctaPrimary.label}
-                    <ArrowRight className="ml-2 w-4 h-4" />
-                  </Link>
-                </Button>
-              )}
-              {ctaSecondary && (
-                <Button
-                  asChild
-                  size="lg"
-                  variant="outline"
-                  className="border-white text-white hover:bg-white hover:text-[#1A1A1A] px-8"
-                >
-                  <Link to={ctaSecondary.href}>{ctaSecondary.label}</Link>
-                </Button>
-              )}
+      <div className="page-shell relative z-10 py-28 lg:py-36">
+        <div className="grid items-end gap-10 lg:grid-cols-[minmax(0,1.15fr)_minmax(320px,420px)]">
+          <div className="max-w-3xl">
+            {subtitle && (
+              <span className="mb-5 inline-flex items-center rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-medium tracking-[0.34em] text-white/86 backdrop-blur">
+                {subtitle}
+              </span>
+            )}
+            <h1 className="serif-title text-4xl leading-tight text-white sm:text-5xl lg:text-6xl xl:text-7xl">
+              {title}
+            </h1>
+            {description && (
+              <p className="mt-6 max-w-2xl text-base leading-8 text-white/82 sm:text-lg">
+                {description}
+              </p>
+            )}
+
+            {highlights.length > 0 && (
+              <div className="mt-8 flex flex-wrap gap-3">
+                {highlights.map((highlight) => (
+                  <span
+                    key={highlight}
+                    className="rounded-full border border-white/16 bg-white/10 px-4 py-2 text-sm text-white/88 backdrop-blur-md"
+                  >
+                    {highlight}
+                  </span>
+                ))}
+              </div>
+            )}
+
+            {(ctaPrimary || ctaSecondary) && (
+              <div className="mt-10 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
+                {ctaPrimary && (
+                  <Button
+                    asChild
+                    size="lg"
+                    className="h-12 rounded-full bg-[#d3b06b] px-8 text-[#182118] hover:bg-[#ddb978]"
+                  >
+                    <Link to={ctaPrimary.href}>
+                      {ctaPrimary.label}
+                      <ArrowRight className="ml-2 w-4 h-4" />
+                    </Link>
+                  </Button>
+                )}
+                {ctaSecondary && (
+                  <Button
+                    asChild
+                    size="lg"
+                    variant="outline"
+                    className="h-12 rounded-full border-white/28 bg-white/5 px-8 text-white hover:bg-white hover:text-[#1A1A1A]"
+                  >
+                    <Link to={ctaSecondary.href}>{ctaSecondary.label}</Link>
+                  </Button>
+                )}
+              </div>
+            )}
+
+            {stats.length > 0 && (
+              <div className="mt-10 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                {stats.map((stat) => (
+                  <div
+                    key={stat.label}
+                    className="rounded-2xl border border-white/14 bg-white/10 px-5 py-4 backdrop-blur-md"
+                  >
+                    <div className="text-2xl font-semibold text-white">{stat.value}</div>
+                    <div className="mt-1 text-sm text-white/72">{stat.label}</div>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+
+          <div className="hidden lg:block">
+            <div className="relative mx-auto max-w-md">
+              <div className="absolute -inset-4 rounded-[2rem] bg-white/10 blur-2xl" />
+              <div className="relative overflow-hidden rounded-[2rem] border border-white/14 bg-white/10 shadow-[0_30px_90px_rgba(0,0,0,0.28)] backdrop-blur-md">
+                <div className="relative aspect-[4/5] overflow-hidden">
+                  <img
+                    src={panelImage ?? backgroundImage}
+                    alt={title}
+                    className="h-full w-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#102016]/88 via-transparent to-transparent" />
+                  <div className="absolute bottom-0 left-0 right-0 p-6">
+                    <p className="text-xs uppercase tracking-[0.28em] text-white/62">
+                      Maoshan Wellness Living
+                    </p>
+                    <p className="mt-2 text-lg text-white/92">
+                      山居、疗愈与日常生活，在同一处园区里自然发生。
+                    </p>
+                  </div>
+                </div>
+
+                {panelItems.length > 0 && (
+                  <div className="grid gap-3 p-5 sm:grid-cols-2">
+                    {panelItems.slice(0, 4).map((item) => (
+                      <div
+                        key={`${item.value}-${item.label}`}
+                        className="rounded-2xl border border-white/12 bg-[#183126]/58 p-4"
+                      >
+                        <div className="text-xl font-semibold text-white">{item.value}</div>
+                        <div className="mt-1 text-sm leading-6 text-white/72">{item.label}</div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
             </div>
-          )}
+          </div>
         </div>
-      </div>
 
-      {/* Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
-        <div className="w-6 h-10 border-2 border-white/50 rounded-full flex justify-center pt-2">
-          <div className="w-1 h-2 bg-white/50 rounded-full" />
+        <div className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 items-center gap-3 text-white/50 lg:flex">
+          <div className="h-px w-14 bg-white/30" />
+          <span className="text-xs uppercase tracking-[0.35em]">Scroll</span>
+          <div className="h-px w-14 bg-white/30" />
         </div>
       </div>
     </section>

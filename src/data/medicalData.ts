@@ -1,10 +1,13 @@
+import { assetPaths } from './assetPaths';
+
 // 医养配套页数据
 export const medicalData = {
   hero: {
     title: '医养配套',
     subtitle: 'Medical Care',
-    description: '专业医疗保障，让长者安心生活',
-    image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=1920&q=80',
+    description: '医疗支持不游离于生活之外，而是融入园区日常，让安心成为长期居住的底气。',
+    image: assetPaths.hospitalFront,
+    highlights: ['16亿元总投资', '医保定点单位', '小病不出园'],
   },
   
   // 江南医院
@@ -24,8 +27,8 @@ export const medicalData = {
       '重病就医绿色通道',
     ],
     images: [
-      'https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?w=800&q=80',
-      'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&q=80',
+      assetPaths.hospitalFront,
+      assetPaths.hall1,
     ],
   },
   
@@ -91,7 +94,7 @@ export const medicalData = {
         icon: 'Activity',
       },
     ],
-    image: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&q=80',
+    image: assetPaths.nursingHomeExterior,
   },
   
   // 医疗保障

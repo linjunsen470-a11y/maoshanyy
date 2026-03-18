@@ -20,10 +20,7 @@ export function ContactForm() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
-    
-    // Simulate form submission
-    await new Promise(resolve => setTimeout(resolve, 1000));
-    
+    await new Promise((resolve) => setTimeout(resolve, 1000));
     setIsSubmitting(false);
     setIsSubmitted(true);
     setFormData({ name: '', phone: '', content: '' });
@@ -33,19 +30,15 @@ export function ContactForm() {
     return (
       <div
         ref={ref}
-        className={`bg-white rounded-2xl p-6 lg:p-8 shadow-lg text-center transition-all duration-700 ${
+        className={`rounded-[1.75rem] border border-white/15 bg-white/92 p-6 text-center shadow-[0_18px_50px_rgba(0,0,0,0.14)] transition-all duration-700 lg:p-8 ${
           isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
         }`}
       >
-        <div className="w-16 h-16 bg-[#E8F0E9] rounded-full flex items-center justify-center mx-auto mb-4">
-          <Send className="w-8 h-8 text-[#2D5A45]" />
+        <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-[#E8F0E9]">
+          <Send className="h-8 w-8 text-[#2D5A45]" />
         </div>
-        <h3 className="text-xl font-semibold text-[#1A1A1A] mb-2">
-          提交成功
-        </h3>
-        <p className="text-[#6B6B6B]">
-          我们会尽快与您联系，感谢您的咨询！
-        </p>
+        <h3 className="text-xl font-semibold text-[#1A1A1A]">提交成功</h3>
+        <p className="mt-2 text-[#6B6B6B]">我们会尽快与您联系，感谢您的咨询！</p>
       </div>
     );
   }
@@ -54,14 +47,15 @@ export function ContactForm() {
     <form
       ref={formRef}
       onSubmit={handleSubmit}
-      className={`bg-white rounded-2xl p-6 lg:p-8 shadow-lg transition-all duration-700 ${
+      className={`rounded-[1.75rem] border border-white/15 bg-white/92 p-6 shadow-[0_18px_50px_rgba(0,0,0,0.14)] transition-all duration-700 lg:p-8 ${
         isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
       }`}
     >
-      <h3 className="text-xl font-semibold text-[#1A1A1A] mb-6">
-        填写咨询信息
-      </h3>
-      
+      <div className="mb-3 inline-flex rounded-full bg-[#f0ebe2] px-4 py-2 text-xs uppercase tracking-[0.28em] text-[#6b6b60]">
+        留资预约
+      </div>
+      <h3 className="mb-6 text-xl font-semibold text-[#1A1A1A]">填写咨询信息</h3>
+
       <div className="space-y-4">
         <div>
           <Label htmlFor="name" className="text-[#1A1A1A]">
@@ -77,7 +71,7 @@ export function ContactForm() {
             className="mt-1"
           />
         </div>
-        
+
         <div>
           <Label htmlFor="phone" className="text-[#1A1A1A]">
             电话 <span className="text-red-500">*</span>
@@ -92,7 +86,7 @@ export function ContactForm() {
             className="mt-1"
           />
         </div>
-        
+
         <div>
           <Label htmlFor="content" className="text-[#1A1A1A]">
             咨询内容
@@ -106,19 +100,17 @@ export function ContactForm() {
             className="mt-1"
           />
         </div>
-        
+
         <Button
           type="submit"
           disabled={isSubmitting}
-          className="w-full bg-[#2D5A45] hover:bg-[#234a38] text-white"
+          className="h-12 w-full rounded-full bg-[#244634] text-white hover:bg-[#1c3729]"
         >
           {isSubmitting ? '提交中...' : '提交咨询'}
-          <Send className="ml-2 w-4 h-4" />
+          <Send className="ml-2 h-4 w-4" />
         </Button>
-        
-        <p className="text-xs text-[#6B6B6B] text-center">
-          提交后我们会尽快与您联系
-        </p>
+
+        <p className="text-center text-xs text-[#6B6B6B]">提交后我们会尽快与您联系</p>
       </div>
     </form>
   );
