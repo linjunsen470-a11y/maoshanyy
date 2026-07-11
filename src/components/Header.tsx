@@ -96,7 +96,7 @@ export function Header() {
             <div className="border-b border-[#ece2d2] px-4 py-4">
               <p className="text-xs uppercase tracking-[0.28em] text-[#7a715f]">页面导航</p>
               <p className="mt-2 text-sm leading-6 text-[#4f564d]">
-                您可以从这里进入各页面，也可以直接预约参观或电话联系。
+                您可以从这里进入各页面，或直接预约参观、电话咨询。
               </p>
             </div>
             <nav className="grid grid-cols-2 gap-3 p-4">

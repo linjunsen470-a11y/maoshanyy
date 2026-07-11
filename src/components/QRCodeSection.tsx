@@ -26,7 +26,7 @@ export function QRCodeSection() {
 
         <div className="flex-1 text-center md:text-left">
           <div className="mb-3 inline-flex rounded-full bg-[#eef2ea] px-4 py-2 text-xs uppercase tracking-[0.28em] text-[#5f6257]">
-            电话和微信都可以
+            电话与微信均可咨询
           </div>
           <div className="mb-3 flex items-center justify-center gap-2 md:justify-start">
             <User className="h-5 w-5 text-[#2D5A45]" />

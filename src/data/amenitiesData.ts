@@ -14,12 +14,12 @@ export const amenitiesData = {
   qinggeAcademy: {
     title: '卿舸书院',
     subtitle: '活动空间',
-    description: '卿舸书院更像园区内的公共活动空间，阅读、书画、运动与交流等日常活动均可在此展开。',
+    description: '卿舸书院是园区内的重要公共活动空间，阅读、书画、运动与交流等日常活动均可在此展开。',
     features: [
       '约2万㎡空间',
-      '能坐能聊也能活动',
-      '平时不容易闷',
-      '适合结伴相处',
+      '交流活动空间',
+      '日常活动充实',
+      '适合邻里交流',
     ],
     facilities: [
       { name: '茶坊', icon: 'Coffee' },
@@ -46,7 +46,7 @@ export const amenitiesData = {
   yushanRestaurant: {
     title: '玉膳房',
     subtitle: '日常餐饮',
-    description: '玉膳房负责园区里的日常用餐，也方便家属来探望时一起吃顿饭、坐一坐。',
+    description: '玉膳房负责园区日常用餐，也便于家属探望时共同用餐与交流。',
     features: [
       '约500餐位',
       '4个包厢',
@@ -79,32 +79,32 @@ export const amenitiesData = {
   // 娱乐设施
   entertainment: {
     title: '娱乐设施',
-    description: '把运动、观影和兴趣活动放进平时的日子里，住下来会更有滋味。',
+    description: '运动、观影和兴趣活动融入日常生活，使长期居住更丰富。',
     facilities: [
       {
         name: '电影院',
-        description: '平时可以看看电影，晚上也多一点轻松消遣。',
+        description: '可用于日常观影与晚间休闲。',
         icon: 'Film',
         image: assetPaths.cinema,
         alt: '茅山颐园康养小镇影院配套，展示长者日常观影空间',
       },
       {
         name: '游泳馆',
-        description: '恒温泳池四季可用，想活动身体时会更方便。',
+        description: '恒温泳池四季可用，便于日常运动。',
         icon: 'Waves',
         image: assetPaths.swimmingPool,
         alt: '茅山颐园康养小镇游泳馆实景，展示长者日常运动配套',
       },
       {
         name: '健身房',
-        description: '器材齐全，平时活动活动筋骨也更顺手。',
+        description: '器材配置较为齐全，便于日常锻炼。',
         icon: 'Dumbbell',
         image: assetPaths.fitnessRoom,
         alt: '茅山颐园康养小镇健身房实景，展示适合长者活动筋骨的运动空间',
       },
       {
         name: '书画室',
-        description: '喜欢写字、画画的人，平时也有个安静地方可以坐下来。',
+        description: '为喜欢书写、绘画的长者提供安静的活动空间。',
         icon: 'Paintbrush',
         image: assetPaths.calligraphyRoom1,
         alt: '茅山颐园康养小镇书画室实景，展示长者写字绘画的文娱空间',
@@ -114,37 +114,37 @@ export const amenitiesData = {
   
   // 社群活动
   community: {
-    title: '平时也不容易闷',
-    description: '有日常交流，也有共同兴趣，更容易认识邻里，日子也会热闹一些。',
+    title: '社群活动',
+    description: '日常交流与共同兴趣活动有助于建立邻里关系，丰富园区生活。',
     activities: [
       {
         title: '琴棋书画',
-        description: '喜欢传统兴趣的长者，平时可以一起交流。',
+        description: '喜欢传统兴趣的长者可在此交流互动。',
         icon: 'Music',
       },
       {
         title: '手工制作',
-        description: '喜欢动手做点东西时，也有人一起。',
+        description: '为手工兴趣提供共同参与空间。',
         icon: 'Scissors',
       },
       {
         title: '舞蹈健身',
-        description: '想活动身体时，有更轻松的方式可以参与。',
+        description: '提供较为轻松的身体活动方式。',
         icon: 'PersonStanding',
       },
       {
         title: '养生课程',
-        description: '平时听一听、学一学，对日常照顾身体也有帮助。',
+        description: '通过课程学习日常养护知识。',
         icon: 'Heart',
       },
       {
         title: '社交聚会',
-        description: '邻里之间常常见面，熟起来也更快。',
+        description: '邻里之间可通过日常活动逐步熟悉。',
         icon: 'Users',
       },
       {
         title: '户外游览',
-        description: '天气合适时，也能到周边走走，换换心情。',
+        description: '天气适宜时，可到周边适度游览，丰富日常体验。',
         icon: 'Mountain',
       },
     ],
@@ -152,8 +152,8 @@ export const amenitiesData = {
   
   // 日常生活
   dailyLife: {
-    title: '在这里，一天怎么过',
-    description: '在茅山颐园，一天的节奏可以慢一点，也更像在认真过日子。',
+    title: '园区日常节奏',
+    description: '在茅山颐园，一天的节奏可以更加舒缓，也更便于形成稳定的日常生活。',
     scenes: [
       {
         time: '清晨',
@@ -172,7 +172,7 @@ export const amenitiesData = {
       {
         time: '下午',
         title: '午后漫步',
-        description: '沿湖景园林慢行，天光与水面一起把节奏放得更缓、更松弛。',
+        description: '沿湖景园林慢行，天光与水面共同营造舒缓的步行体验。',
         image: assetPaths.canalWalkBridge1,
         alt: '茅山颐园康养小镇湖畔步道小桥实景，展示长者午后散步路线',
       },

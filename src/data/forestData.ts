@@ -13,7 +13,7 @@ export const forestData = {
   // 山林环境
   environment: {
     title: '山林环境',
-    description: '茅山颐园坐落在茅山旅游度假区里，山、水、树和建筑靠得很自然。住在这里，平时想出去走走、坐坐，都很方便。',
+    description: '茅山颐园坐落于茅山旅游度假区，山、水、林木与建筑自然相融，便于日常散步、休憩与观景。',
     features: [
       { label: '园区占地', value: '1700', unit: '亩' },
       { label: '森林覆盖', value: '91.6', unit: '%' },
@@ -27,7 +27,7 @@ export const forestData = {
   airQuality: {
     title: '空气品质',
     subtitle: '江苏绿肺',
-    description: '很多人第一次来这里，印象最深的不是某一栋楼，而是空气轻一点、呼吸顺一点，人也容易放松下来。',
+    description: '不少到访者对园区空气与山林环境印象深刻，整体氛围清新舒缓。',
     stats: [
       { label: '负氧离子含量', value: '5000-28000', unit: '个/cm³' },
       { label: '森林覆盖率', value: '91.6', unit: '%' },
@@ -39,27 +39,27 @@ export const forestData = {
   
   // 自然带来的舒缓感
   healing: {
-    title: '为什么很多人来了会觉得舒服',
-    description: '它没有那么玄乎，说到底就是把散步、晒太阳、看风景和慢慢呼吸重新放回日常里。',
+    title: '自然环境带来的舒缓体验',
+    description: '森林康养体现在散步、日照、观景与呼吸等日常细节之中。',
     benefits: [
       {
         title: '身心放松',
-        description: '离开城市喧闹后，人会更容易静下来，心也没那么绷着。',
+        description: '远离城市喧闹后，更容易获得安静放松的身心状态。',
         icon: 'Wind',
       },
       {
         title: '呼吸净化',
-        description: '空气好不好，不用只看数字，走一走、坐一会儿，身体通常就能感觉到。',
+        description: '空气质量可通过负氧离子数据与实地体验共同感受。',
         icon: 'Air',
       },
       {
         title: '自然舒缓',
-        description: '树影、水面、山风和步道放在一起，会让人不知不觉慢下来。',
+        description: '树影、水面、山风与步道共同构成舒缓的自然环境。',
         icon: 'Sprout',
       },
       {
         title: '慢生活',
-        description: '在这样的环境里，不必总赶着做什么，停下来也会觉得很自然。',
+        description: '在这样的环境中，日常节奏可以更加舒缓从容。',
         icon: 'Clock',
       },
     ],
@@ -67,8 +67,8 @@ export const forestData = {
   
   // 康养活动
   activities: {
-    title: '在这里，平时可以怎么待',
-    description: '这里的活动不追求热闹，更像是顺着山水环境，让人慢慢舒展开来。',
+    title: '日常康养活动',
+    description: '园区活动以舒缓、适度为主，并结合山水环境展开。',
     items: [
       {
         title: '林间漫步',
@@ -84,7 +84,7 @@ export const forestData = {
       },
       {
         title: '湖畔静心',
-        description: '水景园林与山居建筑相映成趣，是慢下来最自然的方式。',
+        description: '水景园林与山居建筑相映成趣，是放缓节奏、静心休憩的自然场景。',
         image: assetPaths.gardenCourtyardEvening,
         alt: '茅山颐园康养小镇湖畔庭院实景，展示适合长者静心休憩的园林空间',
       },
@@ -99,23 +99,23 @@ export const forestData = {
 
   rhythm: {
     title: '舒缓有序的日常节奏',
-    description: '真正舒服的康养生活，不是把时间排得满满当当，而是每个时段都能找到适合自己的节奏。',
+    description: '舒适的康养生活不在于密集安排，而在于每个时段都能找到适合自己的节奏。',
     items: [
       {
         title: '晨起步行',
-        description: '先去林间或湖畔走一段不急促的路，让一天从身体真正醒来开始。',
+        description: '可在林间或湖畔缓步行走，以舒展的状态开启一天。',
         image: assetPaths.canalWalkBridge2,
         alt: '茅山颐园康养小镇晨间步道与水岸小桥，展示长者晨起散步场景',
       },
       {
         title: '午后观景',
-        description: '在亭台、水面或院墙转角停驻，把休息与看风景重新变成日常的一部分。',
+        description: '可在亭台、水面或院墙转角短暂停留，让休息与观景融入日常。',
         image: assetPaths.gardenPavilionLake,
         alt: '茅山颐园康养小镇午后亭台观景环境，展示适合长者放松休息的空间',
       },
       {
         title: '傍晚静养',
-        description: '当光线慢慢落下来，院落和步道会让人更愿意把节奏放缓，把情绪也收回来一点。',
+        description: '傍晚时分，院落与步道营造出安静舒缓的休憩氛围。',
         image: assetPaths.gardenCourtyardEvening,
         alt: '茅山颐园康养小镇傍晚庭院实景，展示适合长者安静散步的暮色环境',
       },
@@ -124,8 +124,8 @@ export const forestData = {
   
   // 四季之美
   seasons: {
-    title: '四季都各有味道',
-    description: '春夏秋冬看上去都不一样，也让这里的日子不会单调。',
+    title: '四季景观',
+    description: '春夏秋冬各有景致，使园区生活更具季节变化。',
     items: [
       {
         season: '春',

@@ -101,8 +101,8 @@ export const medicalData = {
   
   // 医疗保障
   medicalSecurity: {
-    title: '住下后的安心感',
-    description: '说到底，就是希望长者住得安心，家属也不用总是悬着心。',
+    title: '长期居住的安心感',
+    description: '园区希望通过医疗与照护支持提升长者居住安全感，并减轻家属顾虑。',
     items: [
       {
         title: '小病不出园',

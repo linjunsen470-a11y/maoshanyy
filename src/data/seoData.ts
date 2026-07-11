@@ -49,13 +49,13 @@ export const pageSEO = {
   },
   faq: {
     title: '常见问题 - 入住、参观与照护答疑',
-    description: '把入住、医疗、配套和参观中最常问的问题先放在一起，方便您和家人提前看看。',
+    description: '汇总入住、医疗、配套和参观等常见问题，便于您和家人提前了解。',
     keywords: '养老社区常见问题,康养社区问答,医养结合问答,养老社区咨询',
     ogImage: '/images/project/garden_courtyard_evening.jpg',
   },
   contact: {
     title: '预约参观 - 前往茅山颐园实地了解',
-    description: '您可以通过电话、微信或在线表单预约参观，实地了解茅山颐园的环境、房间与日常生活。',
+    description: '您可以通过电话、微信或在线表单预约参观，实地了解茅山颐园的环境、房间与服务配套。',
     keywords: '茅山颐园预约,康养社区参观,养老社区咨询,金坛养老咨询',
     ogImage: '/images/project/garden_pavilion_lake.jpg',
   },
@@ -78,7 +78,7 @@ export const structuredDataTemplates = {
     description: '位于茅山旅游度假区的山居养老生活社区',
     contactPoint: {
       '@type': 'ContactPoint',
-      telephone: '+86-136-6238-5371',
+      telephone: '+86-184-5260-2316',
       contactType: '来园咨询',
       availableLanguage: ['zh-CN'],
     },
@@ -89,7 +89,7 @@ export const structuredDataTemplates = {
     name: '茅山颐园康养社区',
     description: '位于茅山旅游度假区，提供居住、看诊支持和日常活动空间的山居养老生活社区。',
     url: defaultSEO.siteUrl,
-    telephone: '+86-136-6238-5371',
+    telephone: '+86-184-5260-2316',
     address: {
       '@type': 'PostalAddress',
       streetAddress: '茅山风景区',

@@ -4,7 +4,7 @@ import { assetPaths } from './assetPaths';
 export const homeData = {
   // Hero区域
   hero: {
-    title: '茅山深处，安享山居生活',
+    title: '茅山深处的山居康养生活',
     subtitle: '茅山风景区内的康养生活社区',
     description: '茅山颐园位于茅山腹地，约1700亩山居园林将居所、医院、书院与日常服务有序布局于同一园区之中，让长者住得安心，也让家属更易放心。',
     ctaPrimary: '了解园区',
@@ -111,7 +111,7 @@ export const homeData = {
     subtitle: '山居日常',
     description: '这里所呈现的，不只是适合参观的环境，更是一种可以长期居住、从容适应的山居生活方式。',
     paragraphs: [
-      '清晨的树影、薄雾与步道，使园区呈现出安静而舒缓的节奏。院墙、湖面与建筑之间的关系恰到好处，人在其中也会自然放松下来。',
+      '清晨的树影、薄雾与步道，使园区呈现出安静而舒缓的节奏。院墙、湖面与建筑相互呼应，形成自然放松的空间体验。',
       '真正舒适的居住环境，往往并非依赖某一项格外醒目的设施，而是开窗、散步、用餐与休息等日常细节都能顺畅自然地展开。',
       '关于空气、景观与实际居住感受，我们仍建议您实地到访体验。文字可以提供概况，现场感受会更加准确。',
     ],
@@ -133,33 +133,33 @@ export const homeData = {
 
   serviceMatrix: {
     title: '医疗、居住、活动与日常生活相互衔接',
-    subtitle: '住下来常会关心的几件事',
+    subtitle: '长期居住关注要点',
     description: '园区将医疗、照护、养身、活动与日常生活集中于同一空间内，使长期居住所需的各项安排更加顺畅。',
     items: [
       {
         title: '医',
         heading: '医院与健康管理',
-        description: '医院和健康管理都在园区里，平时检查、看诊会更方便。',
+        description: '医院与健康管理服务位于园区内，日常检查和看诊更为便利。',
       },
       {
         title: '养',
         heading: '持续照护支持',
-        description: '从住得自在到需要更多照护，前后能更平顺地接上。',
+        description: '从自主生活到进一步照护需求，可实现更平顺的服务衔接。',
       },
       {
         title: '境',
         heading: '山居环境相伴',
-        description: '茅山的山水和人文气息，会让日子更安静，也更容易慢下来。',
+        description: '茅山山水与人文气息营造更安静舒缓的生活环境。',
       },
       {
         title: '乐',
         heading: '文娱活动充实',
-        description: '书画、观影、健身和社交活动都能参加，平时不会觉得单调。',
+        description: '书画、观影、健身和社交活动丰富日常生活内容。',
       },
       {
         title: '居',
         heading: '居住安排完善',
-        description: '院落、洋房和适老化细节放在一起，住着会更顺手，也更有归家的感觉。',
+        description: '院落、洋房与适老化细节相结合，提升日常起居便利度和归属感。',
       },
     ],
   },
@@ -171,7 +171,7 @@ export const homeData = {
       title: '森林康养',
       subtitle: '山林环境',
       description: '山林步道与湖畔园林相伴其间，能够更直观地展现这里安静、舒缓的居住氛围。',
-      features: ['森林覆盖91.6%', '空气清透', '四季景色都在身边'],
+      features: ['森林覆盖91.6%', '空气清透', '四季景观相伴'],
       link: '/forest-wellness',
       image: assetPaths.scenicLandscapeAerial3,
       imageAlt: '茅山颐园康养小镇山林与湖景实景，展示适合长者疗养的自然环境',
@@ -181,7 +181,7 @@ export const homeData = {
       id: 'living',
       title: '居住环境',
       subtitle: '舒适居住',
-      description: '健宾楼和逸心园各有不同住感，但共同点都是安静、顺手，也更照顾长者日常起居。',
+      description: '健宾楼与逸心园各具居住特点，整体环境安静便利，并兼顾长者日常起居需求。',
       features: ['健宾楼', '逸心园', '适老设计'],
       link: '/living',
       image: assetPaths.residentialVillaExterior,
@@ -192,7 +192,7 @@ export const homeData = {
       id: 'medical',
       title: '医疗照护',
       subtitle: '医疗支持',
-      description: '住在这里，安心不只来自环境，也来自身边就有医院、健康管理和护理照护。',
+      description: '居住安心不仅来自环境，也来自园区内医院、健康管理和护理照护的支持。',
       features: ['综合医院体系', '健康管理', '医保定点'],
       link: '/medical-care',
       image: assetPaths.hospitalEntrance,
@@ -203,7 +203,7 @@ export const homeData = {
       id: 'amenities',
       title: '生活配套',
       subtitle: '日常配套',
-      description: '书院、餐厅和休闲空间都在园区里，平时想活动、吃饭、和朋友坐坐都方便。',
+      description: '书院、餐厅和休闲空间均位于园区内，便于开展活动、用餐与社交交流。',
       features: ['卿舸书院', '玉膳房', '活动休闲空间'],
       link: '/amenities',
       image: assetPaths.calligraphyRoom3,
@@ -228,7 +228,7 @@ export const homeData = {
   // 咨询转化
   contact: {
     title: '欢迎预约参观',
-    subtitle: '通过实地参观或短住体验，您会更直观地了解这里的环境、居住感受与日常节奏。',
+    subtitle: '通过实地参观或短住体验，您可更直观地了解园区环境、居住体验与日常服务。',
     cta: '预约参观',
   },
 };
