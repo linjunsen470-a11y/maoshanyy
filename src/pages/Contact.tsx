@@ -5,7 +5,6 @@ import { pageSEO, buildStructuredData } from '@/data/seoData';
 import { HeroSection } from '@/components/HeroSection';
 import { SectionTitle } from '@/components/SectionTitle';
 import { QRCodeSection } from '@/components/QRCodeSection';
-import { ContactForm } from '@/components/ContactForm';
 import { SEO } from '@/components/SEO';
 import { Button } from '@/components/ui/button';
 import { MapPin, ChevronDown, ChevronUp, Bus, Train, Car, TrainFront } from 'lucide-react';
@@ -51,9 +50,8 @@ export function Contact() {
 
         <section className="py-20 lg:py-28">
           <div className="page-shell">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 max-w-5xl mx-auto">
+            <div className="max-w-2xl mx-auto">
               <QRCodeSection />
-              <ContactForm />
             </div>
           </div>
         </section>

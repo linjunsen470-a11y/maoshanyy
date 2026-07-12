@@ -1,7 +1,6 @@
 import { homeData } from '@/data/homeData';
 import { SectionTitle } from '@/components/SectionTitle';
 import { QRCodeSection } from '@/components/QRCodeSection';
-import { ContactForm } from '@/components/ContactForm';
 
 export function ContactSection() {
   return (
@@ -15,9 +14,8 @@ export function ContactSection() {
           light
         />
 
-        <div className="relative mt-12 mx-auto grid max-w-5xl grid-cols-1 gap-8 lg:mt-16 lg:grid-cols-2 lg:gap-12">
+        <div className="relative mt-12 mx-auto max-w-2xl">
           <QRCodeSection />
-          <ContactForm />
         </div>
       </div>
     </section>

@@ -13,16 +13,12 @@ export function useScrollAnimation(options: UseScrollAnimationOptions = {}) {
   useEffect(() => {
     const element = ref.current;
     if (!element) return;
-    if (typeof window === 'undefined') {
-      setIsVisible(true);
-      return;
-    }
-
     const revealIfAlreadyInView = () => {
       const rect = element.getBoundingClientRect();
       const viewHeight = window.innerHeight || document.documentElement.clientHeight;
       if (rect.top <= viewHeight * 0.92 && rect.bottom >= 0) {
-        setIsVisible(true);
+        // Defer state update to next frame to prevent synchronous setState warning in React 19
+        requestAnimationFrame(() => setIsVisible(true));
         return true;
       }
       return false;
@@ -33,7 +29,7 @@ export function useScrollAnimation(options: UseScrollAnimationOptions = {}) {
     }
 
     if (!('IntersectionObserver' in window)) {
-      setIsVisible(true);
+      requestAnimationFrame(() => setIsVisible(true));
       return;
     }
 

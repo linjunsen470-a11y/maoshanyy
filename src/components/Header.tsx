@@ -18,9 +18,6 @@ export function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  useEffect(() => {
-    setIsMobileMenuOpen(false);
-  }, [location]);
 
   const isActive = (href: string) => {
     if (href === '/') {
@@ -41,6 +38,7 @@ export function Header() {
         >
           <Link
             to="/"
+            onClick={() => setIsMobileMenuOpen(false)}
             className="flex min-w-0 flex-1 items-center gap-2.5 py-1.5 lg:w-[300px] lg:min-w-[300px] lg:flex-none lg:gap-3.5 lg:py-2"
           >
             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[0.95rem] border border-[#ddd1bf] bg-[rgba(255,252,247,0.92)] shadow-[inset_0_1px_0_rgba(255,255,255,0.7)] sm:h-12 sm:w-12 lg:h-14 lg:w-14 lg:rounded-[1.15rem]">
@@ -104,6 +102,7 @@ export function Header() {
                 <Link
                   key={item.href}
                   to={item.href}
+                  onClick={() => setIsMobileMenuOpen(false)}
                   className={`rounded-[1.15rem] px-4 py-4 text-[1.05rem] font-medium transition-colors ${
                     isActive(item.href)
                       ? 'bg-[#244634] text-white shadow-[0_14px_30px_rgba(36,70,52,0.16)]'
