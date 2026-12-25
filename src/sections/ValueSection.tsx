@@ -4,24 +4,23 @@ import { SectionTitle } from '@/components/SectionTitle';
 
 export function ValueSection() {
   return (
-    <section className="py-20 lg:py-28">
+    <section className="py-16 lg:py-24">
       <div className="page-shell">
         <SectionTitle
-          title="宜居环境与安心服务"
-          subtitle="四项核心优势"
-          description="生态环境、居住舒适度、医疗照护与生活配套，是许多家庭评估晚年生活品质时最为关注的几个方面。"
+          subtitle="四个关注维度"
+          title="自然、居所、医疗与日常，皆在一园之中"
+          description="生态环境、居住舒适度、医疗照护与生活配套，是家庭评估长期养老居住最核心的四个方面。"
         />
-        
-        <div className="mt-12 lg:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
-          {homeData.values.map((value, index) => (
+
+        <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:mt-12 lg:grid-cols-4 lg:gap-6">
+          {homeData.values.map((value) => (
             <FeatureCard
               key={value.id}
               title={value.title}
               description={value.description}
-              icon={value.icon}
               image={value.image}
               imageAlt={value.imageAlt}
-              delay={index * 100}
+              href={value.href}
             />
           ))}
         </div>

@@ -5,230 +5,134 @@ export const homeData = {
   // Hero区域
   hero: {
     title: '茅山深处的山居康养生活',
-    subtitle: '茅山风景区内的康养生活社区',
-    description: '茅山颐园位于茅山腹地，约1700亩山居园林将居所、医院、书院与日常服务有序布局于同一园区之中，让长者住得安心，也让家属更易放心。',
-    ctaPrimary: '了解园区',
-    ctaSecondary: '预约参观',
+    subtitle: '国家5A级茅山风景区 · 康养生活社区',
+    description:
+      '约1700亩山居园林，将居住院落、园区医院、书院与日常配套有序布局于同一园区内，让长者住得安心，也让家属更放心。',
+    ctaPrimary: '预约参观',
+    ctaSecondary: '园区概览',
     backgroundImage: assetPaths.mainEntranceAerial,
-    panelImage: assetPaths.gardenPavilionLake,
-    panelImageAlt: '茅山颐园康养小镇湖畔亭台实景，适合长者散步休憩的山居环境',
-    highlights: ['生态环境宜人', '居住舒适从容', '医疗照护便利'],
     stats: [
-      { value: '1700亩', label: '山居园区' },
-      { value: '44万㎡', label: '宽敞园区空间' },
+      { value: '1700亩', label: '山居园林占地' },
+      { value: '44万㎡', label: '园区空间规模' },
       { value: '91.6%', label: '森林覆盖率' },
     ],
   },
-  
-  // 核心价值
+
+  // 四项核心维度（直接对应四个专题页）
   values: [
     {
       id: 1,
-      title: '生态环境',
-      description: '山林步道、湖畔园林与四季景色相伴其间，日常散步与休憩都更为舒适。',
-      icon: 'Trees',
+      title: '森林康养',
+      description: '山林步道、湖畔园林与四季景色相伴，日常散步与静养更舒缓。',
+      href: '/forest-wellness',
       image: assetPaths.scenicLandscapeAerial4,
-      imageAlt: '茅山颐园康养小镇山林景观航拍，展示适合长者休养的自然环境',
+      imageAlt: '茅山颐园山林景观航拍',
     },
     {
       id: 2,
       title: '居住环境',
-      description: '苏式院落结合适老化起居细节，兼顾居住舒适度与邻里之间的陪伴感。',
-      icon: 'Home',
+      description: '苏式院落结合适老化起居细节，兼顾安静居住与邻里陪伴。',
+      href: '/living',
       image: assetPaths.residentialVillaExterior,
-      imageAlt: '茅山颐园康养小镇院落住宅外景，展示适合长者居住的花园洋房',
+      imageAlt: '茅山颐园苏式院落住宅外景',
     },
     {
       id: 3,
       title: '医疗照护',
-      description: '园区内配有医院、健康管理与护理照护安排，居住期间更具安心感。',
-      icon: 'HeartPulse',
+      description: '园内配有江南医院、健康管理与护理支持，日常看诊更安心。',
+      href: '/medical-care',
       image: assetPaths.hospitalAerial,
-      imageAlt: '茅山颐园康养小镇江南医院鸟瞰，展示医养结合的配套环境',
+      imageAlt: '茅山颐园江南医院鸟瞰',
     },
     {
       id: 4,
       title: '生活配套',
-      description: '书院、水街与文娱空间均位于园区之中，日常生活更充实，也更为便利。',
-      icon: 'BookOpen',
+      description: '卿舸书院、玉膳房与商业水街均在园内，日常生活充实便利。',
+      href: '/amenities',
       image: assetPaths.waterStreetDay,
-      imageAlt: '茅山颐园康养小镇商业水街实景，展示长者与家属都能使用的日常配套',
+      imageAlt: '茅山颐园商业水街实景',
     },
   ],
-  
-  // 项目概览
-  overview: {
-    title: '园区概况',
-    description: '茅山颐园位于国家5A级茅山旅游度假区内，居住、看诊、活动、用餐与日常散步均可在同一园区内完成。对许多家庭而言，这样的布局更为省心，也更适合长期居住。',
-    stats: [
-      { value: '1700', unit: '亩', label: '园区占地' },
-      { value: '44', unit: '万㎡', label: '可用空间' },
-      { value: '0.34', unit: '', label: '低密容积率' },
-    ],
-    image: assetPaths.courtyardAerial2,
-  },
 
-  projectStrength: {
-    title: '环境之外，更重要的是居住安心',
-    subtitle: '安心基础',
-    description: '许多家庭初次了解养老社区时，往往会先关注环境，最终仍会回到几项更实际的判断：居住是否舒适、就医是否便利、日常是否充实，以及后续照护能否顺利衔接。',
+  // 项目概览与核心指标
+  overview: {
+    subtitle: '园区概览',
+    title: '环境之外，更重要的是长住安心',
+    description:
+      '茅山颐园位于国家5A级茅山旅游度假区内，居住、就医、用餐、活动与日常散步均可在同一园区内完成。低密院落格局配合连续照护与日常服务，让长者住得舒心，也让家属探望更从容。',
+    image: assetPaths.courtyardAerial2,
+    imageAlt: '茅山颐园整体院落与低密山居鸟瞰',
     metrics: [
       {
-        value: '182项',
-        label: '照料与健康服务',
-        detail: '涵盖生活照料、健康管理、康复训练、膳食营养与日常关怀，为长期居住提供更稳妥的支持。',
+        value: '0.34',
+        label: '低密容积率',
+        detail: '开阔院落与步道格局，日常出行安静舒展。',
       },
       {
         value: '800张',
         label: '医院床位配置',
-        detail: '江南医院具备较为完善的床位与诊疗安排，日常看诊与检查更为便利。',
+        detail: '园内江南医院支撑日常诊疗与健康随访。',
+      },
+      {
+        value: '182项',
+        label: '照料与健康服务',
+        detail: '覆盖生活照料、健康管理、膳食与康复支持。',
       },
       {
         value: '2.2万㎡',
         label: '文娱活动空间',
-        detail: '卿舸书院可承载学习、运动、社交与兴趣活动，丰富日常生活内容。',
-      },
-      {
-        value: '2025',
-        label: '案例入选记录',
-        detail: '园区曾入选公开案例，可为您和家人的了解与判断提供更多参考。',
-      },
-    ],
-    gallery: [
-      {
-        src: assetPaths.mainEntranceAerial,
-        alt: '茅山颐园康养小镇主入口鸟瞰，展示山居园区整体风貌',
-        objectPosition: 'right center',
-      },
-      { src: assetPaths.hospitalAerial, alt: '茅山颐园康养小镇江南医院鸟瞰，展示医养结合配套环境' },
-      { src: assetPaths.waterStreetDay, alt: '茅山颐园康养小镇商业水街实景，展示长者日常休闲与生活配套' },
-    ],
-  },
-
-  // 山居氛围
-  atmosphere: {
-    title: '山居生活氛围',
-    subtitle: '山居日常',
-    description: '这里所呈现的，不只是适合参观的环境，更是一种可以长期居住、从容适应的山居生活方式。',
-    paragraphs: [
-      '清晨的树影、薄雾与步道，使园区呈现出安静而舒缓的节奏。院墙、湖面与建筑相互呼应，形成自然放松的空间体验。',
-      '真正舒适的居住环境，往往并非依赖某一项格外醒目的设施，而是开窗、散步、用餐与休息等日常细节都能顺畅自然地展开。',
-      '关于空气、景观与实际居住感受，我们仍建议您实地到访体验。文字可以提供概况，现场感受会更加准确。',
-    ],
-    notes: [
-      {
-        title: '景观融入日常',
-        description: '从院落到临湖空间，景观并非短暂停留的点缀，而是日常生活中的长期陪伴。',
-      },
-      {
-        title: '舒适来自细节',
-        description: '树影、风声、开阔步道与可停留的户外空间，共同构成更宜人的日常环境。',
-      },
-      {
-        title: '安心感的来源',
-        description: '不仅在于环境观感，更在于居住轻松、起居便利，以及家属到访时的踏实感受。',
+        detail: '卿舸书院承载书画、观影、运动与社交日常。',
       },
     ],
   },
 
-  serviceMatrix: {
-    title: '医疗、居住、活动与日常生活相互衔接',
-    subtitle: '长期居住关注要点',
-    description: '园区将医疗、照护、养身、活动与日常生活集中于同一空间内，使长期居住所需的各项安排更加顺畅。',
-    items: [
-      {
-        title: '医',
-        heading: '医院与健康管理',
-        description: '医院与健康管理服务位于园区内，日常检查和看诊更为便利。',
-      },
-      {
-        title: '养',
-        heading: '持续照护支持',
-        description: '从自主生活到进一步照护需求，可实现更平顺的服务衔接。',
-      },
-      {
-        title: '境',
-        heading: '山居环境相伴',
-        description: '茅山山水与人文气息营造更安静舒缓的生活环境。',
-      },
-      {
-        title: '乐',
-        heading: '文娱活动充实',
-        description: '书画、观影、健身和社交活动丰富日常生活内容。',
-      },
-      {
-        title: '居',
-        heading: '居住安排完善',
-        description: '院落、洋房与适老化细节相结合，提升日常起居便利度和归属感。',
-      },
-    ],
-  },
-  
-  // 模块预览
+  // 重点专题精选（精选最具决策价值的2项：医疗与日常配套）
   previews: [
     {
-      id: 'forest',
-      title: '森林康养',
-      subtitle: '山林环境',
-      description: '山林步道与湖畔园林相伴其间，能够更直观地展现这里安静、舒缓的居住氛围。',
-      features: ['森林覆盖91.6%', '空气清透', '四季景观相伴'],
-      link: '/forest-wellness',
-      image: assetPaths.scenicLandscapeAerial3,
-      imageAlt: '茅山颐园康养小镇山林与湖景实景，展示适合长者疗养的自然环境',
-      reverse: false,
-    },
-    {
-      id: 'living',
-      title: '居住环境',
-      subtitle: '舒适居住',
-      description: '健宾楼与逸心园各具居住特点，整体环境安静便利，并兼顾长者日常起居需求。',
-      features: ['健宾楼', '逸心园', '适老设计'],
-      link: '/living',
-      image: assetPaths.residentialVillaExterior,
-      imageAlt: '茅山颐园康养小镇住宅外景，展示适合老年人之家式安心居住的院落环境',
-      reverse: true,
-    },
-    {
       id: 'medical',
-      title: '医疗照护',
-      subtitle: '医疗支持',
-      description: '居住安心不仅来自环境，也来自园区内医院、健康管理和护理照护的支持。',
-      features: ['综合医院体系', '健康管理', '医保定点'],
+      title: '江南医院就在园内，日常看诊更省心',
+      subtitle: '医疗照护',
+      description:
+        '居住的安心不仅来自自然环境，更来自触手可及的医疗与护理支持。园内设有江南医院、健康管理中心及桑榆堂护理安排，日常问诊、慢病随访与转诊衔接更为顺畅。',
+      features: ['园内二级综合医院体系', '医保定点单位', '日常健康档案与慢病随访', '急重症绿色通道衔接'],
       link: '/medical-care',
       image: assetPaths.hospitalEntrance,
-      imageAlt: '茅山颐园康养小镇江南医院入口实景，展示医养结合与长者照护配套',
+      imageAlt: '茅山颐园江南医院入口实景',
       reverse: false,
     },
     {
       id: 'amenities',
-      title: '生活配套',
-      subtitle: '日常配套',
-      description: '书院、餐厅和休闲空间均位于园区内，便于开展活动、用餐与社交交流。',
-      features: ['卿舸书院', '玉膳房', '活动休闲空间'],
+      title: '书院、餐厅与水街，让日常更有烟火气',
+      subtitle: '生活配套',
+      description:
+        '2.2万平方米卿舸书院、玉膳房餐厅与商业水街均分布在园区步行范围内，无论是品茶书画、游泳观影，还是家人周末来访聚餐，都能自然融入每一天。',
+      features: ['卿舸书院文娱与健身空间', '玉膳房营养膳食与家庭聚餐', '恒温泳池与社区影院', '商业水街日常便民配套'],
       link: '/amenities',
       image: assetPaths.calligraphyRoom3,
-      imageAlt: '茅山颐园康养小镇书院活动空间，展示长者日常文娱与社交场景',
+      imageAlt: '茅山颐园卿舸书院活动空间实景',
       reverse: true,
     },
   ],
-  
-  // 实景图集预览
+
+  // 实景图集预览（与页面其他区域无重复图片）
   gallery: {
-    title: '实景展示',
+    title: '园区实景',
+    subtitle: '真实画面',
+    description: '透过园区实拍，直观感受这里的园林步道、居住空间与日常氛围。',
     images: [
-      { src: assetPaths.mainEntranceAerial, alt: '茅山颐园康养小镇园区中轴鸟瞰，展示整体山居布局' },
-      { src: assetPaths.gardenPavilionLake, alt: '茅山颐园康养小镇湖畔亭台景观，展示适合长者散步休憩的环境' },
-      { src: assetPaths.residentialVillaExterior, alt: '茅山颐园康养小镇苏式院墅外观，展示老年人之家式温和居住氛围' },
-      { src: assetPaths.hospitalAerial, alt: '茅山颐园康养小镇江南医院鸟瞰，展示医养结合配套' },
-      { src: assetPaths.calligraphyRoom4, alt: '茅山颐园康养小镇书画活动空间，展示长者文娱日常' },
-      { src: assetPaths.waterStreetDay, alt: '茅山颐园康养小镇商业水街实景，展示家属来访时可体验的生活配套' },
+      { src: assetPaths.gardenPavilionLake, alt: '湖畔亭台与园林水景' },
+      { src: assetPaths.courtyardSuStyle, alt: '苏式院落庭院细节' },
+      { src: assetPaths.room3, alt: '套房客厅与起居空间' },
+      { src: assetPaths.hospitalGardenPond, alt: '医院庭院水景环境' },
+      { src: assetPaths.calligraphyRoom4, alt: '书院书画活动室' },
+      { src: assetPaths.swimmingPool, alt: '室内游泳健身空间' },
     ],
   },
-  
+
   // 咨询转化
   contact: {
-    title: '欢迎预约参观',
-    subtitle: '通过实地参观或短住体验，您可更直观地了解园区环境、居住体验与日常服务。',
-    cta: '预约参观',
+    subtitle: '实地感受',
+    title: '欢迎预约来园参观',
+    description: '图文只能提供概览，欢迎预约实地参观或体验 2 天 1 夜短住，亲身感受园区的环境与日常服务。',
   },
 };

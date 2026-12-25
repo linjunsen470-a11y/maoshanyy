@@ -47,8 +47,8 @@ export const aboutData = {
       {
         icon: 'Train',
         title: '高铁',
-        description: '距离南沿江高铁茅山站约1公里',
-        detail: '也可经金坛方向换乘公交或短途接驳到园区',
+        description: '可乘高铁至南沿江高铁茅山站或金坛站',
+        detail: '金坛方向可换乘公交 252、252A 或短途接驳前往园区',
       },
       {
         icon: 'Subway',

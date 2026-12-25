@@ -3,25 +3,25 @@ import { pageSEO, buildStructuredData } from '@/data/seoData';
 import { HeroSection } from '@/components/HeroSection';
 import { SectionTitle } from '@/components/SectionTitle';
 import { SEO } from '@/components/SEO';
-import { 
-  Coffee, 
-  Waves, 
-  Paintbrush, 
-  LayoutGrid, 
-  Film, 
-  Circle, 
-  Feather, 
-  CircleDot, 
-  Scissors, 
-  Mic, 
-  Music, 
+import {
+  Coffee,
+  Waves,
+  Paintbrush,
+  LayoutGrid,
+  Film,
+  Circle,
+  Feather,
+  CircleDot,
+  Scissors,
+  Mic,
+  Music,
   BookOpen,
   Users,
   Mountain,
   Dumbbell,
   PersonStanding,
   Heart,
-  type LucideIcon 
+  type LucideIcon,
 } from 'lucide-react';
 
 const iconMap: Record<string, LucideIcon> = {
@@ -65,239 +65,248 @@ export function Amenities() {
       />
 
       <main>
-      {/* Hero */}
-      <HeroSection
-        title={amenitiesData.hero.title}
-        subtitle={amenitiesData.hero.subtitle}
-        description={amenitiesData.hero.description}
-        highlights={amenitiesData.hero.highlights}
-        backgroundImage={amenitiesData.hero.image}
-        minHeight="70vh"
-      />
+        <HeroSection
+          title={amenitiesData.hero.title}
+          subtitle={amenitiesData.hero.subtitle}
+          description={amenitiesData.hero.description}
+          highlights={amenitiesData.hero.highlights}
+          backgroundImage={amenitiesData.hero.image}
+        />
 
-      {/* Qingge Academy */}
-      <section className="py-20 lg:py-28 bg-white">
-        <div className="page-shell">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            <div>
-              <SectionTitle
-                title={amenitiesData.qinggeAcademy.title}
-                subtitle={amenitiesData.qinggeAcademy.subtitle}
-                align="left"
-                className="mb-6"
-              />
-              <p className="text-[#6B6B6B] leading-relaxed mb-6">
-                {amenitiesData.qinggeAcademy.description}
-              </p>
-              <div className="flex flex-wrap gap-2 mb-6">
-                {amenitiesData.qinggeAcademy.features.map((feature) => (
-                  <span
-                    key={feature}
-                    className="bg-[#E8F0E9] text-[#2D5A45] px-3 py-1 rounded-full text-sm"
-                  >
-                    {feature}
-                  </span>
-                ))}
-              </div>
-              <div className="grid grid-cols-4 gap-2">
-                {amenitiesData.qinggeAcademy.facilities.map((facility) => {
-                  const IconComponent = iconMap[facility.icon] || Circle;
-                  return (
-                    <div key={facility.name} className="text-center p-2">
-                      <div className="w-10 h-10 bg-[#FAF9F6] rounded-lg flex items-center justify-center mx-auto mb-1">
-                        <IconComponent className="w-5 h-5 text-[#2D5A45]" />
+        <section className="bg-white py-16 lg:py-24">
+          <div className="page-shell">
+            <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">
+              <div>
+                <SectionTitle
+                  subtitle={amenitiesData.qinggeAcademy.subtitle}
+                  title={amenitiesData.qinggeAcademy.title}
+                  description={amenitiesData.qinggeAcademy.description}
+                />
+
+                <div className="mt-5 flex flex-wrap gap-2">
+                  {amenitiesData.qinggeAcademy.features.map((feature) => (
+                    <span
+                      key={feature}
+                      className="rounded-md bg-[#eef3ee] px-3 py-1 text-sm text-[#244634]"
+                    >
+                      {feature}
+                    </span>
+                  ))}
+                </div>
+
+                <div className="mt-7 grid grid-cols-3 gap-2.5 border-t border-[#e5e1d7] pt-6 sm:grid-cols-4">
+                  {amenitiesData.qinggeAcademy.facilities.map((facility) => {
+                    const IconComponent = iconMap[facility.icon] || Circle;
+                    return (
+                      <div
+                        key={facility.name}
+                        className="flex items-center gap-2 rounded-lg bg-[#faf9f5] px-3 py-2 text-xs text-[#1c241e] sm:text-sm"
+                      >
+                        <IconComponent className="h-4 w-4 shrink-0 text-[#244634]" />
+                        <span className="truncate">{facility.name}</span>
                       </div>
-                      <span className="text-xs text-[#6B6B6B]">{facility.name}</span>
-                    </div>
-                  );
-                })}
+                    );
+                  })}
+                </div>
               </div>
-            </div>
-            <div className="grid grid-cols-2 gap-4">
-              {amenitiesData.qinggeAcademy.images.map((image, index) => (
-                <div
-                  key={index}
-                  className={`aspect-square rounded-xl overflow-hidden ${
-                    index === 0 ? 'col-span-2' : ''
-                  }`}
-                >
-                  <img
-                    src={image.src}
-                    alt={image.alt}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
 
-      {/* Yushan Restaurant */}
-      <section className="py-20 lg:py-28 bg-[#FAF9F6]">
-        <div className="page-shell">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-            <div className="grid grid-cols-2 gap-4 lg:order-1">
-              {amenitiesData.yushanRestaurant.images.map((image, index) => (
-                <div
-                  key={index}
-                  className={`aspect-square rounded-xl overflow-hidden ${
-                    index === 0 ? 'col-span-2' : ''
-                  }`}
-                >
-                  <img
-                    src={image.src}
-                    alt={image.alt}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-              ))}
-            </div>
-            <div className="lg:order-2">
-              <SectionTitle
-                title={amenitiesData.yushanRestaurant.title}
-                subtitle={amenitiesData.yushanRestaurant.subtitle}
-                align="left"
-                className="mb-6"
-              />
-              <p className="text-[#6B6B6B] leading-relaxed mb-6">
-                {amenitiesData.yushanRestaurant.description}
-              </p>
-              <div className="flex flex-wrap gap-2 mb-6">
-                {amenitiesData.yushanRestaurant.features.map((feature) => (
-                  <span
-                    key={feature}
-                    className="bg-white text-[#2D5A45] px-3 py-1 rounded-full text-sm border border-[#2D5A45]"
+              <div className="grid grid-cols-2 gap-3.5">
+                {amenitiesData.qinggeAcademy.images.map((image, index) => (
+                  <div
+                    key={image.src}
+                    className={`photo-frame ${
+                      index === 0 ? 'col-span-2 aspect-[16/10]' : 'aspect-[4/3]'
+                    }`}
                   >
-                    {feature}
-                  </span>
-                ))}
-              </div>
-              <div className="space-y-4">
-                {amenitiesData.yushanRestaurant.mealPlans.map((plan) => (
-                  <div key={plan.name} className="bg-white p-4 rounded-lg">
-                    <div className="flex items-center justify-between mb-2">
-                      <h4 className="font-medium text-[#1A1A1A]">{plan.name}</h4>
-                    </div>
-                    <p className="text-sm text-[#6B6B6B] mb-2">{plan.description}</p>
-                    <div className="flex flex-wrap gap-2">
-                      {plan.features.map((feature) => (
-                        <span key={feature} className="text-xs bg-[#E8F0E9] text-[#2D5A45] px-2 py-1 rounded">
-                          {feature}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Entertainment */}
-      <section className="py-20 lg:py-28 bg-white">
-        <div className="page-shell">
-          <SectionTitle
-            title={amenitiesData.entertainment.title}
-            description={amenitiesData.entertainment.description}
-          />
-
-          <div className="mt-12 lg:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {amenitiesData.entertainment.facilities.map((facility, index) => {
-              const IconComponent = iconMap[facility.icon] || Circle;
-              return (
-                <div
-                  key={index}
-                  className="group bg-[#FAF9F6] rounded-xl overflow-hidden hover:shadow-lg transition-shadow"
-                >
-                  <div className="aspect-[4/3] overflow-hidden">
                     <img
-                      src={facility.image}
-                      alt={facility.alt}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      src={image.src}
+                      alt={image.alt}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-full w-full object-cover"
                     />
                   </div>
-                  <div className="p-4">
-                    <div className="flex items-center space-x-2 mb-2">
-                      <IconComponent className="w-5 h-5 text-[#2D5A45]" />
-                      <h3 className="text-lg font-semibold text-[#1A1A1A]">
-                        {facility.name}
-                      </h3>
-                    </div>
-                    <p className="text-[#6B6B6B] text-sm">{facility.description}</p>
-                  </div>
-                </div>
-              );
-            })}
+                ))}
+              </div>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* Community */}
-      <section className="py-20 lg:py-28 bg-[#FAF9F6]">
-        <div className="page-shell">
-          <SectionTitle
-            title={amenitiesData.community.title}
-            description={amenitiesData.community.description}
-          />
-
-          <div className="mt-12 lg:mt-16 grid grid-cols-2 sm:grid-cols-3 gap-4">
-            {amenitiesData.community.activities.map((activity, index) => {
-              const IconComponent = iconMap[activity.icon] || Circle;
-              return (
-                <div
-                  key={index}
-                  className="bg-white p-6 rounded-xl text-center hover:shadow-md transition-shadow"
-                >
-                  <div className="w-12 h-12 bg-[#E8F0E9] rounded-full flex items-center justify-center mx-auto mb-3">
-                    <IconComponent className="w-6 h-6 text-[#2D5A45]" />
+        <section className="border-t border-[#e5e1d7] py-16 lg:py-24">
+          <div className="page-shell">
+            <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">
+              <div className="grid grid-cols-2 gap-3.5 lg:order-1">
+                {amenitiesData.yushanRestaurant.images.map((image, index) => (
+                  <div
+                    key={image.src}
+                    className={`photo-frame ${
+                      index === 0 ? 'col-span-2 aspect-[16/10]' : 'aspect-[4/3]'
+                    }`}
+                  >
+                    <img
+                      src={image.src}
+                      alt={image.alt}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-full w-full object-cover"
+                    />
                   </div>
-                  <h3 className="font-medium text-[#1A1A1A] mb-1">{activity.title}</h3>
-                  <p className="text-sm text-[#6B6B6B]">{activity.description}</p>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
+                ))}
+              </div>
 
-      {/* Daily Life */}
-      <section className="py-20 lg:py-28 bg-white">
-        <div className="page-shell">
-          <SectionTitle
-            title={amenitiesData.dailyLife.title}
-            description={amenitiesData.dailyLife.description}
-          />
-
-          <div className="mt-12 lg:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {amenitiesData.dailyLife.scenes.map((scene, index) => (
-              <div
-                key={index}
-                className="group relative aspect-[3/4] rounded-xl overflow-hidden"
-              >
-                <img
-                  src={scene.image}
-                  alt={scene.alt}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              <div className="lg:order-2">
+                <SectionTitle
+                  subtitle={amenitiesData.yushanRestaurant.subtitle}
+                  title={amenitiesData.yushanRestaurant.title}
+                  description={amenitiesData.yushanRestaurant.description}
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
-                <div className="absolute top-4 left-4">
-                  <span className="bg-[#2D5A45] text-white px-3 py-1 rounded-full text-sm">
-                    {scene.time}
-                  </span>
+
+                <div className="mt-5 flex flex-wrap gap-2">
+                  {amenitiesData.yushanRestaurant.features.map((feature) => (
+                    <span
+                      key={feature}
+                      className="rounded-md bg-[#eef3ee] px-3 py-1 text-sm text-[#244634]"
+                    >
+                      {feature}
+                    </span>
+                  ))}
                 </div>
-                <div className="absolute bottom-0 left-0 right-0 p-6">
-                  <h3 className="text-xl font-semibold text-white mb-1">
-                    {scene.title}
-                  </h3>
-                  <p className="text-white/80 text-sm">{scene.description}</p>
+
+                <div className="mt-7 space-y-3.5">
+                  {amenitiesData.yushanRestaurant.mealPlans.map((plan) => (
+                    <div key={plan.name} className="clean-card p-5">
+                      <h3 className="text-base font-semibold text-[#1c241e]">
+                        {plan.name}
+                      </h3>
+                      <p className="mt-1.5 text-sm leading-6 text-[#586159]">
+                        {plan.description}
+                      </p>
+                      <div className="mt-3 flex flex-wrap gap-1.5">
+                        {plan.features.map((feature) => (
+                          <span
+                            key={feature}
+                            className="rounded-md bg-[#f3f1ea] px-2.5 py-0.5 text-xs text-[#586159]"
+                          >
+                            {feature}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
                 </div>
               </div>
-            ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+
+        <section className="border-t border-[#e5e1d7] bg-white py-16 lg:py-24">
+          <div className="page-shell">
+            <SectionTitle
+              subtitle="休闲文娱"
+              title={amenitiesData.entertainment.title}
+              description={amenitiesData.entertainment.description}
+            />
+
+            <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:mt-12 lg:grid-cols-4">
+              {amenitiesData.entertainment.facilities.map((facility) => {
+                const IconComponent = iconMap[facility.icon] || Circle;
+                return (
+                  <article key={facility.name} className="clean-card overflow-hidden">
+                    <div className="aspect-[4/3] overflow-hidden bg-[#ece9e0]">
+                      <img
+                        src={facility.image}
+                        alt={facility.alt}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-full w-full object-cover"
+                      />
+                    </div>
+                    <div className="p-5">
+                      <div className="flex items-center gap-2">
+                        <IconComponent className="h-4 w-4 shrink-0 text-[#244634]" />
+                        <h3 className="serif-title text-lg text-[#1c241e]">
+                          {facility.name}
+                        </h3>
+                      </div>
+                      <p className="mt-2 text-sm leading-6 text-[#586159]">
+                        {facility.description}
+                      </p>
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        <section className="border-t border-[#e5e1d7] py-16 lg:py-24">
+          <div className="page-shell">
+            <SectionTitle
+              subtitle="邻里交流"
+              title={amenitiesData.community.title}
+              description={amenitiesData.community.description}
+            />
+
+            <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3">
+              {amenitiesData.community.activities.map((activity) => {
+                const IconComponent = iconMap[activity.icon] || Circle;
+                return (
+                  <div key={activity.title} className="clean-card p-5">
+                    <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#eef3ee] text-[#244634]">
+                      <IconComponent className="h-5 w-5" />
+                    </div>
+                    <h3 className="mt-3.5 text-base font-semibold text-[#1c241e]">
+                      {activity.title}
+                    </h3>
+                    <p className="mt-1.5 text-sm leading-6 text-[#586159]">
+                      {activity.description}
+                    </p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        <section className="border-t border-[#e5e1d7] bg-white py-16 lg:py-24">
+          <div className="page-shell">
+            <SectionTitle
+              subtitle="一日节律"
+              title={amenitiesData.dailyLife.title}
+              description={amenitiesData.dailyLife.description}
+            />
+
+            <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:mt-12 lg:grid-cols-4">
+              {amenitiesData.dailyLife.scenes.map((scene) => (
+                <article
+                  key={scene.title}
+                  className="clean-card-subtle overflow-hidden"
+                >
+                  <div className="aspect-[4/3] overflow-hidden bg-[#ece9e0]">
+                    <img
+                      src={scene.image}
+                      alt={scene.alt}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-full w-full object-cover"
+                    />
+                  </div>
+                  <div className="p-5">
+                    <span className="inline-block rounded-md bg-[#eef3ee] px-2.5 py-0.5 text-xs font-medium text-[#244634]">
+                      {scene.time}
+                    </span>
+                    <h3 className="serif-title mt-2.5 text-lg text-[#1c241e]">
+                      {scene.title}
+                    </h3>
+                    <p className="mt-1.5 text-sm leading-6 text-[#586159]">
+                      {scene.description}
+                    </p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
       </main>
     </>
   );

@@ -55,7 +55,7 @@ export const pageSEO = {
   },
   contact: {
     title: '预约参观 - 前往茅山颐园实地了解',
-    description: '您可以通过电话、微信或在线表单预约参观，实地了解茅山颐园的环境、房间与服务配套。',
+    description: '您可以通过电话或微信预约参观，实地了解茅山颐园的环境、房间与服务配套。',
     keywords: '茅山颐园预约,康养社区参观,养老社区咨询,金坛养老咨询',
     ogImage: '/images/project/garden_pavilion_lake.jpg',
   },

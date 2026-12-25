@@ -1,14 +1,12 @@
-import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { MapPin, Bus, Train, Car, TrainFront, Check, ArrowRight } from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
 import { contactData } from '@/data/contactData';
 import { pageSEO, buildStructuredData } from '@/data/seoData';
 import { HeroSection } from '@/components/HeroSection';
 import { SectionTitle } from '@/components/SectionTitle';
 import { QRCodeSection } from '@/components/QRCodeSection';
 import { SEO } from '@/components/SEO';
-import { Button } from '@/components/ui/button';
-import { MapPin, ChevronDown, ChevronUp, Bus, Train, Car, TrainFront } from 'lucide-react';
-import type { LucideIcon } from 'lucide-react';
 
 const iconMap: Record<string, LucideIcon> = {
   Bus,
@@ -18,7 +16,6 @@ const iconMap: Record<string, LucideIcon> = {
 };
 
 export function Contact() {
-  const [openFaq, setOpenFaq] = useState<number | null>(null);
   const seo = pageSEO.contact;
   const structuredData = buildStructuredData({
     breadcrumbItems: [
@@ -45,39 +42,77 @@ export function Contact() {
           description={contactData.hero.description}
           highlights={contactData.hero.highlights}
           backgroundImage={contactData.hero.image}
-          minHeight="60vh"
         />
 
-        <section className="py-20 lg:py-28">
+        <section className="py-16 lg:py-24">
           <div className="page-shell">
-            <div className="max-w-2xl mx-auto">
+            <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1.15fr_0.85fr] lg:items-stretch">
               <QRCodeSection />
+
+              <div className="flex flex-col justify-between rounded-2xl border border-[#d6e2d7] bg-[#eef3ee] p-6 sm:p-8">
+                <div>
+                  <p className="text-sm font-medium text-[#244634]">实地短住体验</p>
+                  <h2 className="serif-title mt-2 text-2xl text-[#1c241e]">
+                    {contactData.visit.title}
+                  </h2>
+                  <p className="mt-2.5 text-sm leading-7 text-[#586159]">
+                    {contactData.visit.description}
+                  </p>
+                </div>
+
+                <div className="mt-6 border-t border-[#d6e2d7] pt-5">
+                  <div className="flex items-baseline gap-1 text-[#244634] tabular-nums">
+                    <span className="text-3xl font-semibold sm:text-4xl">
+                      {contactData.visit.price}
+                    </span>
+                    <span className="text-sm font-medium">{contactData.visit.unit}</span>
+                  </div>
+                  <p className="mt-1 text-xs text-[#586159]">{contactData.visit.note}</p>
+
+                  <ul className="mt-4 grid grid-cols-2 gap-2">
+                    {contactData.visit.features.map((feature) => (
+                      <li
+                        key={feature}
+                        className="flex items-center gap-2 text-sm text-[#1c241e]"
+                      >
+                        <Check className="h-4 w-4 shrink-0 text-[#244634]" />
+                        <span>{feature}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
             </div>
           </div>
         </section>
 
-        <section className="py-20 lg:py-28">
+        <section className="border-t border-[#e5e1d7] bg-white py-16 lg:py-24">
           <div className="page-shell">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+            <div className="grid grid-cols-1 gap-10 lg:grid-cols-2 lg:gap-14">
               <div>
                 <SectionTitle
+                  subtitle="园区位置"
                   title={contactData.contact.address.title}
-                  align="left"
-                  className="mb-6"
                 />
-                <div className="overflow-hidden rounded-[1.75rem] border border-[#e0d7ca] bg-white shadow-sm">
+                <div className="clean-card mt-6 overflow-hidden">
+                  <div className="aspect-[16/10] overflow-hidden bg-[#ece9e0]">
                     <img
                       src={contactData.contact.address.mapImage}
                       alt={contactData.contact.address.mapAlt}
-                      className="aspect-[16/10] w-full object-cover"
+                      loading="lazy"
+                      decoding="async"
+                      className="h-full w-full object-cover"
                     />
-                  <div className="p-6">
-                    <div className="flex items-start space-x-3">
-                      <MapPin className="w-6 h-6 text-[#2D5A45] flex-shrink-0 mt-1" />
-                      <div>
-                        <p className="text-[#1A1A1A] text-lg">{contactData.contact.address.full}</p>
-                        <p className="text-[#6B6B6B] mt-1">{contactData.contact.address.note}</p>
-                      </div>
+                  </div>
+                  <div className="flex items-start gap-3 p-5">
+                    <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#244634]" />
+                    <div>
+                      <p className="text-base font-medium text-[#1c241e]">
+                        {contactData.contact.address.full}
+                      </p>
+                      <p className="mt-1 text-sm text-[#586159]">
+                        {contactData.contact.address.note}
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -85,25 +120,30 @@ export function Contact() {
 
               <div>
                 <SectionTitle
+                  subtitle="到访路线"
                   title={contactData.transportation.title}
-                  align="left"
-                  className="mb-6"
                 />
-                <div className="space-y-4">
-                  {contactData.transportation.methods.map((method, index) => {
+                <div className="mt-6 space-y-3.5">
+                  {contactData.transportation.methods.map((method) => {
                     const IconComponent = iconMap[method.icon] || Car;
                     return (
                       <div
-                        key={index}
-                        className="surface-card rounded-[1.5rem] p-4 flex items-start space-x-4"
+                        key={method.title}
+                        className="clean-card-subtle flex items-start gap-4 p-4 sm:p-5"
                       >
-                        <div className="w-10 h-10 bg-[#E8F0E9] rounded-lg flex items-center justify-center flex-shrink-0">
-                          <IconComponent className="w-5 h-5 text-[#2D5A45]" />
+                        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#eef3ee] text-[#244634]">
+                          <IconComponent className="h-5 w-5" />
                         </div>
                         <div>
-                          <h4 className="font-medium text-[#1A1A1A]">{method.title}</h4>
-                          <p className="text-sm text-[#6B6B6B]">{method.description}</p>
-                          <p className="text-sm text-[#6B6B6B]">{method.detail}</p>
+                          <h3 className="text-base font-medium text-[#1c241e]">
+                            {method.title}
+                          </h3>
+                          <p className="mt-1 text-sm leading-6 text-[#586159]">
+                            {method.description}
+                          </p>
+                          <p className="text-sm leading-6 text-[#767f77]">
+                            {method.detail}
+                          </p>
                         </div>
                       </div>
                     );
@@ -114,94 +154,32 @@ export function Contact() {
           </div>
         </section>
 
-        <section className="py-20 lg:py-28 bg-[#2D5A45]">
+        <section className="border-t border-[#e5e1d7] py-16 lg:py-24">
           <div className="page-shell">
-            <div className="max-w-4xl mx-auto text-center">
-              <h2 className="text-3xl lg:text-4xl font-semibold text-white mb-4">
-                {contactData.visit.title}
-              </h2>
-              <p className="text-white/80 mb-8">{contactData.visit.description}</p>
-              
-              <div className="mb-8 rounded-2xl bg-[rgba(255,255,255,0.12)] p-8 backdrop-blur-sm">
-                <div className="text-5xl font-bold text-white mb-2">
-                  {contactData.visit.price}
-                  <span className="text-2xl">{contactData.visit.unit}</span>
-                </div>
-                <p className="text-white/80">{contactData.visit.note}</p>
-                
-                <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-4">
-                  {contactData.visit.features.map((feature) => (
-                    <div key={feature} className="rounded-lg bg-[rgba(255,255,255,0.12)] p-3">
-                      <span className="text-white text-sm">{feature}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section className="py-20 lg:py-28">
-          <div className="page-shell">
-            <SectionTitle
-              title={contactData.visitGuide.title}
-              description={contactData.visitGuide.description}
-            />
-
-            <div className="mt-12 grid gap-6 lg:mt-16 lg:grid-cols-3">
-              {contactData.visitGuide.items.map((item) => (
-                <div
-                  key={item.title}
-                  className="rounded-[1.5rem] border border-[#e4d9ca] bg-white p-6 shadow-[0_16px_42px_rgba(42,40,31,0.06)]"
-                >
-                  <h3 className="serif-title text-2xl text-[#1c261f]">{item.title}</h3>
-                  <p className="mt-4 text-sm leading-7 text-[#5f6257]">{item.description}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="py-20 lg:py-28 bg-white">
-          <div className="page-shell">
-            <SectionTitle
-              title={contactData.faq.title}
-              subtitle="常问常答"
-              description="如果您希望先了解一些基础情况，可以先阅读这些常见问题；如已有明确关注点，也欢迎直接预约参观。"
-            />
-
-            <div className="mt-8 flex justify-center">
-              <Button
-                asChild
-                variant="outline"
-                className="h-11 rounded-full border-[#d7cab5] bg-[#fbf6ee] px-6 text-[#1b261d] hover:bg-[#f2eadf]"
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+              <SectionTitle
+                subtitle="参观建议"
+                title={contactData.visitGuide.title}
+                description={contactData.visitGuide.description}
+              />
+              <Link
+                to="/faq"
+                className="inline-flex min-h-[44px] shrink-0 items-center gap-1.5 text-sm font-medium text-[#244634] transition-colors duration-150 hover:text-[#1b3628]"
               >
-                <Link to="/faq">查看更多问题</Link>
-              </Button>
+                <span>查看常见问题</span>
+                <ArrowRight className="h-4 w-4" />
+              </Link>
             </div>
 
-            <div className="mt-12 max-w-3xl mx-auto space-y-4">
-              {contactData.faq.items.map((item, index) => (
-                <div
-                  key={index}
-                  className="overflow-hidden rounded-[1.5rem] border border-[#e3d9cb] bg-white shadow-sm"
-                >
-                  <button
-                    onClick={() => setOpenFaq(openFaq === index ? null : index)}
-                    className="w-full flex items-center justify-between p-5 text-left transition-colors hover:bg-[#f7f1e6]"
-                  >
-                    <span className="font-medium text-[#1A1A1A]">{item.question}</span>
-                    {openFaq === index ? (
-                      <ChevronUp className="w-5 h-5 text-[#6B6B6B]" />
-                    ) : (
-                      <ChevronDown className="w-5 h-5 text-[#6B6B6B]" />
-                    )}
-                  </button>
-                  {openFaq === index && (
-                    <div className="px-4 pb-4">
-                      <p className="text-[#6B6B6B]">{item.answer}</p>
-                    </div>
-                  )}
+            <div className="mt-10 grid grid-cols-1 gap-5 lg:grid-cols-3">
+              {contactData.visitGuide.items.map((item) => (
+                <div key={item.title} className="clean-card p-6">
+                  <h3 className="serif-title text-xl text-[#1c241e]">
+                    {item.title}
+                  </h3>
+                  <p className="mt-3 text-sm leading-7 text-[#586159]">
+                    {item.description}
+                  </p>
                 </div>
               ))}
             </div>

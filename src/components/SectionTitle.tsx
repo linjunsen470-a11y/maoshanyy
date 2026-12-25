@@ -1,4 +1,3 @@
-import { useScrollAnimation } from '@/hooks/useScrollAnimation';
 import { cn } from '@/lib/utils';
 
 interface SectionTitleProps {
@@ -14,12 +13,10 @@ export function SectionTitle({
   title,
   subtitle,
   description,
-  align = 'center',
+  align = 'left',
   className,
   light = false,
 }: SectionTitleProps) {
-  const { ref, isVisible } = useScrollAnimation();
-
   const alignClasses = {
     left: 'text-left',
     center: 'text-center',
@@ -27,33 +24,22 @@ export function SectionTitle({
   };
 
   return (
-    <div
-      ref={ref}
-      className={cn(
-        'transition-all duration-700',
-        isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6',
-        alignClasses[align],
-        className
-      )}
-    >
-      {subtitle ? (
-        <span
+    <div className={cn(alignClasses[align], className)}>
+      {subtitle && (
+        <p
           className={cn(
-            'mb-4 inline-flex items-center gap-3 text-xs font-medium uppercase tracking-[0.34em]',
-            light ? 'text-white/70' : 'text-[#7a6442]'
+            'mb-2.5 text-sm font-medium',
+            light ? 'text-[#e2cda1]' : 'text-[#244634]'
           )}
         >
-          <span className={cn('h-px w-10', light ? 'bg-white/30' : 'bg-[#c9a962]')} />
           {subtitle}
-        </span>
-      ) : (
-        <span className={cn('mb-4 inline-flex h-px w-14', light ? 'bg-white/30' : 'bg-[#c9a962]')} />
+        </p>
       )}
 
       <h2
         className={cn(
-          'serif-title text-3xl lg:text-5xl',
-          light ? 'text-white' : 'text-[#1b231c]'
+          'serif-title text-2xl sm:text-3xl lg:text-[2.125rem]',
+          light ? 'text-white' : 'text-[#1c241e]'
         )}
       >
         {title}
@@ -62,9 +48,9 @@ export function SectionTitle({
       {description && (
         <p
           className={cn(
-            'mt-5 max-w-2xl text-base leading-8 lg:text-lg',
+            'mt-3.5 max-w-2xl text-[15px] leading-7 sm:text-base sm:leading-8',
             align === 'center' && 'mx-auto',
-            light ? 'text-white/80' : 'text-[#5f6257]'
+            light ? 'text-white/80' : 'text-[#586159]'
           )}
         >
           {description}

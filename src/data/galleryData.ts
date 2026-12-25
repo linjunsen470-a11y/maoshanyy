@@ -118,16 +118,6 @@ export const galleryData = {
       alt: '茅山颐园康养小镇大床房实景，展示宽敞明亮的长者居住空间',
       category: 'living',
     },
-    {
-      src: assetPaths.grandGateEntrance,
-      alt: '茅山颐园康养小镇逸心园归家入口，展示院落生活的温和气息',
-      category: 'living',
-    },
-    {
-      src: assetPaths.residentialVillaExterior,
-      alt: '茅山颐园康养小镇逸心园住宅外立面，展示适合长者长期居住的环境',
-      category: 'living',
-    },
     
     // 医养配套
     {
