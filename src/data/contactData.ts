@@ -12,14 +12,6 @@ export const contactData = {
 
   // 联系方式
   contact: {
-    title: '来园方式',
-    planner: {
-      title: '接待联系人',
-      name: '谭小姐',
-      phone: '184-5260-2316',
-      phoneRaw: '18452602316',
-      wechat: '扫码添加微信',
-    },
     address: {
       title: '园区地址',
       full: '江苏省常州市金坛区茅山风景区',

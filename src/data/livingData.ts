@@ -6,7 +6,7 @@ export const livingData = {
     title: '居住环境',
     subtitle: '房型与起居空间',
     description: '从院落到房间，整体强调安静、舒适与适老化细节，让长者住得安心，也让家属更加放心。',
-    image: assetPaths.residentialVillaExterior,
+    image: assetPaths.yixinyuanExterior,
     highlights: ['花园洋房环境', '房间整洁宜居', '起居细节便利'],
   },
   
@@ -53,7 +53,7 @@ export const livingData = {
     images: [
       { src: assetPaths.grandGateEntrance, alt: '茅山颐园康养小镇逸心园归家入口，展示安静整洁的院落居住氛围' },
       { src: assetPaths.courtyardSuStyle, alt: '茅山颐园康养小镇苏式庭院细节，展示适合长者慢生活的院落环境' },
-      { src: assetPaths.residentialVillaExterior, alt: '茅山颐园康养小镇逸心园住宅外景，展示花园洋房式养老居所' },
+      { src: assetPaths.yixinyuanExterior, alt: '茅山颐园康养小镇逸心园住宅外景，展示花园洋房式养老居所' },
     ],
   },
   
@@ -128,25 +128,6 @@ export const livingData = {
         title: '有人照应',
         description: '服务强调适度回应与必要支持，让居住体验保持从容与体面。',
         icon: 'Heart',
-      },
-    ],
-  },
-
-  impressions: {
-    title: '居住初印象',
-    description: '山居生活的吸引力不仅来自景观，也来自空间带来的舒缓节奏与稳定感。',
-    items: [
-      {
-        title: '归家路径更柔和',
-        description: '从公共区域走回房间，不必穿过喧闹动线，院落与步道本身就带着一种缓冲情绪的作用。',
-      },
-      {
-        title: '房间尺度更容易安顿日常',
-        description: '无论短暂停留还是长期居住，舒适空间往往来自采光、收纳、起居转换等细节。',
-      },
-      {
-        title: '舒适来自便利细节',
-        description: '园区更重视步行便利性、休息安静度与日常起居顺畅度。',
       },
     ],
   },

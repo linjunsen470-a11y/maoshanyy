@@ -9,27 +9,6 @@ export const galleryData = {
     image: assetPaths.mainEntranceAerial,
     highlights: ['园区景观', '院墅居住', '医养生活', '书院水街'],
   },
-
-  collections: [
-    {
-      title: '园区中轴与苏式院落',
-      description: '从主入口到院落群，能看到这里整体安静、开阔的山居气质。',
-      image: assetPaths.courtyardAerial4,
-      alt: '茅山颐园康养小镇院落与中轴实景，展示老年人之家式温和安静的园区布局',
-    },
-    {
-      title: '医院与医养支持场景',
-      description: '看看医院相关实景，家属通常会更容易放心一些。',
-      image: assetPaths.hospitalAerial,
-      alt: '茅山颐园康养小镇江南医院实景，展示医养结合养老社区的配套环境',
-    },
-    {
-      title: '书院与商业水街日常',
-      description: '这些地方会让住在这里更像过日子，而不只是单纯入住。',
-      image: assetPaths.waterStreetDay,
-      alt: '茅山颐园康养小镇书院与水街实景，展示长者和家属可共享的日常生活配套',
-    },
-  ],
   
   // 分类
   categories: [
@@ -60,8 +39,8 @@ export const galleryData = {
       category: 'landscape',
     },
     {
-      src: assetPaths.canalWalkBridge3,
-      alt: '茅山颐园康养小镇水岸步道与小桥，展示适合长者散步的路线',
+      src: assetPaths.forestLandscape2,
+      alt: '茅山颐园康养小镇水岸步道与石桥，展示适合长者散步的路线',
       category: 'landscape',
     },
     {
@@ -82,7 +61,7 @@ export const galleryData = {
       category: 'architecture',
     },
     {
-      src: assetPaths.residentialVillaExterior,
+      src: assetPaths.yixinyuanExterior,
       alt: '茅山颐园康养小镇苏式院墅外立面，展示适合长者居住的花园洋房',
       category: 'architecture',
     },

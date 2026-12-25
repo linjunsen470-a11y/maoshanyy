@@ -25,16 +25,8 @@ export const forestData = {
   
   // 空气品质
   airQuality: {
-    title: '空气品质',
     subtitle: '江苏绿肺',
     description: '不少到访者对园区空气与山林环境印象深刻，整体氛围清新舒缓。',
-    stats: [
-      { label: '负氧离子含量', value: '5000-28000', unit: '个/cm³' },
-      { label: '森林覆盖率', value: '91.6', unit: '%' },
-      { label: '所在环境', value: '5A', unit: '景区' },
-    ],
-    image: assetPaths.gardenPavilionLake,
-    imageAlt: '茅山颐园康养小镇湖畔亭台与绿意环境，展示长者散步休憩的清新空气感',
   },
   
   // 自然带来的舒缓感
@@ -93,31 +85,6 @@ export const forestData = {
         description: '在阳光穿林的清晨呼吸高浓度负氧离子，开启舒展的一天。',
         image: assetPaths.scenicLandscapeAerial4,
         alt: '茅山颐园康养小镇晨光山林景色，展示康养小镇清晨的自然气息',
-      },
-    ],
-  },
-
-  rhythm: {
-    title: '舒缓有序的日常节奏',
-    description: '舒适的康养生活不在于密集安排，而在于每个时段都能找到适合自己的节奏。',
-    items: [
-      {
-        title: '晨起步行',
-        description: '可在林间或湖畔缓步行走，以舒展的状态开启一天。',
-        image: assetPaths.canalWalkBridge2,
-        alt: '茅山颐园康养小镇晨间步道与水岸小桥，展示长者晨起散步场景',
-      },
-      {
-        title: '午后观景',
-        description: '可在亭台、水面或院墙转角短暂停留，让休息与观景融入日常。',
-        image: assetPaths.gardenPavilionLake,
-        alt: '茅山颐园康养小镇午后亭台观景环境，展示适合长者放松休息的空间',
-      },
-      {
-        title: '傍晚静养',
-        description: '傍晚时分，院落与步道营造出安静舒缓的休憩氛围。',
-        image: assetPaths.gardenCourtyardEvening,
-        alt: '茅山颐园康养小镇傍晚庭院实景，展示适合长者安静散步的暮色环境',
       },
     ],
   },

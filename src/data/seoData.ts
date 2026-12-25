@@ -27,7 +27,7 @@ export const pageSEO = {
     title: '居住环境 - 房型、院落与起居细节',
     description: '了解茅山颐园的健宾楼、逸心园与不同房型，感受这里的居住氛围与适老化细节。',
     keywords: '养老居住,适老化住宅,花园洋房,苏式院落,康养居住',
-    ogImage: '/images/project/residential_villa_exterior.jpg',
+    ogImage: '/images/pdf/obj_30_1018x763.jpg',
   },
   medicalCare: {
     title: '医疗照护 - 园区医院与照护安排',

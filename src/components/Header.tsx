@@ -22,6 +22,19 @@ export function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  useEffect(() => {
+    if (!isMobileMenuOpen) return;
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setMenuOpenPath(null);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [isMobileMenuOpen]);
+
+  const closeMobileMenu = () => setMenuOpenPath(null);
+
   const isActive = (href: string) => {
     if (href === '/') {
       return location.pathname === '/';
@@ -41,6 +54,7 @@ export function Header() {
         <div className="flex h-16 items-center justify-between gap-4">
           <Link
             to="/"
+            onClick={closeMobileMenu}
             className="flex shrink-0 items-center gap-2.5 focus-visible:rounded-md"
           >
             <img
@@ -128,6 +142,7 @@ export function Header() {
                   <Link
                     key={item.href}
                     to={item.href}
+                    onClick={closeMobileMenu}
                     aria-current={active ? 'page' : undefined}
                     className={`flex min-h-[44px] items-center rounded-lg px-3.5 py-2.5 text-sm font-medium transition-colors duration-150 ${
                       active
@@ -144,12 +159,14 @@ export function Header() {
             <div className="mt-3 flex items-center gap-2 border-t border-[#e5e1d7] pt-3">
               <Link
                 to="/contact"
+                onClick={closeMobileMenu}
                 className="flex min-h-[44px] flex-1 items-center justify-center rounded-lg bg-[#244634] px-4 py-2.5 text-sm font-medium text-white transition-colors duration-150 hover:bg-[#1b3628]"
               >
                 预约参观
               </Link>
               <a
                 href={`tel:${siteConfig.contact.phoneRaw}`}
+                onClick={closeMobileMenu}
                 className="flex min-h-[44px] items-center justify-center rounded-lg border border-[#e5e1d7] bg-white px-4 py-2.5 text-sm font-medium text-[#244634] tabular-nums"
               >
                 {siteConfig.contact.phone}

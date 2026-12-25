@@ -140,7 +140,7 @@ export function Gallery() {
               />
 
               <div
-                role="tablist"
+                role="group"
                 aria-label="实景分类筛选"
                 className="flex flex-wrap gap-2"
               >
@@ -150,8 +150,7 @@ export function Gallery() {
                     <button
                       key={category.id}
                       type="button"
-                      role="tab"
-                      aria-selected={selected}
+                      aria-pressed={selected}
                       onClick={() => {
                         setActiveCategory(category.id);
                         setLightboxIndex(null);

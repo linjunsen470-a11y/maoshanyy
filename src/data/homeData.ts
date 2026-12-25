@@ -33,7 +33,7 @@ export const homeData = {
       title: '居住环境',
       description: '苏式院落结合适老化起居细节，兼顾安静居住与邻里陪伴。',
       href: '/living',
-      image: assetPaths.residentialVillaExterior,
+      image: assetPaths.yixinyuanExterior,
       imageAlt: '茅山颐园苏式院落住宅外景',
     },
     {
