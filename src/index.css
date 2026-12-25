@@ -4,52 +4,90 @@
 
 @layer base {
   :root {
-    --background: 42 36% 96%;
-    --foreground: 130 18% 12%;
+    --background: 45 25% 97%;
+    --foreground: 135 12% 13%;
     --card: 0 0% 100%;
-    --card-foreground: 130 18% 12%;
+    --card-foreground: 135 12% 13%;
     --popover: 0 0% 100%;
-    --popover-foreground: 130 18% 12%;
-    --primary: 148 34% 25%;
+    --popover-foreground: 135 12% 13%;
+    --primary: 148 32% 21%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 40 30% 92%;
-    --secondary-foreground: 130 18% 12%;
-    --muted: 40 24% 92%;
-    --muted-foreground: 30 10% 38%;
-    --accent: 40 42% 58%;
-    --accent-foreground: 130 18% 12%;
+    --secondary: 42 20% 93%;
+    --secondary-foreground: 135 12% 13%;
+    --muted: 42 18% 93%;
+    --muted-foreground: 130 5% 37%;
+    --accent: 40 38% 52%;
+    --accent-foreground: 135 12% 13%;
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
-    --border: 40 18% 84%;
-    --input: 40 18% 84%;
-    --ring: 148 34% 25%;
-    --radius: 1rem;
-  }
-}
+    --border: 42 16% 87%;
+    --input: 42 16% 87%;
+    --ring: 148 32% 21%;
+    --radius: 0.75rem;
 
-@layer base {
+    /* Unified semantic palette */
+    --surface-canvas: #faf9f5;
+    --surface-card: #ffffff;
+    --surface-subtle: #f3f1ea;
+    --surface-sage: #eef3ee;
+    --ink-primary: #1c241e;
+    --ink-secondary: #586159;
+    --ink-muted: #767f77;
+    --brand-primary: #244634;
+    --brand-primary-hover: #1b3628;
+    --brand-accent: #b39256;
+    --line-hairline: #e5e1d7;
+  }
+
   * {
     @apply border-border;
   }
+
   html {
-    scroll-behavior: smooth;
-    background: #f5efe4;
+    background-color: var(--surface-canvas);
+    color: var(--ink-primary);
+    scroll-padding-top: 5rem;
   }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
   body {
-    @apply bg-background text-foreground antialiased;
-    color: #1b221d;
+    background-color: var(--surface-canvas);
+    color: var(--ink-primary);
     font-family:
       'PingFang SC',
       'Hiragino Sans GB',
       'Noto Sans SC',
       'Source Han Sans SC',
       'Microsoft YaHei',
+      system-ui,
       sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
     min-height: 100vh;
-    background:
-      radial-gradient(circle at top left, rgba(201, 169, 98, 0.16), transparent 28%),
-      radial-gradient(circle at top right, rgba(45, 90, 69, 0.12), transparent 26%),
-      linear-gradient(180deg, #f4eee2 0%, #f8f3ea 26%, #fcfaf6 100%);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif;
+    font-weight: 600;
+    line-height: 1.25;
+    color: var(--ink-primary);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
   }
 }
 
@@ -57,127 +95,73 @@
   min-height: 100vh;
 }
 
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.2) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.2) 1px, transparent 1px);
-  background-size: 84px 84px;
-  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.3), transparent 70%);
-  opacity: 0.2;
-  z-index: -1;
+main {
+  position: relative;
+  overflow-x: clip;
 }
 
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
-}
-
-::-webkit-scrollbar-track {
-  background: #FAF9F6;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #2D5A45;
-  border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #234a38;
-}
-
-/* Selection color */
 ::selection {
-  background: #2D5A45;
-  color: white;
+  background: var(--brand-primary);
+  color: #ffffff;
 }
 
-/* Focus styles */
 *:focus-visible {
-  outline: 2px solid #2D5A45;
+  outline: 2px solid var(--brand-primary);
   outline-offset: 2px;
-}
-
-/* Image loading placeholder */
-img {
-  background: linear-gradient(135deg, #E8F0E9 0%, #FAF9F6 100%);
-}
-
-/* Animation utilities */
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.animate-fade-in-up {
-  animation: fadeInUp 0.6s ease-out forwards;
-}
-
-/* Typography */
-h1, h2, h3, h4, h5, h6 {
-  font-weight: 600;
-  line-height: 1.2;
-  font-family: 'Noto Serif SC', 'Songti SC', 'STSong', 'Times New Roman', serif;
-  letter-spacing: 0.02em;
 }
 
 .page-shell {
   width: 100%;
-  max-width: 92rem;
-  margin: 0 auto;
-  padding-left: 1rem;
-  padding-right: 1rem;
-}
-
-.surface-card {
-  background: rgba(255, 251, 245, 0.86);
-  border: 1px solid rgba(216, 205, 187, 0.76);
-  box-shadow: 0 24px 70px rgba(53, 49, 39, 0.1);
-  backdrop-filter: blur(18px);
-}
-
-.image-shell {
-  overflow: hidden;
-  border-radius: 1.75rem;
-  border: 1px solid rgba(235, 225, 208, 0.92);
-  box-shadow: 0 28px 72px rgba(32, 32, 24, 0.14);
-}
-
-.section-wash {
-  background:
-    linear-gradient(135deg, rgba(255, 252, 247, 0.9), rgba(244, 237, 226, 0.82)),
-    radial-gradient(circle at top right, rgba(45, 90, 69, 0.09), transparent 38%);
-}
-
-.serif-title {
-  font-family: 'Noto Serif SC', 'Songti SC', 'STSong', 'Times New Roman', serif;
-}
-
-main {
-  position: relative;
-  overflow: clip;
+  max-width: 76rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
 }
 
 @media (min-width: 640px) {
   .page-shell {
-    padding-left: 1.5rem;
-    padding-right: 1.5rem;
+    padding-left: 1.75rem;
+    padding-right: 1.75rem;
   }
 }
 
 @media (min-width: 1024px) {
   .page-shell {
-    padding-left: 2rem;
-    padding-right: 2rem;
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
   }
+}
+
+/* Clean flat card with single hairline elevation */
+.clean-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--line-hairline);
+  border-radius: 1rem;
+}
+
+.clean-card-subtle {
+  background-color: var(--surface-subtle);
+  border: 1px solid var(--line-hairline);
+  border-radius: 1rem;
+}
+
+.photo-frame {
+  overflow: hidden;
+  border-radius: 1rem;
+  background-color: #ece9e0;
+}
+
+.serif-title {
+  font-family: 'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Native lightbox dialog backdrop */
+dialog.lightbox-dialog::backdrop {
+  background-color: rgba(16, 24, 19, 0.82);
+  backdrop-filter: blur(4px);
 }

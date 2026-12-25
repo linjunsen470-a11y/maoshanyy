@@ -1,11 +1,16 @@
 import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
 import { faqData } from '@/data/faqData';
 import { pageSEO, buildStructuredData, structuredDataTemplates } from '@/data/seoData';
 import { HeroSection } from '@/components/HeroSection';
 import { SectionTitle } from '@/components/SectionTitle';
 import { SEO } from '@/components/SEO';
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { Button } from '@/components/ui/button';
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from '@/components/ui/accordion';
 
 export function FAQ() {
   const seo = pageSEO.faq;
@@ -40,28 +45,24 @@ export function FAQ() {
           description={faqData.hero.description}
           highlights={faqData.hero.highlights}
           backgroundImage={faqData.hero.image}
-          minHeight="58vh"
         />
 
-        <section className="py-20 lg:py-28">
+        <section className="py-16 lg:py-24">
           <div className="page-shell">
             <SectionTitle
-              title={faqData.intro.title}
               subtitle="先看这里"
+              title={faqData.intro.title}
               description={faqData.intro.description}
             />
 
-            <div className="mt-12 grid gap-6 lg:mt-16 lg:grid-cols-2">
+            <div className="mt-10 grid gap-6 lg:mt-12 lg:grid-cols-2">
               {faqData.categories.map((category) => (
-                <section
-                  key={category.id}
-                  className="surface-card rounded-[2rem] p-6 lg:p-7"
-                >
-                  <div className="mb-5">
-                    <p className="text-xs uppercase tracking-[0.28em] text-[#7a6442]">
+                <section key={category.id} className="clean-card p-6 sm:p-7">
+                  <div className="border-b border-[#e5e1d7] pb-4">
+                    <h3 className="serif-title text-xl text-[#1c241e]">
                       {category.title}
-                    </p>
-                    <p className="mt-3 text-sm leading-7 text-[#5f6257]">
+                    </h3>
+                    <p className="mt-1.5 text-sm leading-6 text-[#586159]">
                       {category.description}
                     </p>
                   </div>
@@ -71,24 +72,24 @@ export function FAQ() {
                       <AccordionItem
                         key={item.id}
                         value={item.id}
-                        className="border-[#ded2c0]"
+                        className="border-[#e5e1d7] last:border-b-0"
                       >
-                        <AccordionTrigger className="py-5 text-base leading-7 text-[#1d261f] hover:no-underline">
+                        <AccordionTrigger className="py-4 text-left text-[15px] font-medium leading-7 text-[#1c241e] hover:no-underline">
                           {item.question}
                         </AccordionTrigger>
-                        <AccordionContent className="pb-5 text-sm leading-7 text-[#5f6257]">
+                        <AccordionContent className="pb-4 text-sm leading-7 text-[#586159]">
                           <p>{item.answer}</p>
                           {item.relatedLinks?.length ? (
-                            <div className="mt-4 flex flex-wrap gap-3">
+                            <div className="mt-3.5 flex flex-wrap gap-3">
                               {item.relatedLinks.map((link) => (
-                                <Button
+                                <Link
                                   key={link.url}
-                                  asChild
-                                  variant="outline"
-                                  className="h-10 rounded-full border-[#d9ccb8] bg-white text-[#1e2a21] hover:bg-[#f5efe4]"
+                                  to={link.url}
+                                  className="inline-flex items-center gap-1 text-sm font-medium text-[#244634] hover:text-[#1b3628]"
                                 >
-                                  <Link to={link.url}>{link.title}</Link>
-                                </Button>
+                                  <span>{link.title}</span>
+                                  <ArrowRight className="h-3.5 w-3.5" />
+                                </Link>
                               ))}
                             </div>
                           ) : null}
@@ -99,29 +100,30 @@ export function FAQ() {
                 </section>
               ))}
             </div>
-          </div>
-        </section>
 
-        <section className="py-20 lg:py-24">
-          <div className="page-shell">
-            <div className="rounded-[2rem] bg-[#163023] px-6 py-10 text-center shadow-[0_28px_80px_rgba(19,34,24,0.22)] lg:px-10">
-              <SectionTitle
-                title="问题最好留到现场继续问"
-                subtitle="来园感受"
-                description="这些问题能先帮您了解个大概，但适不适合长期居住，还是更建议您到现场走一走、看一看。"
-                light
-              />
-              <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-                <Button asChild className="h-12 rounded-full bg-[#d3b06b] px-7 text-[#162018] hover:bg-[#ddb978]">
-                  <Link to="/contact">预约参观</Link>
-                </Button>
-                <Button
-                  asChild
-                  variant="outline"
-                  className="h-12 rounded-full border-white/30 bg-white/5 px-7 text-white hover:bg-white hover:text-[#172017]"
+            <div className="mt-12 flex flex-col items-start justify-between gap-6 rounded-2xl border border-[#d6e2d7] bg-[#eef3ee] p-6 sm:flex-row sm:items-center sm:p-8">
+              <div>
+                <h2 className="serif-title text-2xl text-[#1c241e]">
+                  还有具体疑问？欢迎实地来看一看
+                </h2>
+                <p className="mt-2 max-w-xl text-sm leading-7 text-[#586159]">
+                  图文答疑能帮您建立初步了解，是否适合长期居住，仍建议与家人到园区实地走走看看。
+                </p>
+              </div>
+              <div className="flex shrink-0 flex-wrap gap-3">
+                <Link
+                  to="/contact"
+                  className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#244634] px-5 py-2.5 text-sm font-medium text-white transition-colors duration-150 hover:bg-[#1b3628]"
                 >
-                  <Link to="/gallery">查看实景</Link>
-                </Button>
+                  <span>预约参观</span>
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+                <Link
+                  to="/gallery"
+                  className="inline-flex min-h-[44px] items-center rounded-lg border border-[#cad7cb] bg-white px-5 py-2.5 text-sm font-medium text-[#1c241e] transition-colors duration-150 hover:border-[#244634] hover:text-[#244634]"
+                >
+                  查看实景
+                </Link>
               </div>
             </div>
           </div>

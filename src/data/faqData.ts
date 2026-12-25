@@ -24,7 +24,7 @@ export const faqData = {
     title: '常见问题',
     subtitle: '入住与参观答疑',
     description: '把家属最常问的入住、医疗、日常生活和参观问题放在一起，方便您先看看，也方便和家人商量。',
-    image: assetPaths.gardenCourtyardEvening,
+    image: assetPaths.forestWalk1,
     highlights: ['入住模式', '医疗照护', '生活配套', '预约参观'],
   },
   intro: {
@@ -97,7 +97,7 @@ export const faqData = {
         {
           id: 'visit-1',
           question: '如何预约参观或体验？',
-          answer: '您可以通过电话、微信或网站咨询表单预约来园。园区提供 2 天 1 夜体验安排，具体时间、内容和费用以实际沟通为准。',
+          answer: '您可以通过电话或微信预约来园。园区提供 2 天 1 夜体验安排，具体时间、内容和费用以实际沟通为准。',
           relatedLinks: [{ title: '预约参观', url: '/contact' }],
         },
         {

@@ -4,17 +4,14 @@ import { QRCodeSection } from '@/components/QRCodeSection';
 
 export function ContactSection() {
   return (
-    <section className="py-20 lg:py-28">
-      <div className="page-shell relative overflow-hidden rounded-[2rem] bg-[linear-gradient(135deg,#183025_0%,#244634_58%,#2d5740_100%)] px-6 py-12 shadow-[0_28px_80px_rgba(28,54,41,0.26)] lg:px-10">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(201,169,98,0.22),transparent_28%),radial-gradient(circle_at_bottom_left,rgba(255,255,255,0.08),transparent_30%)]" />
-        <SectionTitle
-          title={homeData.contact.title}
-          subtitle="预约参观"
-          description={homeData.contact.subtitle}
-          light
-        />
-
-        <div className="relative mt-12 mx-auto max-w-2xl">
+    <section className="border-t border-[#e5e1d7] bg-[#faf9f5] py-16 lg:py-24">
+      <div className="page-shell">
+        <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-14">
+          <SectionTitle
+            subtitle={homeData.contact.subtitle}
+            title={homeData.contact.title}
+            description={homeData.contact.description}
+          />
           <QRCodeSection />
         </div>
       </div>

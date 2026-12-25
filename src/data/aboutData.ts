@@ -6,7 +6,7 @@ export const aboutData = {
     title: '园区概览',
     subtitle: '园区整体介绍',
     description: '如果您希望了解园区是否适合自己或家人长期居住，可从环境、居住体验、配套与日常服务等方面综合评估。',
-    image: assetPaths.townshipPanorama,
+    image: assetPaths.parkAerial,
     highlights: ['空间开阔', '1700亩山居园林', '住养、就医、活动一体化'],
   },
   
@@ -14,13 +14,13 @@ export const aboutData = {
   overview: {
     title: '园区概况',
     content: [
-      '茅山颐园位于江苏省常州市金坛区茅山旅游度假区，占地约1500至1693亩，园区可用空间约44万平方米，整体空间开阔，低密布局更适合长期居住。',
+      '茅山颐园位于江苏省常州市金坛区茅山旅游度假区，占地约1700亩，园区可用空间约44万平方米，整体空间开阔，低密布局更适合长期居住。',
       '这里把居住、医疗、活动与日常生活放在同一处园区里，提升长者日常生活便利度，也便于家属到访了解实际情况。',
       '低密院落、山林水景和苏式建筑放在一起，整体氛围安静舒缓，适合长期居住与休养。',
       '“生态养生，自主享老”落实于居住、照护、活动与日常服务之中，帮助长者安心生活，也让家属更放心。',
     ],
-    image: assetPaths.mainEntranceAerial,
-    imageAlt: '茅山颐园康养小镇主入口与整体园区鸟瞰，展示山居养老社区的大致风貌',
+    image: assetPaths.view1,
+    imageAlt: '茅山颐园康养小镇园区与山林远景，展示山居养老社区的大致风貌',
   },
 
   facts: {
@@ -47,8 +47,8 @@ export const aboutData = {
       {
         icon: 'Train',
         title: '高铁',
-        description: '距离南沿江高铁茅山站约1公里',
-        detail: '也可经金坛方向换乘公交或短途接驳到园区',
+        description: '可乘高铁至南沿江高铁茅山站或金坛站',
+        detail: '金坛方向可换乘公交 252、252A 或短途接驳前往园区',
       },
       {
         icon: 'Subway',
@@ -110,33 +110,6 @@ export const aboutData = {
         title: '健康长寿',
         description: '有医疗和照护在身边，提升居住安全感，也让家属更放心。',
         icon: 'Heart',
-      },
-    ],
-  },
-
-  systems: {
-    title: '住养、就医与休闲集中布局',
-    description: '简而言之，就是将居住、养身、就医、休闲与日常生活安排于同一园区之中，使长期居住更为省心。',
-    items: [
-      {
-        title: '医',
-        description: '医院与健康管理服务位于园区内，就诊与咨询更为便利。',
-      },
-      {
-        title: '养',
-        description: '从自主生活到进一步照护需求，可逐步衔接。',
-      },
-      {
-        title: '道',
-        description: '山水环境与文化资源相伴，营造安静而有内涵的生活氛围。',
-      },
-      {
-        title: '乐',
-        description: '书院与社群活动为日常生活提供更多参与空间。',
-      },
-      {
-        title: '居',
-        description: '院落、洋房与低密环境相结合，营造更具归属感的居住体验。',
       },
     ],
   },

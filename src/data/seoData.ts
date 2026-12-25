@@ -1,7 +1,9 @@
+import { assetPaths } from './assetPaths';
+
 export const defaultSEO = {
   siteUrl: 'https://www.maoshanyiyuan.com',
   siteName: '茅山颐园',
-  defaultImage: '/images/project/aerial_view_main_entrance.jpg',
+  defaultImage: assetPaths.lake2,
 };
 
 export const pageSEO = {
@@ -9,55 +11,55 @@ export const pageSEO = {
     title: '茅山颐园 - 茅山里的山居养老生活',
     description: '茅山颐园位于江苏常州金坛茅山旅游度假区，约1700亩山居园林，让长者住得安心，也让家属来看望和了解都更方便。',
     keywords: '茅山颐园,森林康养,康养社区,医养结合,茅山养老,金坛养老,江苏养老社区',
-    ogImage: '/images/project/aerial_view_main_entrance.jpg',
+    ogImage: assetPaths.lake2,
   },
   about: {
     title: '园区概览 - 茅山颐园的环境与日常',
     description: '了解茅山颐园的位置、居住环境、生活配套与周边资源，更从容地判断这里是否适合长住。',
     keywords: '茅山颐园介绍,康养小镇,养老社区,金坛养老,茅山养老',
-    ogImage: '/images/project/aerial_view_township_panorama.jpg',
+    ogImage: assetPaths.parkAerial,
   },
   forestWellness: {
     title: '森林康养 - 茅山山林环境与四季景色',
     description: '山林步道、湖畔园林和低密院落都在身边，让茅山颐园的日子慢一点、安静一点，也更适合休养。',
     keywords: '森林康养,茅山森林,山居环境,负氧离子,康养环境',
-    ogImage: '/images/project/scenic_landscape_aerial_crop4.jpg',
+    ogImage: assetPaths.lake1,
   },
   living: {
     title: '居住环境 - 房型、院落与起居细节',
     description: '了解茅山颐园的健宾楼、逸心园与不同房型，感受这里的居住氛围与适老化细节。',
     keywords: '养老居住,适老化住宅,花园洋房,苏式院落,康养居住',
-    ogImage: '/images/project/residential_villa_exterior.jpg',
+    ogImage: assetPaths.room3,
   },
   medicalCare: {
     title: '医疗照护 - 园区医院与照护安排',
     description: '从江南医院到护理照护安排，了解茅山颐园如何让长者入住后就医更便利、生活更安心。',
     keywords: '医养结合,江南医院,健康管理,护理照护,养老医疗配套',
-    ogImage: '/images/project/jiangnan_hospital_aerial.jpg',
+    ogImage: assetPaths.hospitalAerial,
   },
   amenities: {
     title: '生活配套 - 日常起居与休闲空间',
     description: '书院、餐厅、水街和活动空间都在园区里，让日常生活更有内容，也更有人气。',
     keywords: '养老社区配套,卿舸书院,商业水街,养老文娱,养老餐饮',
-    ogImage: '/images/project/commercial_water_street_day.jpg',
+    ogImage: assetPaths.waterStreetDay,
   },
   gallery: {
     title: '实景展示 - 茅山颐园园区与房间实拍',
     description: '通过实景照片了解茅山颐园的园区、院落、房间、医院与活动空间，更容易形成直观印象。',
     keywords: '茅山颐园图片,康养社区实景,园区实拍,医养社区照片',
-    ogImage: '/images/project/courtyard_aerial_view_crop4.jpg',
+    ogImage: assetPaths.lake3,
   },
   faq: {
     title: '常见问题 - 入住、参观与照护答疑',
     description: '汇总入住、医疗、配套和参观等常见问题，便于您和家人提前了解。',
     keywords: '养老社区常见问题,康养社区问答,医养结合问答,养老社区咨询',
-    ogImage: '/images/project/garden_courtyard_evening.jpg',
+    ogImage: assetPaths.forestWalk1,
   },
   contact: {
     title: '预约参观 - 前往茅山颐园实地了解',
-    description: '您可以通过电话、微信或在线表单预约参观，实地了解茅山颐园的环境、房间与服务配套。',
+    description: '您可以通过电话或微信预约参观，实地了解茅山颐园的环境、房间与服务配套。',
     keywords: '茅山颐园预约,康养社区参观,养老社区咨询,金坛养老咨询',
-    ogImage: '/images/project/garden_pavilion_lake.jpg',
+    ogImage: assetPaths.lake3,
   },
 } as const;
 

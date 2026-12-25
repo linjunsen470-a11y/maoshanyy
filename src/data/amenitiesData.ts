@@ -36,8 +36,8 @@ export const amenitiesData = {
       { name: '宗教室', icon: 'BookOpen' },
     ],
     images: [
-      { src: assetPaths.calligraphyRoom4, alt: '茅山颐园康养小镇书画活动空间，展示长者日常文娱场景' },
-      { src: assetPaths.calligraphyRoom3, alt: '茅山颐园康养小镇书院活动室实景，展示老年人之家式温和公共空间' },
+      { src: assetPaths.fitnessRoom, alt: '健身房与运动器材' },
+      { src: assetPaths.cinema, alt: '影院座席与银幕' },
       { src: assetPaths.swimmingPool, alt: '茅山颐园康养小镇泳池馆实景，展示长者日常运动配套' },
     ],
   },
@@ -173,7 +173,7 @@ export const amenitiesData = {
         time: '下午',
         title: '午后漫步',
         description: '沿湖景园林慢行，天光与水面共同营造舒缓的步行体验。',
-        image: assetPaths.canalWalkBridge1,
+        image: assetPaths.forestLandscape2,
         alt: '茅山颐园康养小镇湖畔步道小桥实景，展示长者午后散步路线',
       },
       {
