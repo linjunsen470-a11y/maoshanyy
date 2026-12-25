@@ -23,10 +23,10 @@ export function OverviewSection() {
                   <dd className="text-2xl font-semibold text-[#244634] tabular-nums sm:text-3xl">
                     {metric.value}
                   </dd>
-                  <dt className="mt-1 text-sm font-medium text-[#1c241e]">
+                  <dt className="mt-1 text-base font-medium text-[#1c241e]">
                     {metric.label}
                   </dt>
-                  <p className="mt-1 text-xs leading-6 text-[#586159] sm:text-sm">
+                  <p className="mt-1 text-base leading-7 text-[#586159]">
                     {metric.detail}
                   </p>
                 </div>
@@ -36,7 +36,7 @@ export function OverviewSection() {
             <div className="mt-8">
               <Link
                 to="/about"
-                className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-[#d6d1c6] bg-[#faf9f5] px-5 py-2.5 text-sm font-medium text-[#1c241e] transition-colors duration-150 hover:border-[#244634] hover:text-[#244634]"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-[#d6d1c6] bg-[#faf9f5] px-5 py-2.5 text-base font-medium text-[#1c241e] transition-colors duration-150 hover:border-[#244634] hover:text-[#244634]"
               >
                 <span>查看完整园区概览</span>
                 <ArrowRight className="h-4 w-4" />

@@ -156,7 +156,7 @@ export function Gallery() {
                         setLightboxIndex(null);
                       }}
                       className={cn(
-                        'min-h-[40px] rounded-lg px-4 py-2 text-sm font-medium transition-colors duration-150',
+                        'min-h-11 rounded-lg px-4 py-2 text-sm font-medium transition-colors duration-150',
                         selected
                           ? 'bg-[#244634] text-white'
                           : 'border border-[#e5e1d7] bg-white text-[#586159] hover:border-[#c9c3b6] hover:text-[#1c241e]'
@@ -186,7 +186,7 @@ export function Gallery() {
                       className="h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03]"
                     />
                   </button>
-                  <figcaption className="mt-2.5 text-sm leading-6 text-[#586159]">
+                  <figcaption className="mt-2.5 text-base leading-7 text-[#586159]">
                     {image.alt}
                   </figcaption>
                 </figure>
@@ -204,7 +204,7 @@ export function Gallery() {
           {activeImage && (
             <div className="relative flex flex-col">
               <div className="flex items-center justify-between border-b border-white/10 px-4 py-3 sm:px-5">
-                <p className="text-xs text-white/85 tabular-nums">
+                <p className="text-sm text-white tabular-nums">
                   {(lightboxIndex ?? 0) + 1} / {filteredImages.length}
                 </p>
                 <button
@@ -221,7 +221,7 @@ export function Gallery() {
                 <img
                   src={activeImage.src}
                   alt={activeImage.alt}
-                  className="max-h-[68vh] w-auto max-w-full rounded-lg object-contain"
+                  className="max-h-[min(68vh,calc(90vh-10.5rem))] w-auto max-w-full rounded-lg object-contain"
                 />
 
                 {filteredImages.length > 1 && (
@@ -247,7 +247,7 @@ export function Gallery() {
               </div>
 
               <div className="border-t border-white/10 px-5 py-3.5">
-                <p className="text-sm leading-6 text-white/95">{activeImage.alt}</p>
+                <p className="text-base leading-7 text-white/95">{activeImage.alt}</p>
               </div>
             </div>
           )}

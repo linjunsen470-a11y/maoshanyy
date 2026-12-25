@@ -10,7 +10,7 @@ export const homeData = {
       '约1700亩山居园林，将居住院落、园区医院、书院与日常配套有序布局于同一园区内，让长者住得安心，也让家属更放心。',
     ctaPrimary: '预约参观',
     ctaSecondary: '园区概览',
-    backgroundImage: assetPaths.mainEntranceAerial,
+    backgroundImage: assetPaths.lake2,
     stats: [
       { value: '1700亩', label: '山居园林占地' },
       { value: '44万㎡', label: '园区空间规模' },
@@ -25,8 +25,8 @@ export const homeData = {
       title: '森林康养',
       description: '山林步道、湖畔园林与四季景色相伴，日常散步与静养更舒缓。',
       href: '/forest-wellness',
-      image: assetPaths.scenicLandscapeAerial4,
-      imageAlt: '茅山颐园山林景观航拍',
+      image: assetPaths.gardenWalk,
+      imageAlt: '茅山颐园园林步道',
     },
     {
       id: 2,
@@ -60,7 +60,7 @@ export const homeData = {
     title: '环境之外，更重要的是长住安心',
     description:
       '茅山颐园位于国家5A级茅山旅游度假区内，居住、就医、用餐、活动与日常散步均可在同一园区内完成。低密院落格局配合连续照护与日常服务，让长者住得舒心，也让家属探望更从容。',
-    image: assetPaths.courtyardAerial2,
+    image: assetPaths.parkAerial,
     imageAlt: '茅山颐园整体院落与低密山居鸟瞰',
     metrics: [
       {
@@ -108,8 +108,8 @@ export const homeData = {
         '2.2万平方米卿舸书院、玉膳房餐厅与商业水街均分布在园区步行范围内，无论是品茶书画、游泳观影，还是家人周末来访聚餐，都能自然融入每一天。',
       features: ['卿舸书院文娱与健身空间', '玉膳房营养膳食与家庭聚餐', '恒温泳池与社区影院', '商业水街日常便民配套'],
       link: '/amenities',
-      image: assetPaths.calligraphyRoom3,
-      imageAlt: '茅山颐园卿舸书院活动空间实景',
+      image: assetPaths.restaurant,
+      imageAlt: '茅山颐园玉膳房用餐环境',
       reverse: true,
     },
   ],
@@ -121,10 +121,10 @@ export const homeData = {
     description: '透过园区实拍，直观感受这里的园林步道、居住空间与日常氛围。',
     images: [
       { src: assetPaths.gardenPavilionLake, alt: '湖畔亭台与园林水景' },
-      { src: assetPaths.courtyardSuStyle, alt: '苏式院落庭院细节' },
+      { src: assetPaths.courtyard, alt: '苏式院落庭院细节' },
       { src: assetPaths.room3, alt: '套房客厅与起居空间' },
       { src: assetPaths.hospitalGardenPond, alt: '医院庭院水景环境' },
-      { src: assetPaths.calligraphyRoom4, alt: '书院书画活动室' },
+      { src: assetPaths.cinema, alt: '园区影院' },
       { src: assetPaths.swimmingPool, alt: '室内游泳健身空间' },
     ],
   },

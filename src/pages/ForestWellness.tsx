@@ -51,15 +51,15 @@ export function ForestWellness() {
                   title={forestData.environment.title}
                   description={`${forestData.environment.description} ${forestData.airQuality.description}`}
                 />
-                <dl className="mt-8 grid grid-cols-3 gap-4 border-t border-[#e5e1d7] pt-6">
+                <dl className="mt-8 grid grid-cols-[1fr_1fr_auto] gap-2 border-t border-[#e5e1d7] pt-6">
                   {forestData.environment.features.map((feature) => (
                     <div key={feature.label}>
-                      <dt className="text-xs text-[#586159] sm:text-sm">
+                      <dt className="text-sm text-[#586159] sm:text-base">
                         {feature.label}
                       </dt>
-                      <dd className="mt-1 text-xl font-semibold text-[#244634] tabular-nums sm:text-2xl">
+                      <dd className="mt-1 text-lg font-semibold text-[#244634] tabular-nums sm:text-2xl">
                         {feature.value}
-                        <span className="ml-0.5 text-xs font-normal sm:text-sm">
+                        <span className="block text-sm sm:ml-0.5 sm:inline font-normal sm:text-base">
                           {feature.unit}
                         </span>
                       </dd>
@@ -133,7 +133,7 @@ export function ForestWellness() {
                     <h3 className="serif-title text-lg text-[#1c241e]">
                       {activity.title}
                     </h3>
-                    <p className="mt-2 text-sm leading-6 text-[#586159]">
+                    <p className="mt-2 text-base leading-7 text-[#586159]">
                       {activity.description}
                     </p>
                   </div>
@@ -167,13 +167,13 @@ export function ForestWellness() {
                     />
                   </div>
                   <div className="p-5">
-                    <span className="inline-block rounded-md bg-[#eef3ee] px-2.5 py-0.5 text-xs font-medium text-[#244634]">
+                    <span className="inline-block rounded-md bg-[#eef3ee] px-2.5 py-0.5 text-sm font-medium text-[#244634]">
                       {season.season}
                     </span>
                     <h3 className="serif-title mt-2.5 text-lg text-[#1c241e]">
                       {season.title}
                     </h3>
-                    <p className="mt-1.5 text-sm leading-6 text-[#586159]">
+                    <p className="mt-1.5 text-base leading-7 text-[#586159]">
                       {season.description}
                     </p>
                   </div>

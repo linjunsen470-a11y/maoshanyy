@@ -6,7 +6,7 @@ export const livingData = {
     title: '居住环境',
     subtitle: '房型与起居空间',
     description: '从院落到房间，整体强调安静、舒适与适老化细节，让长者住得安心，也让家属更加放心。',
-    image: assetPaths.yixinyuanExterior,
+    image: assetPaths.room3,
     highlights: ['花园洋房环境', '房间整洁宜居', '起居细节便利'],
   },
   
@@ -33,7 +33,7 @@ export const livingData = {
       { name: '棋牌室', icon: 'LayoutGrid' },
     ],
     images: [
-      { src: assetPaths.environmentFacility, alt: '茅山颐园康养小镇健宾楼公共环境，展示适合长者起居的室内空间' },
+      { src: assetPaths.lobby, alt: '园区公共大厅' },
       { src: assetPaths.room1, alt: '茅山颐园康养小镇健宾楼标准间，展示老年人之家式整洁舒适客房' },
       { src: assetPaths.room2, alt: '茅山颐园康养小镇健宾楼卧室实景，展示适合长者休息的安静居住空间' },
     ],
@@ -51,8 +51,8 @@ export const livingData = {
       '适老设计',
     ],
     images: [
-      { src: assetPaths.grandGateEntrance, alt: '茅山颐园康养小镇逸心园归家入口，展示安静整洁的院落居住氛围' },
-      { src: assetPaths.courtyardSuStyle, alt: '茅山颐园康养小镇苏式庭院细节，展示适合长者慢生活的院落环境' },
+      { src: assetPaths.forestWalk2, alt: '园区中式庭院入口' },
+      { src: assetPaths.courtyard, alt: '茅山颐园康养小镇苏式庭院细节，展示适合长者慢生活的院落环境' },
       { src: assetPaths.yixinyuanExterior, alt: '茅山颐园康养小镇逸心园住宅外景，展示花园洋房式养老居所' },
     ],
   },

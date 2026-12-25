@@ -24,7 +24,7 @@ export const faqData = {
     title: '常见问题',
     subtitle: '入住与参观答疑',
     description: '把家属最常问的入住、医疗、日常生活和参观问题放在一起，方便您先看看，也方便和家人商量。',
-    image: assetPaths.gardenCourtyardEvening,
+    image: assetPaths.forestWalk1,
     highlights: ['入住模式', '医疗照护', '生活配套', '预约参观'],
   },
   intro: {

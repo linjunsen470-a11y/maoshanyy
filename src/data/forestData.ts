@@ -6,7 +6,7 @@ export const forestData = {
     title: '森林康养',
     subtitle: '山林环境与康养体验',
     description: '在这里，森林康养并非抽象概念，而是抬头见山、出门可行、静坐可安的日常生活体验。',
-    image: assetPaths.scenicLandscapeAerial4,
+    image: assetPaths.lake1,
     highlights: ['91.6%森林覆盖率', '5000-28000个/cm³负氧离子', '四季山居舒缓环境'],
   },
   
@@ -19,7 +19,7 @@ export const forestData = {
       { label: '森林覆盖', value: '91.6', unit: '%' },
       { label: '负氧离子', value: '5000-28000', unit: '个/cm³' },
     ],
-    image: assetPaths.scenicLandscapeAerial3,
+    image: assetPaths.view1,
     imageAlt: '茅山颐园康养小镇山林园区实景，展示适合长者休养的自然环境',
   },
   
@@ -66,7 +66,7 @@ export const forestData = {
         title: '林间漫步',
         description: '沿森林步道缓行，在树影与微风里完成日常运动。',
         image: assetPaths.forestWalk1,
-        alt: '茅山颐园康养小镇林间步道实景，展示适合长者慢走锻炼的山林环境',
+        alt: '茅山颐园园林步道与月洞门',
       },
       {
         title: '亭台观景',
@@ -83,8 +83,8 @@ export const forestData = {
       {
         title: '晨光吸氧',
         description: '在阳光穿林的清晨呼吸高浓度负氧离子，开启舒展的一天。',
-        image: assetPaths.scenicLandscapeAerial4,
-        alt: '茅山颐园康养小镇晨光山林景色，展示康养小镇清晨的自然气息',
+        image: assetPaths.gardenWalk,
+        alt: '阳光下的园林步道与廊亭',
       },
     ],
   },
@@ -98,7 +98,7 @@ export const forestData = {
         season: '春',
         title: '湖畔新绿',
         description: '园林与水面一起苏醒，适合舒缓散步与观景停留。',
-        image: assetPaths.lake1,
+        image: assetPaths.lake2,
         alt: '茅山颐园康养小镇春日湖畔新绿景色，展示适合长者散步的春季环境',
       },
       {

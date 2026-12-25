@@ -34,7 +34,7 @@ export function GalleryPreviewSection() {
                   className="h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03]"
                 />
               </div>
-              <figcaption className="mt-2.5 text-sm text-[#586159]">
+              <figcaption className="mt-2.5 text-base text-[#586159]">
                 {image.alt}
               </figcaption>
             </figure>

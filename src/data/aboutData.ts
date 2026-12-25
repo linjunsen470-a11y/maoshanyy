@@ -6,7 +6,7 @@ export const aboutData = {
     title: '园区概览',
     subtitle: '园区整体介绍',
     description: '如果您希望了解园区是否适合自己或家人长期居住，可从环境、居住体验、配套与日常服务等方面综合评估。',
-    image: assetPaths.townshipPanorama,
+    image: assetPaths.parkAerial,
     highlights: ['空间开阔', '1700亩山居园林', '住养、就医、活动一体化'],
   },
   
@@ -19,8 +19,8 @@ export const aboutData = {
       '低密院落、山林水景和苏式建筑放在一起，整体氛围安静舒缓，适合长期居住与休养。',
       '“生态养生，自主享老”落实于居住、照护、活动与日常服务之中，帮助长者安心生活，也让家属更放心。',
     ],
-    image: assetPaths.mainEntranceAerial,
-    imageAlt: '茅山颐园康养小镇主入口与整体园区鸟瞰，展示山居养老社区的大致风貌',
+    image: assetPaths.view1,
+    imageAlt: '茅山颐园康养小镇园区与山林远景，展示山居养老社区的大致风貌',
   },
 
   facts: {

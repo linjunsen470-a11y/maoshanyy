@@ -7,10 +7,13 @@ import { assetPaths } from '@/data/assetPaths';
 const primaryNavItems = siteConfig.nav.filter((item) => item.href !== '/contact');
 
 export function Header() {
+  const { pathname } = useLocation();
+  return <Navigation key={pathname} pathname={pathname} />;
+}
+
+function Navigation({ pathname }: { pathname: string }) {
   const [isScrolled, setIsScrolled] = useState(false);
-  const [menuOpenPath, setMenuOpenPath] = useState<string | null>(null);
-  const location = useLocation();
-  const isMobileMenuOpen = menuOpenPath === location.pathname;
+  const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -26,20 +29,20 @@ export function Header() {
     if (!isMobileMenuOpen) return;
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
-        setMenuOpenPath(null);
+        setMobileMenuOpen(false);
       }
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [isMobileMenuOpen]);
 
-  const closeMobileMenu = () => setMenuOpenPath(null);
+  const closeMobileMenu = () => setMobileMenuOpen(false);
 
   const isActive = (href: string) => {
     if (href === '/') {
-      return location.pathname === '/';
+      return pathname === '/';
     }
-    return location.pathname.startsWith(href);
+    return pathname.startsWith(href);
   };
 
   return (
@@ -112,9 +115,7 @@ export function Header() {
             <button
               type="button"
               className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-[#e5e1d7] bg-white text-[#1c241e] transition-colors duration-150 hover:bg-[#f3f1ea] lg:hidden"
-              onClick={() =>
-                setMenuOpenPath(isMobileMenuOpen ? null : location.pathname)
-              }
+              onClick={() => setMobileMenuOpen(!isMobileMenuOpen)}
               aria-expanded={isMobileMenuOpen}
               aria-controls="mobile-navigation"
               aria-label={isMobileMenuOpen ? '关闭菜单' : '打开菜单'}

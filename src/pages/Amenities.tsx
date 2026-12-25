@@ -71,6 +71,7 @@ export function Amenities() {
           description={amenitiesData.hero.description}
           highlights={amenitiesData.hero.highlights}
           backgroundImage={amenitiesData.hero.image}
+          imagePosition="center 78%"
         />
 
         <section className="bg-white py-16 lg:py-24">
@@ -100,7 +101,7 @@ export function Amenities() {
                     return (
                       <div
                         key={facility.name}
-                        className="flex items-center gap-2 rounded-lg bg-[#faf9f5] px-3 py-2 text-xs text-[#1c241e] sm:text-sm"
+                        className="flex items-center gap-2 rounded-lg bg-[#faf9f5] px-3 py-2 text-sm text-[#1c241e] sm:text-base"
                       >
                         <IconComponent className="h-4 w-4 shrink-0 text-[#244634]" />
                         <span className="truncate">{facility.name}</span>
@@ -178,14 +179,14 @@ export function Amenities() {
                       <h3 className="text-base font-semibold text-[#1c241e]">
                         {plan.name}
                       </h3>
-                      <p className="mt-1.5 text-sm leading-6 text-[#586159]">
+                      <p className="mt-1.5 text-base leading-7 text-[#586159]">
                         {plan.description}
                       </p>
                       <div className="mt-3 flex flex-wrap gap-1.5">
                         {plan.features.map((feature) => (
                           <span
                             key={feature}
-                            className="rounded-md bg-[#f3f1ea] px-2.5 py-0.5 text-xs text-[#586159]"
+                            className="rounded-md bg-[#f3f1ea] px-2.5 py-0.5 text-sm text-[#586159]"
                           >
                             {feature}
                           </span>
@@ -228,7 +229,7 @@ export function Amenities() {
                           {facility.name}
                         </h3>
                       </div>
-                      <p className="mt-2 text-sm leading-6 text-[#586159]">
+                      <p className="mt-2 text-base leading-7 text-[#586159]">
                         {facility.description}
                       </p>
                     </div>
@@ -258,7 +259,7 @@ export function Amenities() {
                     <h3 className="mt-3.5 text-base font-semibold text-[#1c241e]">
                       {activity.title}
                     </h3>
-                    <p className="mt-1.5 text-sm leading-6 text-[#586159]">
+                    <p className="mt-1.5 text-base leading-7 text-[#586159]">
                       {activity.description}
                     </p>
                   </div>
@@ -292,13 +293,13 @@ export function Amenities() {
                     />
                   </div>
                   <div className="p-5">
-                    <span className="inline-block rounded-md bg-[#eef3ee] px-2.5 py-0.5 text-xs font-medium text-[#244634]">
+                    <span className="inline-block rounded-md bg-[#eef3ee] px-2.5 py-0.5 text-sm font-medium text-[#244634]">
                       {scene.time}
                     </span>
                     <h3 className="serif-title mt-2.5 text-lg text-[#1c241e]">
                       {scene.title}
                     </h3>
-                    <p className="mt-1.5 text-sm leading-6 text-[#586159]">
+                    <p className="mt-1.5 text-base leading-7 text-[#586159]">
                       {scene.description}
                     </p>
                   </div>
